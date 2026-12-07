@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="400" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">VHMS: a massive sulfide mound on an ancient volcanic seafloor</text>
+<rect x="20" y="50" width="880" height="110" fill="#c8d6e8"/>
+<text x="40" y="76" font-size="13" fill="#1e2422">seawater</text>
+<rect x="20" y="160" width="880" height="200" fill="#d9d3c4"/>
+<path d="M20 160 H900" stroke="#1e2422" stroke-width="2"/>
+<path d="M330 160 C350 110 470 105 500 160 Z" fill="#3a3f3c"/>
+<path d="M350 160 C365 128 450 125 470 160 Z" fill="#d3a33c" opacity=".9"/>
+<path d="M392 110 L398 92 L408 92 L412 110 Z" fill="#1e2422"/>
+<g fill="#5b6966" opacity=".55"><circle cx="404" cy="84" r="8"/><circle cx="410" cy="72" r="10"/><circle cx="402" cy="60" r="7"/></g>
+<text x="430" y="90" font-size="12" fill="#1e2422">black smoker vent (350 °C fluid)</text>
+<text x="510" y="128" font-size="12" fill="#1e2422">massive sulfide lens:</text>
+<text x="510" y="143" font-size="12" fill="#1e2422">zinc–lead (top) over copper (base)</text>
+<path d="M370 160 L400 340 L440 340 L450 160 Z" fill="#3d6a4e" opacity=".55"/>
+<g stroke="#9a6d12" stroke-width="2"><path d="M390 175 L405 330 M410 175 L420 330 M432 175 L428 330 M400 200 L440 240 M405 260 L432 290"/></g>
+<text x="470" y="305" font-size="12" fill="#1e2422">stringer veins: chalcopyrite,</text>
+<text x="470" y="320" font-size="12" fill="#1e2422">pyrite in altered footwall</text>
+<path d="M150 360 C190 300 260 240 380 200" fill="none" stroke="#4b5fb0" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M760 360 C700 300 600 240 450 200" fill="none" stroke="#4b5fb0" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="40" y="300" font-size="12" fill="#4b5fb0">seawater sinks, heats up</text>
+<text x="40" y="315" font-size="12" fill="#4b5fb0">and leaches metals</text>
+<rect x="300" y="324" width="240" height="30" rx="6" fill="#e7b9b0" stroke="#8e3b22"/>
+<text x="420" y="344" font-size="12" text-anchor="middle" fill="#1e2422">heat source: subvolcanic intrusion</text>
+<text x="660" y="190" font-size="12" fill="#1e2422">felsic volcanic rocks (rhyolite, dacite)</text>
+<text x="20" y="396" font-size="11" fill="#5b6966">Schematic. Australian examples: Golden Grove (Archean, WA); Rosebery, Hellyer, Que River (Cambrian Mount Read Volcanics, Tas); Woodlawn (NSW).</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="330" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">How waves turn a headland into sea stacks</text>
+<rect x="0" y="220" width="920" height="60" fill="#7aa0c4"/>
+<g fill="#e2c98f" stroke="#a88a4a">
+<path d="M20 230 V100 H180 V230 Z"/>
+<path d="M210 230 V100 H370 V230 Z"/>
+<path d="M400 230 V100 H560 V230 Z"/>
+<path d="M600 230 V110 H650 V230 Z"/><path d="M690 230 V100 H740 V230 Z"/>
+<path d="M790 230 V190 H830 V230 Z"/>
+</g>
+<path d="M290 230 C290 200 330 200 330 230 Z" fill="#3a4a5a"/>
+<path d="M430 230 C430 160 530 160 530 230 Z" fill="#7aa0c4"/>
+<g stroke="#a88a4a" stroke-dasharray="4 3" fill="none"><path d="M650 110 C660 90 680 90 690 100"/><path d="M830 190 C840 150 840 120 830 100 H790 V190"/></g>
+<g font-size="13" fill="#1e2422" text-anchor="middle">
+<text x="100" y="300">1. Headland</text><text x="290" y="300">2. Sea cave</text><text x="480" y="300">3. Arch</text><text x="670" y="300">4. Arch falls: stack</text><text x="810" y="300">5. Stump</text>
+</g>
+<text x="20" y="324" font-size="11" fill="#5b6966">Waves attack joints and weak layers at the base of the cliff. London Arch's landward span fell in 1990 (step 3 to 4).</text>
+</svg>

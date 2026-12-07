@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="360" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">The chalcedony family in Australia: same silica, different stories</text>
+<rect x="330" y="48" width="260" height="56" rx="8" fill="#1e2422"/>
+<text x="460" y="72" font-size="15" font-weight="bold" fill="#fbfbf8" text-anchor="middle">Chalcedony (SiO₂)</text>
+<text x="460" y="92" font-size="12" fill="#d3a33c" text-anchor="middle">fibrous microquartz + moganite</text>
+<g stroke="#9a6d12" stroke-width="2" fill="none"><path d="M460 104 V130 M95 130 H825 M95 130 V150 M277 130 V150 M460 130 V150 M643 130 V150 M825 130 V150"/></g>
+<g font-size="12" fill="#1e2422">
+<rect x="20" y="150" width="150" height="190" rx="8" fill="#f3ece0" stroke="#8e3b22"/><text x="95" y="174" font-size="15" font-weight="bold" text-anchor="middle" fill="#8e3b22">Agate</text>
+<text x="32" y="198">Banded; fills gas</text><text x="32" y="214">holes in lava</text><text x="32" y="240" font-weight="bold">Where:</text><text x="32" y="256">Agate Creek, Qld</text><text x="32" y="272">(early Permian</text><text x="32" y="288">volcanics)</text>
+<rect x="202" y="150" width="150" height="190" rx="8" fill="#eef1f8" stroke="#4b5fb0"/><text x="277" y="174" font-size="15" font-weight="bold" text-anchor="middle" fill="#4b5fb0">Thunder egg</text>
+<text x="214" y="198">Agate core inside</text><text x="214" y="214">a rhyolite nodule</text><text x="214" y="240" font-weight="bold">Where:</text><text x="214" y="256">Mt Hay, Qld;</text><text x="214" y="272">Tamborine; NE NSW</text>
+<rect x="385" y="150" width="150" height="190" rx="8" fill="#e9f2ec" stroke="#3d6a4e"/><text x="460" y="174" font-size="15" font-weight="bold" text-anchor="middle" fill="#3d6a4e">Chrysoprase</text>
+<text x="397" y="198">Apple green from</text><text x="397" y="214">nickel (about 1–3%)</text><text x="397" y="240" font-weight="bold">Where:</text><text x="397" y="256">Marlborough, Qld;</text><text x="397" y="272">WA Goldfields</text><text x="397" y="288">(weathered ultramafics)</text>
+<rect x="568" y="150" width="150" height="190" rx="8" fill="#f6eee6" stroke="#9a6d12"/><text x="643" y="174" font-size="15" font-weight="bold" text-anchor="middle" fill="#9a6d12">Mookaite</text>
+<text x="580" y="198">Silicified marine</text><text x="580" y="214">mud full of</text><text x="580" y="230">radiolarians</text><text x="580" y="256" font-weight="bold">Where:</text><text x="580" y="272">Kennedy Range, WA</text><text x="580" y="288">(Cretaceous)</text>
+<rect x="750" y="150" width="150" height="190" rx="8" fill="#f8ecea" stroke="#8e3b22"/><text x="825" y="174" font-size="15" font-weight="bold" text-anchor="middle" fill="#8e3b22">Carnelian, jasper</text>
+<text x="762" y="198">Red to brown from</text><text x="762" y="214">iron oxides; jasper</text><text x="762" y="230">is opaque and</text><text x="762" y="246">impure</text><text x="762" y="272" font-weight="bold">Where:</text><text x="762" y="288">widespread</text>
+</g>
+</svg>

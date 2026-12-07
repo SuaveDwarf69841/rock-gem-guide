@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="360" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">How granite boulders form: weathering underground, then exposure</text>
+<g transform="translate(20,50)">
+<text x="0" y="14" font-size="14" font-weight="bold" fill="#1e2422">1. Jointed granite</text>
+<rect x="0" y="40" width="260" height="190" fill="#e8c9b8"/>
+<g stroke="#8a6a5a" stroke-width="2"><line x1="0" y1="100" x2="260" y2="100"/><line x1="0" y1="165" x2="260" y2="165"/><line x1="85" y1="40" x2="85" y2="230"/><line x1="175" y1="40" x2="175" y2="230"/></g>
+<text x="0" y="252" font-size="12" fill="#5b6966">Cooling and uplift crack the</text><text x="0" y="268" font-size="12" fill="#5b6966">granite into blocks along joints.</text>
+</g>
+<g transform="translate(320,50)">
+<text x="0" y="14" font-size="14" font-weight="bold" fill="#1e2422">2. Weathering below ground</text>
+<rect x="0" y="40" width="260" height="190" fill="#d9b98a"/>
+<g fill="#e8c9b8" stroke="#8a6a5a"><rect x="8" y="46" width="70" height="48" rx="18"/><rect x="95" y="46" width="72" height="48" rx="20"/><rect x="183" y="46" width="70" height="48" rx="18"/><rect x="6" y="108" width="72" height="50" rx="16"/><rect x="94" y="108" width="74" height="50" rx="16"/><rect x="183" y="108" width="72" height="50" rx="16"/></g>
+<rect x="0" y="170" width="260" height="60" fill="#e8c9b8"/>
+<path d="M0 60 H260" stroke="#4b5fb0" stroke-dasharray="6 4"/>
+<text x="0" y="252" font-size="12" fill="#5b6966">Groundwater rots the corners first,</text><text x="0" y="268" font-size="12" fill="#5b6966">leaving rounded corestones in grus.</text>
+</g>
+<g transform="translate(640,50)">
+<text x="0" y="14" font-size="14" font-weight="bold" fill="#1e2422">3. Stripping exposes boulders</text>
+<rect x="0" y="170" width="260" height="60" fill="#e8c9b8"/>
+<rect x="0" y="150" width="260" height="20" fill="#d9b98a"/>
+<g fill="#e8c9b8" stroke="#8a6a5a"><ellipse cx="60" cy="130" rx="42" ry="28"/><ellipse cx="160" cy="138" rx="50" ry="26"/><ellipse cx="120" cy="92" rx="30" ry="20"/><ellipse cx="225" cy="140" rx="28" ry="20"/></g>
+<text x="0" y="252" font-size="12" fill="#5b6966">Erosion removes the loose grus,</text><text x="0" y="268" font-size="12" fill="#5b6966">leaving tors and perched boulders.</text>
+</g>
+<text x="20" y="350" font-size="11" fill="#5b6966">Schematic 'two-stage' model, widely used to explain Karlu Karlu, Girraween and other Australian granite landscapes.</text>
+</svg>

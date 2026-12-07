@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="330" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Telling green and blue copper minerals apart</text>
+<g font-size="13" fill="#1e2422">
+<rect x="20" y="48" width="880" height="30" fill="#1e2422"/>
+<text x="34" y="68" fill="#fbfbf8" font-weight="bold">Mineral</text><text x="210" y="68" fill="#fbfbf8" font-weight="bold">Colour</text><text x="400" y="68" fill="#fbfbf8" font-weight="bold">Streak</text><text x="540" y="68" fill="#fbfbf8" font-weight="bold">Fizzes in dilute acid?</text><text x="740" y="68" fill="#fbfbf8" font-weight="bold">Other clue</text>
+<g>
+<rect x="20" y="78" width="880" height="36" fill="#eef4ef"/><circle cx="196" cy="96" r="8" fill="#2e9a5a"/>
+<text x="34" y="101">Malachite</text><text x="210" y="101">bright green, banded</text><text x="400" y="101">pale green</text><text x="540" y="101" font-weight="bold" fill="#3d6a4e">Yes</text><text x="740" y="101">botryoidal bands</text>
+<rect x="20" y="114" width="880" height="36" fill="#fbfbf8"/><circle cx="196" cy="132" r="8" fill="#1f4fb0"/>
+<text x="34" y="137">Azurite</text><text x="210" y="137">deep blue</text><text x="400" y="137">light blue</text><text x="540" y="137" font-weight="bold" fill="#3d6a4e">Yes</text><text x="740" y="137">often with malachite</text>
+<rect x="20" y="150" width="880" height="36" fill="#eef4ef"/><circle cx="196" cy="168" r="8" fill="#1f6e4b"/>
+<text x="34" y="173">Atacamite</text><text x="210" y="173">dark glassy green</text><text x="400" y="173">apple green</text><text x="540" y="173" font-weight="bold" fill="#8e3b22">No</text><text x="740" y="173">dry, salty settings</text>
+<rect x="20" y="186" width="880" height="36" fill="#fbfbf8"/><circle cx="196" cy="204" r="8" fill="#1d6a50"/>
+<text x="34" y="209">Brochantite</text><text x="210" y="209">emerald green needles</text><text x="400" y="209">pale green</text><text x="540" y="209" font-weight="bold" fill="#8e3b22">No</text><text x="740" y="209">sulfate-rich zones</text>
+<rect x="20" y="222" width="880" height="36" fill="#eef4ef"/><circle cx="196" cy="240" r="8" fill="#3fb0b0"/>
+<text x="34" y="245">Chrysocolla</text><text x="210" y="245">blue-green, glassy-earthy</text><text x="400" y="245">pale blue-green</text><text x="540" y="245" font-weight="bold" fill="#8e3b22">No</text><text x="740" y="245">soft, porcelain-like</text>
+<rect x="20" y="258" width="880" height="36" fill="#fbfbf8"/><circle cx="196" cy="276" r="8" fill="#1f4fb0"/>
+<text x="34" y="281">Linarite</text><text x="210" y="281">intense blue blades</text><text x="400" y="281">pale blue</text><text x="540" y="281" font-weight="bold" fill="#8e3b22">No</text><text x="740" y="281">very heavy (lead)</text>
+</g>
+</g>
+<text x="20" y="318" font-size="11" fill="#5b6966">Use a drop of dilute hydrochloric acid or vinegar on a small fragment; carbonates (malachite, azurite) fizz. Never taste minerals.</text>
+</svg>

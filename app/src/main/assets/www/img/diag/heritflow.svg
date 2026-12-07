@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="360" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Before and during a trip: respecting Country and the law</text>
+<g font-size="13" fill="#1e2422">
+<rect x="20" y="55" width="200" height="120" rx="10" fill="#eef1f8" stroke="#4b5fb0"/>
+<text x="34" y="80" font-weight="bold" fill="#4b5fb0">1. Whose land?</text>
+<text x="34" y="102">Check tenure, parks,</text><text x="34" y="120">reserves and tenements</text><text x="34" y="138">in the state map viewer.</text>
+<text x="34" y="160" fill="#5b6966">Get landholder consent.</text>
+<rect x="245" y="55" width="200" height="120" rx="10" fill="#f6eee6" stroke="#9a6d12"/>
+<text x="259" y="80" font-weight="bold" fill="#9a6d12">2. Native title</text>
+<text x="259" y="102">Look up claims and</text><text x="259" y="120">determinations on the</text><text x="259" y="138">NNTT map. Aboriginal land</text>
+<text x="259" y="160" fill="#5b6966">may need an entry permit.</text>
+<rect x="470" y="55" width="200" height="120" rx="10" fill="#f8ecea" stroke="#8e3b22"/>
+<text x="484" y="80" font-weight="bold" fill="#8e3b22">3. Heritage</text>
+<text x="484" y="102">Search the state Aboriginal</text><text x="484" y="120">heritage register (e.g. WA</text><text x="484" y="138">ACHIS) for known sites.</text>
+<text x="484" y="160" fill="#5b6966">Unregistered sites count too.</text>
+<rect x="695" y="55" width="205" height="120" rx="10" fill="#e9f2ec" stroke="#3d6a4e"/>
+<text x="709" y="80" font-weight="bold" fill="#3d6a4e">4. Permits</text>
+<text x="709" y="102">Carry your Miner's Right</text><text x="709" y="120">or fossicking licence and</text><text x="709" y="138">follow its conditions.</text>
+<text x="709" y="160" fill="#5b6966">Ask locally; talk to elders.</text>
+</g>
+<g stroke="#1e2422" stroke-width="2"><path d="M220 115 h22 M445 115 h22 M670 115 h22"/></g>
+<rect x="20" y="200" width="880" height="140" rx="10" fill="#1e2422"/>
+<text x="40" y="230" font-size="15" font-weight="bold" fill="#d3a33c">If you find stone tools, scarred trees, rock art, ochre pits, stone arrangements or burials</text>
+<g font-size="13" fill="#fbfbf8">
+<text x="40" y="258">• Leave it exactly where it is: don't collect, move, dig, chalk, wet or trace it.</text>
+<text x="40" y="282">• Stop detecting or digging around it, and photograph it with a GPS position if it is safe to do so.</text>
+<text x="40" y="306">• Report it to the state Aboriginal heritage agency. Human remains must also be reported to police.</text>
+<text x="40" y="330">• Harming Aboriginal heritage is an offence under state and Commonwealth law, even on land you are allowed to be on.</text>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="400" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">How rain dissolves limestone into caves</text>
+<rect x="0" y="80" width="920" height="30" fill="#b99a6b"/>
+<rect x="0" y="110" width="920" height="270" fill="#d9d4c3"/>
+<path d="M300 80 C320 120 360 125 380 80 Z" fill="#fbfbf8" stroke="#9aa39c"/>
+<path d="M120 240 C220 205 420 210 560 235 C640 250 720 250 840 238 L840 300 C700 315 600 312 520 300 C400 285 220 290 120 300 Z" fill="#fbfbf8" stroke="#9aa39c"/>
+<path d="M120 300 C220 290 400 285 520 300 C600 312 700 315 840 300 L840 320 C700 335 600 332 520 320 C400 305 220 310 120 320 Z" fill="#7aa0c4"/>
+<path d="M0 310 C300 305 600 305 920 312" stroke="#4b5fb0" stroke-width="2" stroke-dasharray="8 5" fill="none"/>
+<g stroke="#2e6fae" stroke-width="2"><line x1="200" y1="50" x2="195" y2="70"/><line x1="260" y1="45" x2="255" y2="65"/><line x1="460" y1="50" x2="455" y2="70"/><line x1="520" y1="45" x2="515" y2="65"/></g>
+<g stroke="#2e6fae" stroke-width="2" fill="none" stroke-dasharray="4 3"><path d="M340 110 V215"/><path d="M500 110 V215"/><path d="M640 110 V235"/></g>
+<g fill="#c9bfa5"><path d="M420 214 l6 22 l6 -22 z"/><path d="M600 240 l5 18 l5 -18 z"/><path d="M450 300 l7 -26 l7 26 z"/></g>
+<g font-size="13" fill="#1e2422">
+<text x="560" y="62">1. Rain picks up CO₂ from air and soil,</text><text x="560" y="78">forming weak carbonic acid</text>
+<text x="390" y="100" font-size="12">doline (sinkhole)</text>
+<text x="660" y="160">2. Acid water seeps down joints,</text><text x="660" y="176">dissolving calcite and widening cracks</text>
+<text x="150" y="232" font-weight="bold">3. Passages grow fastest near the water table</text>
+<text x="520" y="285">4. Dripping water loses CO₂ and</text><text x="520" y="300">re-deposits calcite: speleothems</text>
+<text x="700" y="345" fill="#4b5fb0">water table</text>
+</g>
+<text x="20" y="392" font-size="11" fill="#5b6966">CaCO₃ + H₂O + CO₂ ⇌ Ca²⁺ + 2HCO₃⁻   The same reaction runs forwards to dissolve caves and backwards to build stalactites.</text>
+</svg>

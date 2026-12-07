@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="380" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Where opal forms: the 'opal level'</text>
+<rect x="40" y="50" width="520" height="40" fill="#b5553a"/>
+<rect x="40" y="90" width="520" height="130" fill="#e3c9a0"/>
+<rect x="40" y="220" width="520" height="12" fill="#f3efe6"/>
+<rect x="40" y="232" width="520" height="110" fill="#9a9f9a"/>
+<g stroke="#2e6fae" stroke-width="2" stroke-dasharray="5 4"><line x1="120" y1="95" x2="120" y2="210"/><line x1="230" y1="95" x2="230" y2="210"/><line x1="340" y1="95" x2="340" y2="210"/><line x1="450" y1="95" x2="450" y2="210"/></g>
+<g fill="#2e6fae"><path d="M114 205 l6 12 l6 -12 z"/><path d="M224 205 l6 12 l6 -12 z"/><path d="M334 205 l6 12 l6 -12 z"/><path d="M444 205 l6 12 l6 -12 z"/></g>
+<path d="M150 221 h80" stroke="#5aa0d8" stroke-width="5"/><path d="M300 221 h50" stroke="#c0559a" stroke-width="5"/>
+<ellipse cx="410" cy="226" rx="16" ry="9" fill="#4a4f6a" stroke="#5aa0d8" stroke-width="2"/>
+<path d="M150 300 l20 -60" stroke="#e8e2d0" stroke-width="3"/>
+<g font-size="13" fill="#1e2422">
+<text x="580" y="74" font-weight="bold">Silcrete / ironstone cap</text><text x="580" y="90">hard, red-stained surface</text>
+<text x="580" y="140" font-weight="bold">Weathered sandstone ('level' above)</text><text x="580" y="156">acid weathering frees silica;</text><text x="580" y="172">water carries it downward</text>
+<text x="580" y="222" font-weight="bold" fill="#3d6a4e">Opal level</text><text x="580" y="238">silica gel ponds where water meets</text><text x="580" y="254">a less permeable layer: seams, nobbies</text>
+<text x="580" y="300" font-weight="bold">Claystone ('opal dirt' below)</text><text x="580" y="316">blocks water; often bleached white</text>
+</g>
+<g stroke="#1e2422"><line x1="560" y1="70" x2="575" y2="70"/><line x1="560" y1="150" x2="575" y2="150"/><line x1="560" y1="226" x2="575" y2="226"/><line x1="560" y1="300" x2="575" y2="300"/></g>
+<text x="20" y="370" font-size="11" fill="#5b6966">Schematic. Miners follow the boundary between sandstone and claystone because that is where silica-rich water was trapped.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="340" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">How a peat swamp becomes a coal seam (and a gas reservoir)</text>
+<g>
+<rect x="20" y="60" width="200" height="200" fill="#c8d6e8"/>
+<rect x="20" y="180" width="200" height="80" fill="#6b5a3a"/>
+<g stroke="#3d6a4e" stroke-width="4"><path d="M50 180 V110 M90 180 V95 M140 180 V120 M185 180 V100"/></g>
+<g fill="#3d6a4e"><circle cx="50" cy="105" r="14"/><circle cx="90" cy="88" r="16"/><circle cx="140" cy="112" r="13"/><circle cx="185" cy="93" r="15"/></g>
+<text x="120" y="282" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e2422">1. Swamp forest</text>
+<text x="120" y="300" font-size="12" text-anchor="middle" fill="#5b6966">waterlogged plants pile up</text>
+<text x="120" y="316" font-size="12" text-anchor="middle" fill="#5b6966">as peat, little oxygen</text>
+</g>
+<g transform="translate(240 0)">
+<rect x="0" y="60" width="200" height="120" fill="#d9d3c4"/><g stroke="#b9b09c"><path d="M0 90 H200 M0 120 H200 M0 150 H200"/></g>
+<rect x="0" y="180" width="200" height="50" fill="#7a5a32"/>
+<rect x="0" y="230" width="200" height="30" fill="#b9b09c"/>
+<text x="100" y="210" font-size="12" text-anchor="middle" fill="#fbfbf8">lignite (brown coal)</text>
+<text x="100" y="282" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e2422">2. Buried</text>
+<text x="100" y="300" font-size="12" text-anchor="middle" fill="#5b6966">water squeezed out;</text>
+<text x="100" y="316" font-size="12" text-anchor="middle" fill="#5b6966">Latrobe Valley stage</text>
+</g>
+<g transform="translate(460 0)">
+<rect x="0" y="60" width="200" height="150" fill="#c9c1b0"/><g stroke="#b0a690"><path d="M0 85 H200 M0 110 H200 M0 135 H200 M0 160 H200 M0 185 H200"/></g>
+<rect x="0" y="210" width="200" height="22" fill="#1e2422"/>
+<rect x="0" y="232" width="200" height="28" fill="#b9b09c"/>
+<text x="100" y="226" font-size="12" text-anchor="middle" fill="#fbfbf8">bituminous coal</text>
+<text x="100" y="282" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e2422">3. Deeper and hotter</text>
+<text x="100" y="300" font-size="12" text-anchor="middle" fill="#5b6966">carbon rises, methane forms:</text>
+<text x="100" y="316" font-size="12" text-anchor="middle" fill="#5b6966">Bowen and Sydney basins</text>
+</g>
+<g transform="translate(680 0)">
+<rect x="0" y="60" width="220" height="200" fill="#c9c1b0"/>
+<rect x="0" y="180" width="220" height="24" fill="#1e2422"/>
+<g fill="#4b5fb0" opacity=".85"><circle cx="40" cy="192" r="3"/><circle cx="80" cy="188" r="3"/><circle cx="130" cy="195" r="3"/><circle cx="175" cy="189" r="3"/></g>
+<path d="M110 180 V70" stroke="#5b6966" stroke-width="5"/><rect x="96" y="60" width="28" height="14" fill="#5b6966"/>
+<path d="M118 150 l0 -40" stroke="#4b5fb0" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="110" y="232" font-size="12" text-anchor="middle" fill="#1e2422">gas held on coal surfaces</text>
+<text x="110" y="282" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e2422">4. Coal seam gas</text>
+<text x="110" y="300" font-size="12" text-anchor="middle" fill="#5b6966">pumping out water lowers pressure</text>
+<text x="110" y="316" font-size="12" text-anchor="middle" fill="#5b6966">and releases methane (Surat Basin)</text>
+</g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="360" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">How the Bungle Bungle domes formed</text>
+<g transform="translate(20,50)">
+<text x="0" y="14" font-size="14" font-weight="bold" fill="#1e2422">1. Plateau of sandstone</text>
+<rect x="0" y="60" width="260" height="170" fill="#e0a060"/>
+<g stroke="#a06030"><line x1="0" y1="90" x2="260" y2="90"/><line x1="0" y1="120" x2="260" y2="120"/><line x1="0" y1="150" x2="260" y2="150"/><line x1="0" y1="180" x2="260" y2="180"/></g>
+<g stroke="#5a3a20" stroke-width="2"><line x1="70" y1="60" x2="70" y2="230"/><line x1="140" y1="60" x2="140" y2="230"/><line x1="210" y1="60" x2="210" y2="230"/></g>
+<text x="0" y="252" font-size="12" fill="#5b6966">Devonian sand and gravel, about</text><text x="0" y="268" font-size="12" fill="#5b6966">360 Ma, cut by vertical joints.</text>
+</g>
+<g transform="translate(320,50)">
+<text x="0" y="14" font-size="14" font-weight="bold" fill="#1e2422">2. Streams cut along joints</text>
+<path d="M0 230 V60 H60 V230 Z M80 230 V60 H130 V230 Z M150 230 V60 H200 V230 Z M220 230 V60 H260 V230 Z" fill="#e0a060"/>
+<g fill="#7aa0c4"><rect x="60" y="215" width="20" height="15"/><rect x="130" y="215" width="20" height="15"/><rect x="200" y="215" width="20" height="15"/></g>
+<text x="0" y="252" font-size="12" fill="#5b6966">Over the last ~20 million years,</text><text x="0" y="268" font-size="12" fill="#5b6966">water deepens the joints into gorges.</text>
+</g>
+<g transform="translate(640,50)">
+<text x="0" y="14" font-size="14" font-weight="bold" fill="#1e2422">3. Rounded, banded domes</text>
+<g>
+<path d="M0 230 C0 110 100 110 100 230 Z" fill="#e0a060"/><path d="M110 230 C110 90 220 90 220 230 Z" fill="#e0a060"/>
+<defs><clipPath id="dm"><path d="M0 230 C0 110 100 110 100 230 Z M110 230 C110 90 220 90 220 230 Z"/></clipPath></defs><g stroke="#3a3f3a" stroke-width="7" opacity=".75" fill="none" clip-path="url(#dm)"><path d="M0 195 H100"/><path d="M0 165 H100"/><path d="M110 200 H220"/><path d="M110 165 H220"/><path d="M110 130 H220"/></g>
+</g>
+<text x="0" y="252" font-size="12" fill="#5b6966">Grey bands: cyanobacteria on moist</text><text x="0" y="268" font-size="12" fill="#5b6966">layers; orange: iron-stained dry layers.</text>
+</g>
+<text x="20" y="352" font-size="11" fill="#5b6966">Schematic. The thin skin of crust protects the soft sandstone from erosion.</text>
+</svg>

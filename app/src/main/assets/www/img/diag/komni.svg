@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="360" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Kambalda-style nickel: sulfide pooled at the base of a komatiite lava channel</text>
+<rect x="20" y="230" width="880" height="100" fill="#b9b09c"/>
+<text x="40" y="310" font-size="13" fill="#1e2422">footwall basalt</text>
+<path d="M20 230 H300 C340 230 360 290 460 292 C560 290 580 230 620 230 H900 V90 H20 Z" fill="#7d8c6a"/>
+<g stroke="#4b5a3c" stroke-width="1.5"><path d="M40 100 l12 30 M60 100 l-8 30 M80 100 l10 32 M100 100 l-10 30 M120 100 l12 30 M700 100 l12 30 M720 100 l-8 30 M740 100 l10 32 M760 100 l-10 30 M780 100 l12 30 M800 100 l-8 30"/></g>
+<text x="180" y="118" font-size="12" fill="#fbfbf8">spinifex-textured flow top (quenched olivine blades)</text>
+<text x="300" y="175" font-size="13" fill="#fbfbf8">komatiite (very hot, Mg-rich ultramafic lava, about 2.7 billion years old)</text>
+<path d="M330 248 C360 285 420 290 460 290 C510 290 560 280 588 248 Z" fill="#d3a33c"/>
+<path d="M352 268 C380 288 430 291 460 291 C500 291 545 285 568 268 Z" fill="#9a6d12"/>
+<path d="M375 282 C410 292 500 292 545 282 L540 289 C500 296 420 296 380 289 Z" fill="#3a3f3c"/>
+<line x1="620" y1="262" x2="700" y2="262" stroke="#1e2422"/><text x="705" y="258" font-size="12" fill="#1e2422">disseminated sulfide</text>
+<line x1="565" y1="276" x2="700" y2="282" stroke="#1e2422"/><text x="705" y="280" font-size="12" fill="#1e2422">matrix ore</text>
+<line x1="540" y1="288" x2="700" y2="302" stroke="#1e2422"/><text x="705" y="304" font-size="12" fill="#1e2422">massive sulfide at the contact</text>
+<text x="190" y="262" font-size="12" fill="#1e2422" text-anchor="end">channel cut into</text><text x="190" y="277" font-size="12" fill="#1e2422" text-anchor="end">footwall by hot lava</text>
+<line x1="195" y1="268" x2="340" y2="255" stroke="#1e2422"/>
+<text x="20" y="352" font-size="11" fill="#5b6966">Schematic. Dense sulfide liquid (with Ni, Cu, PGE) sank to the floor of the lava pathway. Later folding and faulting moved it into today's ore 'shoots'.</text>
+</svg>

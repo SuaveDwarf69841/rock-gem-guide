@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="300" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Granite landforms to look for</text>
+<line x1="0" y1="220" x2="920" y2="220" stroke="#9aa39c"/>
+<path d="M30 220 C40 120 200 100 230 220 Z" fill="#e8c9b8" stroke="#8a6a5a"/>
+<path d="M60 160 C100 120 170 120 200 170" stroke="#8a6a5a" fill="none"/>
+<g fill="#e8c9b8" stroke="#8a6a5a"><ellipse cx="320" cy="200" rx="40" ry="20"/><ellipse cx="370" cy="198" rx="30" ry="22"/><ellipse cx="345" cy="165" rx="28" ry="18"/><ellipse cx="350" cy="137" rx="16" ry="12"/></g>
+<path d="M505 220 H650 V110 H500 C470 110 460 132 468 145 C530 160 548 205 505 220 Z" fill="#e8c9b8" stroke="#8a6a5a"/>
+<path d="M720 220 C720 150 760 130 820 130 C870 130 890 170 890 220 Z" fill="#e8c9b8" stroke="#8a6a5a"/>
+<g fill="#b59a88"><ellipse cx="770" cy="180" rx="16" ry="11"/><ellipse cx="820" cy="165" rx="12" ry="9"/><ellipse cx="850" cy="195" rx="14" ry="10"/></g>
+<g font-size="13" fill="#1e2422" text-anchor="middle">
+<text x="130" y="245" font-weight="bold">Dome (bornhardt)</text><text x="130" y="262" font-size="12" fill="#5b6966">sheet joints peel off</text>
+<text x="345" y="245" font-weight="bold">Tor</text><text x="345" y="262" font-size="12" fill="#5b6966">stacked corestones</text>
+<text x="560" y="245" font-weight="bold">Flared slope</text><text x="560" y="262" font-size="12" fill="#5b6966">e.g. Wave Rock</text>
+<text x="805" y="245" font-weight="bold">Tafoni</text><text x="805" y="262" font-size="12" fill="#5b6966">honeycomb hollows</text>
+</g>
+<text x="20" y="292" font-size="11" fill="#5b6966">Schematic. Flared slopes form where soil once held moisture against the rock base, weathering it into a concave curve.</text>
+</svg>

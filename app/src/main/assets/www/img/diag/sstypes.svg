@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="320" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Same family, different grains: what each landmark is made of</text>
+<g transform="translate(30,60)">
+<circle cx="90" cy="80" r="75" fill="#efe2c4" stroke="#9aa39c"/>
+<g fill="#f7f2e4" stroke="#b8a77a"><circle cx="60" cy="60" r="10"/><circle cx="85" cy="55" r="9"/><circle cx="110" cy="62" r="10"/><circle cx="70" cy="85" r="9"/><circle cx="95" cy="82" r="10"/><circle cx="120" cy="88" r="9"/><circle cx="60" cy="108" r="9"/><circle cx="88" cy="110" r="10"/><circle cx="115" cy="112" r="9"/></g>
+<text x="90" y="180" font-size="14" font-weight="bold" fill="#1e2422" text-anchor="middle">Quartz sandstone</text>
+<text x="90" y="198" font-size="12" fill="#5b6966" text-anchor="middle">rounded quartz grains</text><text x="90" y="214" font-size="12" fill="#5b6966" text-anchor="middle">Bungle Bungles, Blue Mountains</text>
+</g>
+<g transform="translate(340,60)">
+<circle cx="90" cy="80" r="75" fill="#e7c2a2" stroke="#9aa39c"/>
+<g stroke="#8a6a5a"><path d="M55 55 l14 -4 l6 12 l-14 4 z" fill="#f0b8a0"/><path d="M95 50 l12 3 l-3 12 l-12 -3 z" fill="#f7f2e4"/><path d="M60 95 l16 0 l0 10 l-16 0 z" fill="#f0b8a0"/><path d="M100 85 l12 6 l-5 10 l-12 -6 z" fill="#f7f2e4"/><path d="M80 115 l14 -3 l3 12 l-14 3 z" fill="#f0b8a0"/><path d="M118 110 l9 9 l-8 7 l-9 -9 z" fill="#f7f2e4"/></g>
+<text x="90" y="180" font-size="14" font-weight="bold" fill="#1e2422" text-anchor="middle">Arkose</text>
+<text x="90" y="198" font-size="12" fill="#5b6966" text-anchor="middle">angular quartz and pink feldspar</text><text x="90" y="214" font-size="12" fill="#5b6966" text-anchor="middle">Uluru</text>
+</g>
+<g transform="translate(650,60)">
+<circle cx="90" cy="80" r="75" fill="#c9a98a" stroke="#9aa39c"/>
+<g stroke="#6b5a4a"><ellipse cx="65" cy="60" rx="22" ry="16" fill="#9a9f9a"/><ellipse cx="115" cy="75" rx="18" ry="14" fill="#d9d4c3"/><ellipse cx="80" cy="105" rx="16" ry="12" fill="#b07a5a"/><ellipse cx="120" cy="110" rx="10" ry="8" fill="#6b6b6b"/><circle cx="50" cy="95" r="6" fill="#d9d4c3"/></g>
+<text x="90" y="180" font-size="14" font-weight="bold" fill="#1e2422" text-anchor="middle">Conglomerate</text>
+<text x="90" y="198" font-size="12" fill="#5b6966" text-anchor="middle">rounded pebbles and boulders</text><text x="90" y="214" font-size="12" fill="#5b6966" text-anchor="middle">Kata Tjuta</text>
+</g>
+<text x="20" y="312" font-size="11" fill="#5b6966">Schematic hand-lens views, not to scale. Grain size and type record how far and how fast the sediment travelled.</text>
+</svg>

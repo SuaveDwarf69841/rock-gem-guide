@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="360" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Regional zoning: pegmatites get richer in rare metals further from their source</text>
+<rect x="20" y="50" width="880" height="230" fill="#d9d3c4"/>
+<path d="M20 280 V130 C80 120 130 150 160 200 C180 240 190 270 200 280 Z" fill="#e7b9b0" stroke="#8e3b22" stroke-width="2"/>
+<text x="40" y="250" font-size="13" font-weight="bold" fill="#8e3b22">parent</text><text x="40" y="266" font-size="13" font-weight="bold" fill="#8e3b22">granite?</text>
+<g stroke-width="7" stroke-linecap="round">
+<path d="M220 120 L250 210" stroke="#b9b09c"/><path d="M245 100 L262 160" stroke="#b9b09c"/>
+<path d="M370 110 L395 220" stroke="#4b5fb0"/><path d="M400 150 L420 240" stroke="#4b5fb0"/>
+<path d="M530 100 L548 230" stroke="#3d6a4e"/><path d="M560 130 L578 210" stroke="#3d6a4e"/>
+<path d="M690 90 L708 230" stroke="#d3a33c"/><path d="M720 120 L736 250" stroke="#d3a33c"/>
+<path d="M845 140 L858 220" stroke="#8e3b22"/>
+</g>
+<g font-size="12" fill="#1e2422" text-anchor="middle">
+<text x="245" y="300" font-weight="bold">barren</text><text x="245" y="316">quartz, feldspar,</text><text x="245" y="331">mica</text>
+<text x="395" y="300" font-weight="bold">beryl</text><text x="395" y="316">Be</text>
+<text x="555" y="300" font-weight="bold">beryl–columbite</text><text x="555" y="316">Be, Nb, Ta</text>
+<text x="712" y="300" font-weight="bold">spodumene, tantalite</text><text x="712" y="316">Li, Ta, Sn</text>
+<text x="852" y="300" font-weight="bold">pollucite</text><text x="852" y="316">Cs, Li, Ta</text>
+</g>
+<path d="M220 72 H860" stroke="#1e2422" stroke-width="1.5"/><path d="M852 66 l10 6 l-10 6" fill="#1e2422"/>
+<text x="540" y="64" font-size="12" text-anchor="middle" fill="#1e2422">increasing distance and fractionation, fewer but richer dykes</text>
+<text x="20" y="352" font-size="11" fill="#5b6966">Classic model after Černý and the USGS LCT model. Some Archean WA fields may instead come straight from melting of the crust, with no single parent granite.</text>
+</svg>

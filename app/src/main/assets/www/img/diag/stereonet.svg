@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="380" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">A stereonet: plotting planes as great circles and poles</text>
+<circle cx="210" cy="205" r="150" fill="#fff" stroke="#1e2422" stroke-width="2"/>
+<g stroke="#d9d3c4"><path d="M60 205 H360 M210 55 V355"/></g>
+<text x="210" y="48" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e2422">N</text>
+<text x="368" y="210" font-size="12" fill="#1e2422">E</text><text x="44" y="210" font-size="12" fill="#1e2422">W</text><text x="205" y="372" font-size="12" fill="#1e2422">S</text>
+<path d="M285 75 A170 170 0 0 1 135 335" fill="none" stroke="#8e3b22" stroke-width="3"/>
+<path d="M135 75 A260 260 0 0 1 285 335" fill="none" stroke="#4b5fb0" stroke-width="3" transform="rotate(20 210 205)"/>
+<circle cx="135" cy="248" r="7" fill="#8e3b22"/>
+<circle cx="78" cy="222" r="7" fill="#4b5fb0"/>
+<circle cx="257" cy="289" r="6" fill="#d3a33c" stroke="#1e2422"/>
+<g font-size="13" fill="#1e2422">
+<text x="430" y="80" font-weight="bold">Reading the net</text>
+<text x="430" y="104">• The circle is a view looking down into a lower hemisphere.</text>
+<text x="430" y="128">• A plane plots as a curved great circle: steep planes</text>
+<text x="444" y="146">plot near the centre line, gentle ones near the rim.</text>
+<text x="430" y="170">• Its pole (the line at right angles) plots as a dot on</text>
+<text x="444" y="188">the opposite side; many poles show patterns at a glance.</text>
+<text x="430" y="212">• Two planes cross at a point: their line of intersection,</text>
+<text x="444" y="230">such as a fold axis or where two veins meet.</text>
+<text x="430" y="260"><tspan fill="#8e3b22" font-weight="bold">Red</tspan> and <tspan fill="#4b5fb0" font-weight="bold">blue</tspan>: two veins and their poles.</text>
+<text x="430" y="284"><tspan fill="#9a6d12" font-weight="bold">Gold dot</tspan>: their intersection line, a likely ore shoot</text>
+<text x="444" y="302">plunge direction.</text>
+<text x="430" y="332" fill="#5b6966">Equal-area (Schmidt) nets are used for counting data;</text>
+<text x="430" y="350" fill="#5b6966">free apps and software now do the plotting.</text>
+</g>
+</svg>

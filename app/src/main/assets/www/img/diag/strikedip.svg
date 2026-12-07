@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="360" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Measuring a dipping bed: strike, dip and dip direction</text>
+<path d="M60 240 L330 150 L520 230 L250 320 Z" fill="#d9cdb8" stroke="#9a6d12" stroke-width="2"/>
+<path d="M60 240 L330 150 L330 115 L60 205 Z" fill="#e9dfc8" stroke="#9a6d12"/>
+<path d="M90 230 L370 137" stroke="#3d6a4e" stroke-width="4"/>
+<text x="210" y="168" font-size="13" font-weight="bold" fill="#3d6a4e" transform="rotate(-18 210 168)">strike (horizontal line on the bed)</text>
+<path d="M230 195 L310 262" stroke="#8e3b22" stroke-width="4"/><path d="M302 266 l14 0 l-6 -12 z" fill="#8e3b22"/>
+<text x="320" y="252" font-size="13" font-weight="bold" fill="#8e3b22">dip direction</text>
+<path d="M230 195 L330 195" stroke="#1e2422" stroke-dasharray="5 4"/><path d="M290 195 A60 60 0 0 1 280 230" fill="none" stroke="#1e2422"/>
+<text x="296" y="222" font-size="12" fill="#1e2422">dip angle</text>
+<path d="M60 90 l0 -30" stroke="#1e2422" stroke-width="2"/><path d="M54 66 l6 -12 l6 12z" fill="#1e2422"/><text x="54" y="100" font-size="13" font-weight="bold" fill="#1e2422">N</text>
+<g font-size="13" fill="#1e2422">
+<text x="560" y="80" font-weight="bold">How to measure</text>
+<text x="560" y="104">1. Lay the compass edge on the bed and level it:</text>
+<text x="578" y="122">that horizontal line is the strike.</text>
+<text x="560" y="146">2. Turn the compass on edge, square to strike,</text>
+<text x="578" y="164">and read the clinometer: that is the dip.</text>
+<text x="560" y="188">3. Note which way the bed slopes down.</text>
+<text x="560" y="220" font-weight="bold">Two common ways to write it</text>
+<text x="560" y="244">Dip/dip direction: 35/120 (dips 35° towards 120°)</text>
+<text x="560" y="268">Right-hand rule strike/dip: 030/35</text>
+<text x="578" y="286">(dip is 90° clockwise from strike)</text>
+<text x="560" y="310" fill="#5b6966">Always correct for magnetic declination,</text>
+<text x="560" y="328" fill="#5b6966">and avoid steel, vehicles and magnetic rocks.</text>
+</g>
+</svg>

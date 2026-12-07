@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="360" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Reading the signs of old glaciers</text>
+<g transform="translate(20,50)">
+<text x="0" y="14" font-size="14" font-weight="bold" fill="#1e2422">Cirque and moraine lake</text>
+<path d="M0 220 L0 60 C40 40 70 160 140 170 L220 170 C230 150 250 150 260 170 L280 220 Z" fill="#c9c4b5"/>
+<path d="M60 170 C90 180 160 180 220 170 L220 168 L60 168 Z" fill="#7aa0c4"/>
+<path d="M210 170 C225 150 245 150 260 170 Z" fill="#a89d80"/>
+<text x="70" y="200" font-size="12" fill="#1e2422">cirque lake</text><text x="200" y="140" font-size="12" fill="#1e2422">moraine</text>
+<text x="0" y="250" font-size="12" fill="#5b6966">Ice carves a bowl; rubble left at</text><text x="0" y="266" font-size="12" fill="#5b6966">its edge dams a lake (Blue Lake).</text>
+</g>
+<g transform="translate(330,50)">
+<text x="0" y="14" font-size="14" font-weight="bold" fill="#1e2422">Striated pavement</text>
+<rect x="0" y="60" width="260" height="140" fill="#cfc8b8" rx="6"/>
+<g stroke="#7a705a" stroke-width="2"><line x1="20" y1="80" x2="230" y2="110"/><line x1="15" y1="110" x2="240" y2="140"/><line x1="30" y1="140" x2="245" y2="170"/><line x1="20" y1="165" x2="200" y2="190"/></g>
+<path d="M200 40 l40 6 l-8 -10" stroke="#2e6fae" stroke-width="3" fill="none"/><text x="140" y="38" font-size="12" fill="#2e6fae">ice flow</text>
+<text x="0" y="250" font-size="12" fill="#5b6966">Stones frozen into the ice scratch</text><text x="0" y="266" font-size="12" fill="#5b6966">parallel grooves (Hallett Cove).</text>
+</g>
+<g transform="translate(640,50)">
+<text x="0" y="14" font-size="14" font-weight="bold" fill="#1e2422">Tillite and erratics</text>
+<rect x="0" y="60" width="260" height="140" fill="#9a958a"/>
+<g fill="#d9d4c3" stroke="#6b6b6b"><ellipse cx="40" cy="90" rx="14" ry="9"/><ellipse cx="120" cy="150" rx="22" ry="14"/><ellipse cx="200" cy="100" rx="9" ry="7"/><ellipse cx="70" cy="170" rx="8" ry="6"/><ellipse cx="220" cy="170" rx="16" ry="10"/><ellipse cx="160" cy="80" rx="6" ry="5"/></g>
+<text x="0" y="250" font-size="12" fill="#5b6966">Unsorted mud full of mixed boulders;</text><text x="0" y="266" font-size="12" fill="#5b6966">big boulders far from home = erratics.</text>
+</g>
+<text x="20" y="350" font-size="11" fill="#5b6966">Schematic, not to scale.</text>
+</svg>

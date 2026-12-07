@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="300" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Three ice ages recorded in Australian rocks</text>
+<line x1="60" y1="150" x2="880" y2="150" stroke="#1e2422" stroke-width="2"/>
+<g font-size="12" fill="#5b6966" text-anchor="middle"><text x="60" y="172">700 Ma</text><text x="352" y="172">450 Ma</text><text x="645" y="172">200 Ma</text><text x="880" y="172">today</text></g>
+<g stroke="#9aa39c"><line x1="352" y1="144" x2="352" y2="156"/><line x1="645" y1="144" x2="645" y2="156"/></g>
+<rect x="60" y="125" width="76" height="25" rx="4" fill="#7aa0c4"/>
+<rect x="524" y="125" width="34" height="25" rx="4" fill="#7aa0c4"/>
+<rect x="872" y="125" width="8" height="25" rx="2" fill="#7aa0c4"/>
+<g font-size="13" fill="#1e2422">
+<text x="60" y="70" font-weight="bold">Cryogenian (~720–635 Ma)</text><text x="60" y="88">'Snowball Earth' tillites in the</text><text x="60" y="104">Flinders Ranges, SA</text>
+<text x="470" y="70" font-weight="bold">Permian (~300–280 Ma)</text><text x="470" y="88">Gondwana ice sheet: striated pavements</text><text x="470" y="104">at Hallett Cove and Selwyn's Rock, SA</text>
+<text x="700" y="215" font-weight="bold">Pleistocene (last ~2 Ma)</text><text x="700" y="233">small glaciers on the Kosciuszko</text><text x="700" y="249">Main Range and in Tasmania</text>
+</g>
+<g stroke="#1e2422"><line x1="107" y1="110" x2="107" y2="125"/><line x1="541" y1="110" x2="541" y2="125"/><path d="M876 152 L820 200" fill="none"/></g>
+<text x="20" y="290" font-size="11" fill="#5b6966">Timeline schematic; blue bars mark glaciations (widths not exact).</text>
+</svg>

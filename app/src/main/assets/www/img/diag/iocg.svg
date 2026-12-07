@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="380" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Finding an IOCG deposit through cover (Olympic Dam style)</text>
+<path d="M20 100 H330 C380 100 390 60 425 60 C460 60 470 100 520 100 H900" fill="none" stroke="#3d6a4e" stroke-width="2.5"/>
+<text x="560" y="93" font-size="12" fill="#3d6a4e">gravity high (dense hematite)</text>
+<path d="M20 128 H330 C380 128 390 92 425 92 C460 92 470 128 520 128 H900" fill="none" stroke="#4b5fb0" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="560" y="121" font-size="12" fill="#4b5fb0">magnetic high (magnetite at depth)</text>
+<rect x="20" y="140" width="880" height="80" fill="#e9dfc8"/>
+<g stroke="#c9b996"><path d="M20 160 H900 M20 180 H900 M20 200 H900"/></g>
+<text x="40" y="186" font-size="12" fill="#1e2422">younger sedimentary cover, hundreds of metres thick (no surface outcrop)</text>
+<rect x="20" y="220" width="880" height="130" fill="#e7b9b0"/>
+<text x="40" y="340" font-size="12" font-weight="bold" fill="#8e3b22">Mesoproterozoic granite (about 1.59 billion years old)</text>
+<path d="M330 220 C320 260 330 300 360 340 L500 340 C520 300 515 260 500 220 Z" fill="#7a3a24"/>
+<g fill="#d3a33c"><circle cx="380" cy="240" r="5"/><circle cx="420" cy="260" r="6"/><circle cx="460" cy="245" r="4"/><circle cx="400" cy="290" r="5"/><circle cx="450" cy="300" r="6"/></g>
+<path d="M360 340 C380 345 470 345 500 340 L495 350 L365 350 Z" fill="#1e2422"/>
+<text x="560" y="250" font-size="12" fill="#1e2422">hematite breccia with copper sulfides,</text>
+<text x="560" y="265" font-size="12" fill="#1e2422">uranium, gold and silver</text>
+<text x="560" y="300" font-size="12" fill="#1e2422">deeper magnetite-rich zone</text>
+<line x1="555" y1="296" x2="500" y2="345" stroke="#1e2422"/>
+<line x1="555" y1="257" x2="505" y2="262" stroke="#1e2422"/>
+<text x="20" y="372" font-size="11" fill="#5b6966">Schematic. Coincident gravity and magnetic anomalies were drilled to find Olympic Dam (1975), Prominent Hill (2001) and Carrapateena (2005).</text>
+</svg>

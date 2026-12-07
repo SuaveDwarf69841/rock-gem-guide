@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="380" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Why satellites can 'see' minerals: absorption features in reflected light</text>
+<line x1="80" y1="300" x2="880" y2="300" stroke="#1e2422" stroke-width="2"/><line x1="80" y1="60" x2="80" y2="300" stroke="#1e2422" stroke-width="2"/>
+<g font-size="12" fill="#1e2422" text-anchor="middle">
+<text x="80" y="318">0.4</text><text x="213" y="318">0.8</text><text x="347" y="318">1.2</text><text x="480" y="318">1.6</text><text x="613" y="318">2.0</text><text x="747" y="318">2.4</text>
+</g>
+<text x="480" y="340" font-size="12" text-anchor="middle" fill="#5b6966">wavelength (micrometres): visible light ends at about 0.7</text>
+<text x="30" y="180" font-size="12" fill="#5b6966" transform="rotate(-90 30 180)" text-anchor="middle">reflectance</text>
+<g fill="#4b5fb0" opacity=".14"><rect x="120" y="60" width="27" height="240"/><rect x="157" y="60" width="20" height="240"/><rect x="200" y="60" width="33" height="240"/></g>
+<g fill="#d3a33c" opacity=".2"><rect x="480" y="60" width="33" height="240"/><rect x="661" y="60" width="13" height="240"/><rect x="675" y="60" width="13" height="240"/><rect x="691" y="60" width="17" height="240"/><rect x="711" y="60" width="22" height="240"/><rect x="735" y="60" width="21" height="240"/></g>
+<text x="176" y="76" font-size="11" text-anchor="middle" fill="#4b5fb0">ASTER VNIR (3 bands)</text>
+<text x="700" y="76" font-size="11" text-anchor="middle" fill="#9a6d12">ASTER SWIR (6 bands)</text>
+<path d="M80 250 C130 248 150 230 175 240 C190 246 200 150 230 130 C300 120 360 140 420 175 C470 205 520 190 560 215 C600 240 650 250 700 255 C760 262 820 266 880 268" fill="none" stroke="#3d6a4e" stroke-width="3"/>
+<text x="250" y="120" font-size="12" fill="#3d6a4e">green vegetation (bright in near-infrared)</text>
+<path d="M80 280 C110 278 140 250 170 215 C190 200 205 205 220 225 C240 245 260 220 300 190 C360 160 420 150 480 150 C540 152 600 160 650 165 C700 170 760 175 880 180" fill="none" stroke="#8e3b22" stroke-width="3"/>
+<text x="232" y="250" font-size="12" fill="#8e3b22">iron oxide dip near 0.9</text>
+<path d="M80 200 C200 160 350 130 480 120 C560 115 600 118 640 125 C660 140 668 175 678 175 C690 175 700 135 720 130 C760 128 820 140 880 150" fill="none" stroke="#9a6d12" stroke-width="3"/>
+<text x="560" y="100" font-size="12" fill="#9a6d12">clay (kaolinite) dip near 2.2</text>
+<text x="20" y="368" font-size="11" fill="#5b6966">Schematic spectra. Ratios of ASTER's SWIR bands map clays, micas and carbonates; VNIR bands map iron oxides.</text>
+</svg>

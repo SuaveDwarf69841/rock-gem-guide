@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="400" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">How weathering zones a copper deposit (supergene profile)</text>
+<rect x="60" y="50" width="380" height="50" fill="#9a5a2a"/>
+<rect x="60" y="100" width="380" height="60" fill="#d9c7a8"/>
+<rect x="60" y="160" width="380" height="70" fill="#5ea37a"/>
+<rect x="60" y="230" width="380" height="40" fill="#3a3f5a"/>
+<rect x="60" y="270" width="380" height="100" fill="#b89a46"/>
+<path d="M60 230 H440" stroke="#4b5fb0" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="448" y="234" font-size="12" fill="#4b5fb0">water table</text>
+<g font-size="13" fill="#1e2422">
+<text x="540" y="72" font-weight="bold">Gossan / ironstone cap</text><text x="540" y="90">rusty boxwork of goethite and hematite</text>
+<text x="540" y="122" font-weight="bold">Leached zone</text><text x="540" y="140">copper washed downward by acid water</text>
+<text x="540" y="186" font-weight="bold">Oxide zone</text><text x="540" y="204">malachite, azurite, chrysocolla, cuprite,</text><text x="540" y="220">native copper, atacamite in salty settings</text>
+<text x="540" y="250" font-weight="bold">Supergene enrichment blanket</text><text x="540" y="268">chalcocite and covellite replace primary sulfides</text>
+<text x="540" y="310" font-weight="bold">Primary (hypogene) ore</text><text x="540" y="328">chalcopyrite, bornite, pyrite: unweathered</text>
+</g>
+<g stroke="#1e2422"><path d="M440 75 H530 M440 130 H530 M440 195 H530 M440 250 H530 M440 320 H530"/></g>
+<path d="M250 110 V220" stroke="#fbfbf8" stroke-width="3"/><path d="M243 212 l7 14 l7 -14 z" fill="#fbfbf8"/>
+<text x="20" y="392" font-size="11" fill="#5b6966">Schematic. Rich oxide and enrichment zones made the early fortunes at Burra, Kapunda and many other Australian copper mines.</text>
+</svg>

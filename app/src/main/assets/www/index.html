@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1e2422">
+<title>Rock &amp; Gem Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+/* VOICE: a field guide in your pocket: quick, calm, factual.
+   IDEA: specimen drawer: each entry is a labelled specimen tray with its own crystal.
+   PICTURE: the search list itself; each detail page opens on a large drawn crystal in the specimen's colour.
+   COLOUR and TYPE: deep basalt-green header band; teal minerals, garnet gems, ochre rocks. Outfit + Source Sans 3.
+   LAYOUT: sticky search + filter chips on top, one-column list, full-screen detail with a back button. */
+:root{color-scheme:light dark;--bg:light-dark(#eceee7,#121614);--card:light-dark(#fbfbf8,#1b201e);--ink:light-dark(#1e2422,#e8eae4);--mute:light-dark(#5d6660,#9aa39c);--line:light-dark(#d6dad1,#2b322f);--band:#1e2422;--bandink:#eceee7;--gold:#d3a33c;--goldt:light-dark(#9a6d12,#d3a33c);--act:light-dark(#3d6a4e,#8fc29f);
+--M:light-dark(#2e7f72,#6cc6b6);--G:light-dark(#4b5fb0,#9aa9ff);--R:light-dark(#8e3b22,#e0896a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',system-ui,sans-serif;margin:0;text-wrap:balance}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;background:var(--band);color:var(--bandink);padding:14px max(4vw,14px) 10px;box-shadow:0 2px 12px #0003}
+.brand{display:flex;align-items:center;gap:10px;margin:0 auto 10px;max-width:760px}
+.brand h1{font-size:22px;font-weight:800;letter-spacing:-.01em}
+.nav{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}.gbtn.alt{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.ptabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}.ptabs button{flex:none;min-width:52px;height:42px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 15px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;cursor:pointer}.ptabs button[aria-pressed=true]{background:var(--band);color:var(--bandink);border-color:var(--band)}
+.stabs{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 10px}.stabs button{height:38px;padding:0 12px;border-radius:19px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px 'Atkinson Hyperlegible',sans-serif;cursor:pointer}.stabs button[aria-pressed=true]{background:var(--R);border-color:var(--R);color:light-dark(#fff,#0f1514)}
+.permit{background:var(--band);color:var(--bandink);border-radius:16px;padding:16px 18px;margin-bottom:10px}.permit h3{color:var(--gold);font-size:14px;font-family:inherit;font-weight:600;margin:0 0 2px}.permit b{font:800 22px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;display:block;margin-bottom:6px}.permit dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px}.permit dt{color:#a9bab6}.permit dd{margin:0}
+.ul{margin:0;padding-left:20px}.ul li{margin:4px 0}
+.spot .row2{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.btn{display:inline-flex;align-items:center;height:40px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px 'Atkinson Hyperlegible',sans-serif;text-decoration:none;cursor:pointer}.btn.pr{background:var(--band);color:var(--bandink);border-color:var(--band)}
+.tip{margin-top:8px;padding:8px 12px;border-left:3px solid var(--R);background:var(--bg);border-radius:0 10px 10px 0;font-size:15px}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line);cursor:pointer}.chk label:first-of-type{border-top:0}.chk input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--M)}
+.fm{display:grid;gap:8px}.fm input,.fm textarea{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px;padding:8px 10px}.fm label{font-size:13px;color:var(--mute);font-weight:600}
+.find{border-top:1px solid var(--line);padding:10px 0}.find:first-child{border-top:0}.find b{font-family:'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}.find small{color:var(--mute)}
+.zb{position:absolute;right:10px;top:10px;display:grid;gap:6px}.zb button{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 20px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;cursor:pointer;box-shadow:0 2px 6px #0002}
+.legend{display:flex;flex-wrap:wrap;gap:6px}.legend button{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:2px 12px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 13px 'Atkinson Hyperlegible',sans-serif;cursor:pointer;opacity:.45}.legend button[aria-pressed=true]{opacity:1}.legend i{width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #0003}
+.pinrow{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer;width:100%;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0;color:inherit;font:inherit}
+.pinrow i{flex:none;width:12px;height:12px;border-radius:50%;margin-top:6px}.pinrow small{display:block;color:var(--mute)}
+.warnb{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:10px;background:light-dark(#fde8e8,#3a1a1e);color:light-dark(#8a1020,#ff9aa8);font-size:13px;font-weight:600}
+.lic{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px;background:var(--bg)}.lic b{font:700 17px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}.lic img{max-width:100%;border-radius:10px;margin-top:8px;display:block}
+.st-ok{color:var(--M);font-weight:700}.st-soon{color:#c07a10;font-weight:700}.st-exp{color:var(--G);font-weight:700}
+.fm select{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px;padding:8px 10px}
+.mapw{position:relative;background:light-dark(#dfe9ee,#14222a);border:1px solid var(--line);border-radius:16px;overflow:hidden;touch-action:none;height:min(62vh,520px)}
+.mapw svg{width:100%;height:100%;display:block;cursor:grab}
+.mapw .st{fill:light-dark(#f3efe4,#22302c);stroke:light-dark(#9aa79f,#4a5a55);stroke-linejoin:round}
+.mapw .st.on{fill:light-dark(#fffaf0,#2c3f39)}
+.mapw .pin{stroke:#fff;cursor:pointer}.mapw .pin.sel{stroke:#111}
+.mapw .lbl{font-family:'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;font-weight:700;fill:light-dark(#8a7f68,#7f9a8f);pointer-events:none}
+.mctl{position:absolute;right:8px;bottom:8px;display:grid;gap:6px}.mctl button{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 20px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;cursor:pointer;box-shadow:0 2px 6px #0002}
+.mleg{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.mleg button{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 10px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 13px 'Atkinson Hyperlegible',sans-serif;cursor:pointer}.mleg button[aria-pressed=false]{opacity:.45;text-decoration:line-through}.mleg i{width:12px;height:12px;border-radius:50%;flex:none}
+.pcard{border-left:6px solid var(--pc)}.pmeta{font-size:13px;color:var(--mute);margin:2px 0 8px}
+.mlist{font-size:15px}.mlist button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:8px;align-items:center;min-height:44px;padding:7px 0;border-top:1px solid var(--line);width:100%}.mlist i{width:10px;height:10px;border-radius:50%;flex:none}.mlist small{color:var(--mute);margin-left:auto;white-space:nowrap;padding-left:8px}
+.permit-card{background:#1e2422;color:#eef4f2;border-radius:16px;padding:16px 18px;margin-bottom:10px}.permit-card h4{margin:0;font:800 20px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}.permit-card .ok{color:#9fd3a9}.permit-card .warn2{color:#ffcf6b}.permit-card .bad{color:#ff8a8a}.permit-card img{width:100%;border-radius:10px;margin-top:10px;max-height:240px;object-fit:cover}
+#pfull{position:fixed;inset:0;z-index:30;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px}#pfull[hidden]{display:none}#pfull img{max-width:100%;max-height:78vh;object-fit:contain}#pfull p{color:#fff;text-align:center;margin:0}
+.fm select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px;padding:8px}
+.gbtn{flex:none;display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:18px;background:var(--gold);color:#0f1514;font:700 14px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;text-decoration:none}
+.sub{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}.sub button{height:34px;padding:0 12px;border-radius:17px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px 'Atkinson Hyperlegible',sans-serif;cursor:pointer}.sub button[aria-pressed=true]{background:var(--R);border-color:var(--R);color:light-dark(#fff,#0f1514)}
+.mohst{width:100%;border-collapse:collapse;font-size:15px}.mohst td{padding:7px 6px;border-top:1px solid var(--line)}.mohst td:first-child{font:800 18px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;width:2.2em;text-align:center}.mohst a{font-weight:600}.mohst small{color:var(--mute)}
+.gd p+p{margin-top:8px}.gd ul{margin:6px 0 0;padding-left:20px}
+.inner{max-width:760px;margin:0 auto}
+.search{position:relative}
+.search input{width:100%;height:50px;border-radius:14px;border:0;padding:0 46px 0 46px;font:inherit;font-size:17px;background:#fff;color:#14201e;outline:none}
+.search input:focus-visible{box-shadow:0 0 0 3px var(--gold)}
+.search svg{position:absolute;left:14px;top:14px;width:22px;height:22px;stroke:#5b6966}
+.clear{position:absolute;right:4px;top:3px;width:44px;height:44px;border:0;background:none;font-size:22px;color:#5b6966;cursor:pointer;display:none}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chips button{flex:none;height:36px;padding:0 14px;border-radius:18px;border:1px solid #3a4a47;background:transparent;color:var(--bandink);font:600 14px 'Atkinson Hyperlegible',sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--bandink);color:var(--band);border-color:var(--bandink)}
+.chips button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+main{max-width:760px;margin:0 auto;padding:10px max(4vw,14px) 40px}
+.count{font-size:13px;color:var(--mute);margin:6px 2px 8px}
+.row{display:flex;align-items:center;gap:14px;padding:10px 12px;min-height:68px;background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;text-decoration:none}
+.row:focus-visible{outline:3px solid var(--M)}
+.row:active{transform:scale(.99)}
+.ic{width:44px;height:44px;flex:none}
+.rt{flex:1}
+.rt b{display:block;font:700 17px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}
+.rt small{display:block;color:var(--mute);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{font-weight:600}.tM{color:var(--M)}.tG{color:var(--G)}.tR{color:var(--R)}
+.hb{flex:none;font:700 13px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;color:var(--mute);text-align:right;white-space:nowrap}
+.chips .idb{border-color:var(--gold);color:var(--gold)}.chips .idb[aria-expanded=true]{background:var(--gold);color:#0f1514}
+.idp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:8px 0 6px}
+.idp h3{font-size:17px;margin-bottom:2px}.idp p{margin:0 0 8px;font-size:14px;color:var(--mute)}
+.grp{margin-top:10px}.grp>span{display:block;font-size:13px;font-weight:600;color:var(--mute);margin-bottom:5px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{min-height:38px;padding:4px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px 'Atkinson Hyperlegible',sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg i{width:12px;height:12px;border-radius:50%;border:1px solid #0003}
+.idr{margin-top:12px;height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:none;color:var(--ink);font:600 14px 'Atkinson Hyperlegible',sans-serif;cursor:pointer}
+.photo{margin:6px 0 0;border-radius:20px;overflow:hidden;background:var(--sw);border:1px solid var(--line)}
+.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.photo figcaption{font-size:12px;color:var(--mute);padding:6px 12px;background:var(--card)}
+.photo figcaption a{color:inherit}
+.thumb{width:48px;height:48px;flex:none;border-radius:10px;object-fit:cover;background:var(--line)}
+.fav{position:relative;z-index:1;margin-top:12px;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px 'Atkinson Hyperlegible',sans-serif;cursor:pointer}
+.fav[aria-pressed=true]{background:#e2b55c;border-color:#e2b55c;color:#2a1f08}
+.star{color:#d9a32a;font-size:15px;margin-left:4px}
+.warn{border-left:4px solid var(--G)}
+.f.tap{cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+.f.tap>span::after{content:" ⓘ";color:var(--M)}
+.f.tap:focus-visible,.term:focus-visible{outline:3px solid var(--M)}
+.term{all:unset;cursor:pointer;color:inherit;text-decoration:underline dotted;text-decoration-color:var(--M);text-decoration-thickness:2px;text-underline-offset:3px}
+a.ent{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.locs a{color:inherit;text-decoration:none}.locs a span{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.locs a i{font-style:normal;font-size:12px;color:var(--M);margin-left:6px;white-space:nowrap}
+#sheet{position:fixed;inset:0;z-index:40;display:flex;align-items:flex-end;justify-content:center;background:#0008}
+#sheet[hidden]{display:none}
+.sp{background:var(--card);color:var(--ink);width:min(760px,100%);max-height:82vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px 20px calc(24px + env(safe-area-inset-bottom));box-shadow:0 -8px 30px #0005}
+.sp h3{font-size:22px;margin:0 40px 8px 0}.sp p{margin:0 0 12px}
+.sp .x{position:sticky;top:0;float:right;width:44px;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer}
+.simr{display:flex;flex-wrap:wrap;gap:8px}
+.simr a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 14px 4px 6px;border-radius:22px;border:1px solid var(--line);background:var(--bg);text-decoration:none;font-weight:600}
+.simr svg{width:30px;height:30px}
+.ety{font-size:15px;color:var(--mute);margin-top:10px}
+.empty{text-align:center;color:var(--mute);padding:40px 10px}
+#detail{max-width:760px;margin:0 auto;padding:0 max(4vw,14px) 48px}
+.back{display:inline-flex;align-items:center;gap:6px;height:44px;margin:10px 0 4px;padding:0 14px 0 8px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px 'Atkinson Hyperlegible',sans-serif;cursor:pointer}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin-top:6px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-40px;top:-40px;width:260px;height:260px;border-radius:50%;background:var(--sw);opacity:.18}
+.hero h2{font-size:clamp(32px,8vw,48px);line-height:1.05;font-weight:800}
+.hero .aka{color:var(--mute);margin-top:6px}
+.pill{display:inline-block;margin-bottom:10px;padding:3px 10px;border-radius:12px;font:700 13px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;color:light-dark(#fff,#0f1514)}
+.pM{background:var(--M)}.pG{background:var(--G)}.pR{background:var(--R)}
+.hero svg{width:150px;height:150px;position:relative;filter:drop-shadow(0 8px 10px #0003)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}
+.f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.f span{display:block;font-size:13px;color:var(--mute)}
+.f b{font-weight:600}
+.f.w{grid-column:1/-1}
+.mohs{display:flex;gap:3px;margin-top:8px}
+.mohs i{flex:1;height:10px;border-radius:3px;background:var(--line)}
+.mohs i.on{background:var(--c)}
+.mohs+small{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:2px}
+section.s{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:10px}
+section.s h3{font-size:19px;margin-bottom:6px}
+section.s p{margin:0;max-width:68ch}
+.locs{list-style:none;margin:0;padding:0}
+.locs li{padding:9px 0;border-top:1px solid var(--line);display:flex;gap:10px;align-items:baseline}
+.locs li:first-child{border-top:0}
+.locs li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--mute);transform:translateY(-1px)}
+.locs li.au::before{background:var(--R)}
+.locs em{margin-left:auto;font-style:normal;font-size:13px;font-weight:600;color:var(--R);white-space:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.links a{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:12px;background:var(--band);color:var(--bandink);text-decoration:none;font-weight:600}
+.src{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr) 96px;padding:16px}.hero svg{width:96px;height:96px}}
+@media(prefers-reduced-motion:no-preference){#detail.in{animation:up .22s ease-out}@keyframes up{from{opacity:0;transform:translateY(12px)}}}
+.mfbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin:0 0 10px;align-items:end}.mfbar label{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--mute);font-weight:600}.mfbar select{font:inherit;font-size:16px;min-height:44px;padding:6px 8px;border-radius:10px;border:1px solid var(--line,#ccc);background:var(--card,#fff);color:var(--ink,inherit)}.mfbar .btn{min-height:44px}
+.qimg{width:100%;max-height:340px;object-fit:contain;border-radius:12px;background:#0002}.qopts{display:grid;gap:8px}.qo{min-height:48px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 16px 'Atkinson Hyperlegible',sans-serif;text-align:left;cursor:pointer}.qo.right{background:var(--act);color:#fff;border-color:var(--act)}.qo.wrong{background:#c0392b;color:#fff;border-color:#c0392b}.qres{font-weight:700;margin:10px 0}.qres.ok{color:var(--act)}.qres.bad{color:#c0392b}
+.lprog{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.lprog i{display:block;height:100%;background:var(--act)}.lmods{display:grid;gap:8px}.lmod{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none}.lmod .ln{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--band);color:var(--bandink);font:700 16px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}.lmod.pass .ln{background:var(--act);color:#fff}.lmod b{display:block;font:700 17px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}.lmod small{display:block;color:var(--mute);font-size:14px;line-height:1.4}.lmod .lmeta{margin-top:3px;font-weight:600}.lul{padding-left:20px;margin:6px 0}.lul li{margin:6px 0}.ltip{background:var(--bg);border-left:4px solid var(--gold);padding:8px 12px;border-radius:8px}.lq{margin-bottom:14px}.wzr{display:flex;align-items:center;gap:10px;padding:8px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;margin-bottom:6px}.wzr img,.rk img{width:48px;height:48px;object-fit:cover;border-radius:10px;flex:none}.wzr span{flex:1}.wzr small{display:block;color:var(--mute)}.wzr em{font-style:normal;font-weight:700;color:var(--act)}.rk{display:flex;gap:10px;align-items:center;text-decoration:none}.rk small{color:var(--mute)}.lref{font-size:14px;word-break:break-word}.lmodel{border-top:1px solid var(--line);padding:12px 0}.lmodel h4{margin:0;font:700 18px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}
+.lfig{margin:12px 0 4px}.lzoom{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:zoom-in;overflow:hidden}.lfig img{display:block;width:100%;height:auto}.lfig figcaption{font-size:14px;margin-top:6px;line-height:1.45}.lfig small{display:block;color:var(--mute);font-size:12px;margin-top:2px}.lfig small a{color:inherit}.ldeep{border-left:4px solid #8a4aa0}#zoom{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;overflow:auto}#zoom img{max-width:100%;max-height:80vh;background:#fff;border-radius:8px;touch-action:pinch-zoom}#zoom p{color:#fff;font-size:15px;max-width:700px}#zx{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;font-size:26px;background:#fff;cursor:pointer}
+[hidden]{display:none!important}
+.fcard{display:flex;flex-direction:column;gap:10px;width:100%;min-height:200px;padding:20px;border-radius:16px;border:1px solid var(--line,#ccc);background:var(--card,#fff);color:inherit;text-align:left;font:inherit;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}.fcard b{font-size:24px}.fcard small{color:var(--mute)}.fch{color:var(--mute);margin-top:auto}.fcx{font-size:16px;line-height:1.5}
+#gst path{stroke-width:inherit}#msvg{user-select:none;-webkit-user-select:none;touch-action:none}.thumb{object-fit:cover}
+
+/* ---- Field-notebook redesign ---- */
+body{font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',system-ui,sans-serif}
+.top{box-shadow:none;padding-bottom:16px}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:linear-gradient(to bottom,#8e3b22 0 1px,#c9813f 1px 2.5px,#d3a33c 2.5px 3.5px,#e8d6a8 3.5px 4.5px,#6d7a5e 4.5px 5.5px,#3d4a44 5.5px 7px)}
+.brand h1{font:700 28px/1 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;letter-spacing:.01em}
+.brand svg polygon:first-child{fill:var(--gold)}
+.search input{border-radius:8px}
+.chips button{border-radius:6px;height:34px;border-color:#4a5550;font-weight:700}
+.chips button[aria-pressed=true]{background:var(--gold);color:#1e2422;border-color:var(--gold)}
+.chips .idb{border-color:var(--gold);color:var(--gold)}.chips .idb[aria-expanded=true]{background:var(--gold);color:#1e2422}
+.gbtn{border-radius:6px;background:var(--gold);color:#1e2422;font:700 16px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;letter-spacing:.02em}
+.gbtn.alt{color:var(--gold);border-color:var(--gold)}
+/* list as one ruled sheet */
+#list{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:12px}
+#list .count{margin:0;padding:9px 16px;border-bottom:1px solid var(--line);background:var(--bg)}
+#list .empty{padding:16px}
+.row{border:0;border-radius:0;margin:0;border-bottom:1px solid var(--line);border-left:5px solid var(--sw,var(--line));padding:10px 14px 10px 11px;background:transparent;min-height:74px}
+.row:last-child{border-bottom:0}
+.row:hover{background:light-dark(#f2f3ee,#212724)}
+.row:active{transform:none;background:light-dark(#e9ebe4,#252b28)}
+.thumb{width:54px;height:54px;border-radius:4px;box-shadow:0 0 0 1px #0000001f}
+.rt b{font:600 21px/1.15 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}
+.hb{font:600 15px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:1px 7px;border-radius:4px}
+/* detail: specimen label */
+.back{border-radius:8px;height:40px}
+.hero{border-radius:14px;border-top:6px solid var(--sw);padding:18px 20px}
+.hero::before{display:none}
+.hero h2{font-weight:700;font-size:clamp(40px,11vw,58px);line-height:.95}
+.photo{border-radius:14px}
+.facts{gap:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.f{border:0;border-radius:0;border-bottom:1px solid var(--line);background:transparent;padding:10px 16px}
+.f:nth-child(odd):not(.w){border-right:1px solid var(--line)}
+.f b{font:600 21px/1.2 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}
+section.s{border-radius:14px;padding:18px 20px}
+section.s h3{text-wrap:pretty;font-size:25px;font-weight:700;margin-bottom:10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.links a{border-radius:8px;background:var(--act);color:light-dark(#fff,#121614)}
+.btn{border-radius:8px}
+.seg button,.stabs button,.sub button,.ptabs button,.mleg button,.legend button{border-radius:6px}
+.seg button[aria-pressed=true],.stabs button[aria-pressed=true],.sub button[aria-pressed=true],.ptabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+/* lessons: big condensed numerals in a ruled list */
+.lmods{gap:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.lmod{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:14px 16px;gap:16px}
+.lmod:last-child{border-bottom:0}
+.lmod .ln{width:2.1ch;height:auto;border-radius:0;background:none;color:var(--goldt);font:700 36px/1 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;justify-content:end}
+.lmod.pass .ln{background:none;color:var(--act)}
+.lmod b{font:600 22px/1.15 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}
+.lprog{height:6px;border-radius:0}.lprog i{background:var(--act)}
+.qo{border-radius:8px}.qo.right{background:var(--act);border-color:var(--act)}
+.fcard{border-radius:14px;box-shadow:none;border-top:6px solid var(--gold)}.fcard b{font:700 36px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif}
+.permit,.permit-card{border-radius:14px;background:var(--band)}
+.permit h3{color:var(--gold)}
+.mapw{border-radius:14px}
+.pill{border-radius:4px;font-family:'Barlow Condensed',sans-serif-condensed,sans-serif;font-weight:700;font-size:15px;letter-spacing:.02em}
+/* land, waypoints, safety */
+.land{margin-top:10px;padding:12px 14px;border:1px solid var(--line);border-left:5px solid var(--goldt);border-radius:8px;background:var(--bg)}.land p{margin:4px 0 8px;font-size:15px}
+.coords{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}.coords span{font:600 18px 'Barlow Condensed',sans-serif-condensed,sans-serif}
+.wpbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}.wpbar input{min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;padding:6px 10px;width:min(240px,60vw)}
+.wprow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.wprow span{flex:1 1 100%}.wprow small{display:block;color:var(--mute)}
+#lmap{position:absolute;inset:0;z-index:1}#lmap[hidden]{display:none}.mctl{z-index:2}
+.wpic{color:#e0501b;font-size:18px;line-height:18px;text-shadow:0 0 2px #fff}
+.sos{background:#8e2b1f;color:#fff;border-radius:14px;padding:16px 18px;margin-bottom:10px}.sos b{font:700 20px 'Barlow Condensed',sans-serif-condensed,sans-serif}.sos .big{font:700 64px/1 'Barlow Condensed',sans-serif-condensed,sans-serif;margin:2px 0 6px}.sos p{margin:6px 0}.sos .btn{background:#fff;color:#1e2422;border-color:#fff}
+.review{margin:12px 0;padding:10px 14px;border:1px dashed var(--line);border-radius:8px;color:var(--mute);font-size:15px}.review b{color:var(--ink)}
+span.thumb{display:block}
+.bmwarn{display:block;padding:10px 12px;border-radius:8px;border:1px solid var(--line);border-left:5px solid var(--goldt);background:var(--card);color:var(--ink);font-size:15px}
+#lmap .leaflet-control-attribution{font-size:11px;max-width:100%}#lmap svg{width:auto;height:auto}
+.qmodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:6px 0 10px}
+.qmodes button{min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px 'Atkinson Hyperlegible',sans-serif;cursor:pointer}
+.qmodes button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink);box-shadow:inset 0 -3px 0 var(--gold)}
+@media(min-width:620px){.qmodes{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.qstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 10px}
+.qstats span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;color:var(--mute);font-size:13px}
+.qstats b{display:block;color:var(--ink);font:700 24px/1.1 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed',sans-serif}
+.qo{display:flex;justify-content:space-between;align-items:center;gap:10px}.qo i{font-style:normal;font-size:20px;font-weight:700}
+.qo:disabled:not(.right):not(.wrong){opacity:.55}
+.bmseg{position:absolute;top:10px;left:10px;z-index:3;display:flex;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px;box-shadow:0 2px 8px #0002}
+.bmseg button{min-height:36px;padding:0 12px;border:0;border-radius:7px;background:none;color:var(--ink);font:600 14px 'Atkinson Hyperlegible',sans-serif;cursor:pointer}
+.bmseg button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.mctl button{box-shadow:0 2px 8px #0002}
+.ptabs{grid-template-columns:repeat(3,minmax(0,1fr))}@media(min-width:620px){.ptabs{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.spot h3{font-size:clamp(21px,5.6vw,26px);line-height:1.15;padding-bottom:8px}
+.spot .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.spot .row2 .btn{justify-content:center;text-align:center}
+.wzq{margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.wzq>span{display:flex;gap:8px;align-items:center;font-weight:700;margin-bottom:8px}
+.wzq>span i{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--card);font:700 14px 'Barlow Condensed',sans-serif-condensed,sans-serif;font-style:normal}
+.wzq.done>span i{background:var(--act)}
+.wzo{display:flex;flex-wrap:wrap;gap:6px}
+.wzo button{min-height:40px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px 'Atkinson Hyperlegible',sans-serif;text-align:left;cursor:pointer}
+.wzo button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.wzr{display:grid!important;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center}
+.wzr .thumb{width:48px;height:48px;border-radius:6px}
+.wzr small{display:block;white-space:normal;overflow-wrap:anywhere}
+.wzr em{font-style:normal;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--act);color:var(--card);font-size:13px}
+.ltr{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.lmods .lmod b{font-size:clamp(18px,4.8vw,21px);line-height:1.2}
+.sos~.s{border-left:5px solid var(--goldt)}.sos~.s.fm{border-left-color:var(--act)}
+.sos~.s ol.ul li::marker{font-weight:700;color:var(--goldt)}
+.rkq{margin:6px 0 12px;padding:12px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}.rkq span{display:block;font:700 14px 'Barlow Condensed',sans-serif-condensed,sans-serif;color:var(--goldt)}.rkq b{font-size:19px;line-height:1.3}
+.rkyn{grid-template-columns:repeat(2,minmax(0,1fr))}.rkyn .qo{justify-content:center;text-align:center;font-size:18px;min-height:56px}
+.fresh{padding:10px 14px 4px;border-bottom:1px solid var(--line)}.fresh>b{font:700 15px 'Barlow Condensed',sans-serif-condensed,sans-serif;color:var(--goldt)}
+.frow{display:flex;gap:10px;overflow-x:auto;padding:8px 0 6px;scroll-snap-type:x mandatory}.frow a{flex:none;width:78px;scroll-snap-align:start;color:var(--ink);text-decoration:none;font-size:13px;font-weight:600;text-align:center}
+.frow .thumb{width:64px!important;height:64px!important;margin:0 auto 4px;border-radius:8px}.frow span:last-child{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* bottom tab bar */
+.top .nav{display:none}
+@media(min-width:0px){
+ .tabbar{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--band);border-top:3px solid var(--gold);padding:4px 4px max(6px,env(safe-area-inset-bottom))}
+ .tabbar a{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 0 2px;color:#a9b2ab;text-decoration:none;font:600 15px 'Barlow Condensed',sans-serif-condensed,'Roboto Condensed','Arial Narrow',sans-serif;letter-spacing:.02em}
+ .tabbar a[aria-current=page]{color:var(--gold)}
+ .tabbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ body{padding-bottom:78px}
+}
+@media(min-width:821px){.tabbar{left:50%;right:auto;transform:translateX(-50%);width:min(620px,100%);border-radius:14px 14px 0 0}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.colsum{margin:12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card,#fff)}
+.colsum .cst{font-size:15px}.colsum .cst b{font-size:26px;margin-right:4px}
+.cbar{height:8px;border-radius:4px;background:var(--line);margin:8px 0 10px;overflow:hidden}.cbar i{display:block;height:100%;background:var(--act)}
+.cch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.ccopy{font:inherit;font-size:14px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit}
+.fckn{color:var(--act);font-weight:700;margin-left:6px}
+.cmrow{position:relative}.cmdiff{box-shadow:inset 4px 0 0 var(--gold)}.cmsame{opacity:.72}.cmtag{position:absolute;top:10px;right:12px;font-size:12px;font-weight:700;color:var(--mute)}.cmonly .cmsame{display:none}
+.grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:-6px auto 10px}.sgl{font-size:13px;color:var(--mute);margin:0 0 2px!important}.sknow{margin-top:14px}.sknow[aria-pressed=true]{color:var(--act);border-color:var(--act)}
+.pchips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 6px}.pchip{font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.links a{height:auto;min-height:44px;padding:8px 14px;line-height:1.25}
+.ptabs.pstates{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));overflow:visible}.pstates button{min-width:0;padding:0 2px}
+.tripn{font-size:13px;color:var(--act);font-weight:700;margin:0 0 8px}
+.lqdots{display:flex;align-items:center;gap:6px;margin:0 0 10px}.lqdots i{width:12px;height:12px;border-radius:50%;background:var(--line)}.lqdots i.ok{background:var(--act)}.lqdots i.bad{background:#b5452f}.lqdots span{font-size:13px;color:var(--mute);margin-left:6px}
+.lqres{display:flex;gap:14px;align-items:center;padding:14px;border-radius:14px;border:1px solid var(--line);margin-top:12px}.lqres.ok{border-color:var(--act)}.lqres.bad{border-color:#b5452f}.lqres p{margin:2px 0 0;color:var(--mute)}.lqbig{font-size:40px;font-weight:800;line-height:1}.lqbig small{font-size:18px;color:var(--mute)}
+input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}.qsug{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:10px}.qsug .chip{font:inherit;font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:inherit}
+.lnext{display:block;padding:14px 16px;margin:0 0 12px;border-radius:14px;background:var(--ink,#1e2422);color:#fbfbf8;text-decoration:none}.lnext small{display:block;font-size:13px;opacity:.8}.lnext b{display:block;font-size:17px;margin:2px 0 4px;line-height:1.3}.lnext span{font-size:13px;opacity:.8}
+</style></head><body>
+<header class="top" id="top">
+  <div class="brand"><svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,6 76,26 76,70 50,94 24,70 24,26" fill="#d3a33c"/><polygon points="24,26 50,40 50,94 24,70" fill="#0004"/><polygon points="50,6 76,26 50,40 24,26" fill="#fff6"/></svg><h1>Rock &amp; Gem Guide</h1></div>
+  <div class="inner nav"><a class="gbtn" href="#learn">Learn</a><a class="gbtn" href="#prospect">Prospecting</a><a class="gbtn" href="#map">Map</a><a class="gbtn alt" href="#field-tests">Field tests</a><a class="gbtn alt" href="#quiz">Quiz</a></div>
+  <div class="inner">
+    <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.5-4.5"/></svg>
+      <input id="q" type="search" placeholder="Search name, colour, place…" autocomplete="off" aria-label="Search rocks, minerals and gemstones"><button class="clear" id="clr" aria-label="Clear search">×</button></div>
+    <div class="chips" id="chips" role="group" aria-label="Filter">
+      <button data-f="all" aria-pressed="true">All</button><button data-f="M" aria-pressed="false">Minerals</button><button data-f="G" aria-pressed="false">Gemstones</button><button data-f="R" aria-pressed="false">Rocks</button><button data-f="AU" aria-pressed="false">Found in Australia</button><button data-f="FAV" aria-pressed="false">My collection</button><button class="idb" id="idb" aria-expanded="false">Identify a specimen</button>
+    </div>
+  </div>
+</header>
+<main><div id="idp" class="idp" hidden></div><div id="list"><p class="empty">Loading specimens…</p></div></main>
+<div id="detail" hidden></div>
+<div id="pfull" hidden><img id="pfimg" alt="Permit photo"><p id="pftxt"></p><button class="btn" id="pclose">Close</button></div>
+<div id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sht"><div class="sp" id="sp"></div></div>
+<nav class="tabbar" id="tabbar" aria-label="Main">
+<a href="#" data-tab="home"><svg viewBox="0 0 24 24"><path d="M12 3 19 8v8l-7 5-7-5V8z"/><path d="M5 8l7 4 7-4M12 12v9"/></svg>Guide</a>
+<a href="#learn" data-tab="learn"><svg viewBox="0 0 24 24"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0zM21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg>Learn</a>
+<a href="#prospect" data-tab="prospect"><svg viewBox="0 0 24 24"><path d="M4 20 14 10M12 4l8 8-3 1-6-6z"/></svg>Prospect</a>
+<a href="#map" data-tab="map"><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg>Map</a>
+<a href="#safety-kit" data-tab="safety"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="M12 9v6M9 12h6"/></svg>Safety</a>
+<a href="#quiz" data-tab="quiz"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5M12 17h.01"/></svg>Quiz</a>
+</nav>
+<script>
+{
+const CAT={M:'Mineral',G:'Gemstone',R:'Rock'};
+const AU=/\b(WA|NSW|QLD|SA|VIC|NT|Tasmania|Australia)\b/;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=n=>n.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+let DATA=[],filt='all',scrollY0=0;
+const $=id=>document.getElementById(id);
+const list=$('list'),det=$('detail'),q=$('q'),clr=$('clr');
+
+function icon(e,sz){
+  const c=esc(e.sw);
+  if(e.c==='R')return `<svg class="${sz}" viewBox="0 0 100 100" aria-hidden="true"><path d="M14 62C10 38 32 18 56 20c24 2 36 20 32 42-4 20-24 28-44 26-18-2-28-10-30-26Z" fill="${c}" stroke="#0003" stroke-width="2"/><path d="M20 66c10 14 40 18 58 4-8 16-30 20-46 16-8-2-12-12-12-20Z" fill="#0002"/><ellipse cx="44" cy="36" rx="16" ry="7" fill="#fff4" transform="rotate(-14 44 36)"/><circle cx="62" cy="56" r="3" fill="#0002"/><circle cx="40" cy="62" r="2" fill="#0002"/><circle cx="70" cy="42" r="2" fill="#fff3"/></svg>`;
+  if(e.c==='G')return `<svg class="${sz}" viewBox="0 0 100 100" aria-hidden="true"><polygon points="18,38 32,18 68,18 82,38 50,90" fill="${c}" stroke="#0003" stroke-width="2"/><polygon points="32,18 68,18 60,38 40,38" fill="#fff6"/><polygon points="18,38 32,18 40,38" fill="#fff3"/><polygon points="68,18 82,38 60,38" fill="#0001"/><polygon points="18,38 40,38 50,90" fill="#fff2"/><polygon points="60,38 82,38 50,90" fill="#0003"/><polygon points="40,38 60,38 50,90" fill="#0001"/></svg>`;
+  return `<svg class="${sz}" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,6 74,24 74,72 50,94 26,72 26,24" fill="${c}" stroke="#0003" stroke-width="2"/><polygon points="26,24 50,38 50,94 26,72" fill="#0002"/><polygon points="50,38 74,24 74,72 50,94" fill="#0004"/><polygon points="50,6 74,24 50,38 26,24" fill="#fff7"/><path d="M33 34v30" stroke="#fff5" stroke-width="3" stroke-linecap="round"/></svg>`;
+}
+
+const IDG=[
+ ['lu','Lustre',[['m','Metallic'],['n','Non-metallic']]],
+ ['h','Hardness',[['s','Soft: fingernail scratches it (under 2.5)'],['m','Medium: knife scratches it (2.5–5.5)'],['h','Hard: scratches glass (over 5.5)']]],
+ ['st','Streak (rub on unglazed tile)',[['w','White or none'],['c','Coloured'],['d','Grey or black']]],
+ ['col','Colour',[['red','Red','#c0392b'],['orange','Orange','#e67e22'],['yellow','Yellow','#e8c42c'],['green','Green','#2e9a5a'],['blue','Blue','#2f6fd0'],['purple','Purple','#7a4aa8'],['pink','Pink','#e48aa8'],['brown','Brown','#8a5a32'],['black','Black','#1b1b1d'],['white','White / clear','#f4f4f4'],['grey','Grey / silver','#9aa0a6']]]];
+const COLRX={red:/red|scarlet|crimson/,orange:/orange|salmon|peach|saffron/,yellow:/yellow|golden|gold|brass/,green:/green|olive|pistachio/,blue:/blue|azure|sky/,purple:/purple|violet|lilac|lavender/,pink:/pink|rose|raspberry/,brown:/brown|tan\b|bronze/,black:/black/,white:/white|colourless|cream/,grey:/grey|gray|silver|steel/};
+let idf={lu:'',h:'',st:'',col:''};
+function hr(e){const n=(e.h.match(/\d+(\.\d+)?/g)||[]).map(Number);return n.length?[Math.min(...n),Math.max(...n)]:null}
+function idOk(e){
+  if(idf.lu){if(!e.l)return false;const m=/\bmetallic\b/i.test(e.l);if((idf.lu==='m')!==m)return false}
+  if(idf.h){const r=hr(e);if(!r)return false;const [a,b]={s:[0,2.5],m:[2.5,5.5],h:[5.5,10]}[idf.h];if(!(r[0]<=b&&r[1]>=a))return false}
+  if(idf.st){if(!e.st)return false;const t=e.st.toLowerCase().replace('greenish-black','black');
+    const ok={w:/white|colourless|none/,d:/black|grey|gray/,c:/red|brown|green|blue|yellow|orange|scarlet|gold|copper|pink/}[idf.st];if(!ok.test(t))return false}
+  if(idf.col&&!COLRX[idf.col].test(e.col.toLowerCase()))return false;
+  return true;
+}
+function renderId(){
+  const p=$('idp');
+  p.innerHTML=`<h3>Identify a specimen</h3><p>Pick what you can observe. Only minerals and gems have lustre and streak data.</p>`+IDG.map(([k,lbl,opts])=>`<div class="grp"><span>${lbl}</span><div class="seg">${opts.map(([v,t,c])=>`<button data-k="${k}" data-v="${v}" aria-pressed="${idf[k]===v}">${c?`<i style="background:${c}"></i>`:''}${t}</button>`).join('')}</div></div>`).join('')+`<button class="idr" id="idr">Clear observations</button>`;
+}
+function score(e,t){
+  let s=0,hit='';
+  for(const w of t){
+    const n=e._n,a=e._a;
+    if(n.startsWith(w))s+=100;else if(n.includes(' '+w))s+=70;else if(n.includes(w))s+=50;
+    else if(a.includes(w))s+=40;
+    else if(e._o.includes(w))s+=15;
+    else{const l=e.loc.find(x=>norm(x).includes(w));if(l){s+=10;hit=l}else return [0,''];}
+  }
+  return [s,hit];
+}
+
+const thumb=p=>p.replace(/^img\/([^/]+)\.jpg$/,'img/t/$1.jpg');
+function renderList(){
+  const raw=q.value.trim();clr.style.display=raw?'block':'none';
+  const t=norm(raw).split(/\s+/).filter(Boolean);
+  let rows=DATA.filter(e=>(filt!=='R'||rg==='All rocks'||(rg==='Other'?!/^(Igneous|Sedimentary|Metamorphic)/.test(e.grp||''):(e.grp||'').startsWith(rg))))
+    .filter(e=>filt!=='G'||gs==='All gems'||e.bs)
+    .filter(e=>(filt==='all'||(filt==='AU'?e._au:filt==='FAV'?FAV.has(e.n):e.c===filt))&&idOk(e)).map(e=>{const [s,h]=t.length?score(e,t):[1,''];return {e,s,h}}).filter(r=>r.s>0);
+  if(filt==='G'&&gs==='Birthstones')rows.sort((a,b)=>MON.findIndex(m=>a.e.bs.startsWith(m))-MON.findIndex(m=>b.e.bs.startsWith(m)));
+  if(t.length)rows.sort((a,b)=>b.s-a.s||a.e.n.localeCompare(b.e.n));
+  const lbl=filt==='all'?'entries':filt==='AU'?'entries found in Australia':filt==='FAV'?'in your collection':CAT[filt].toLowerCase()+'s';
+  const sub=filt==='G'?`<div class="sub">${['All gems','Birthstones'].map(g=>`<button data-gs="${g}" aria-pressed="${gs===g}">${g}</button>`).join('')}</div>`:filt==='R'?`<div class="sub" id="sub">${['All rocks','Igneous','Sedimentary','Metamorphic','Other'].map(g=>`<button data-g="${g}" aria-pressed="${rg===g}">${g}</button>`).join('')}</div>`:'';
+  const fresh=(!t.length&&filt==='all')?`<div class="fresh"><b>Recently added</b><div class="frow">${DATA.filter(e=>e.nw).sort((a,b)=>b.nw-a.nw).slice(0,10).map(e=>`<a href="#${e._id}">${e.tp?`<span class="thumb" style="background:var(--line) url(img/t/s${e.tp[0]}.jpg) ${e.tp[1]%8/7*100}% ${Math.floor(e.tp[1]/8)/7*100}%/800% 800%"></span>`:''}<span>${esc(e.n)}</span></a>`).join('')}</div></div>`:'';
+  const fv=DATA.filter(e=>FAV.has(e.n)),cs=(filt==='FAV'&&fv.length&&!t.length)?`<div class="colsum"><div class="cst"><b>${fv.length}</b> of ${DATA.length} entries collected</div><div class="cbar"><i style="width:${Math.max(2,fv.length/DATA.length*100).toFixed(1)}%"></i></div><div class="cch">${['M','G','R'].map(c=>`<span class="tag t${c}">${fv.filter(e=>e.c===c).length} ${CAT[c].toLowerCase()}${fv.filter(e=>e.c===c).length===1?'':'s'}</span>`).join('')}<span class="tag">${fv.filter(e=>e._au).length} found in Australia</span></div><button class="ccopy" onclick="copyCol(this)">Copy my list</button></div>`:'';
+  list.innerHTML=sub+fresh+cs+`<p class="count">${rows.length} ${esc(lbl)}${t.length?` matching “${esc(raw)}”`:''}</p>`+
+   (rows.length?rows.map(({e,h})=>`<a class="row" href="#${e._id}" style="--sw:${esc(e.sw||'')}">${e.tp?`<span class="thumb" style="background:var(--line) url(img/t/s${e.tp[0]}.jpg) ${e.tp[1]%8/7*100}% ${Math.floor(e.tp[1]/8)/7*100}%/800% 800%"></span>`:e.img?`<img class="thumb" src="${esc(e.img)}" alt="" loading="lazy" decoding="async" width="56" height="56">`:icon(e,'ic')}<span class="rt"><b>${esc(e.n)}${FAV.has(e.n)?'<span class="star" aria-label="in collection">★</span>':''}</b><small><span class="tag t${e.c}">${CAT[e.c]}</span> · ${filt==='G'&&gs==='Birthstones'&&e.bs?'Birthstone: '+esc(e.bs):h?'Found: '+esc(h):esc(e.c==='R'?(e.grp||e.s):e.f)}</small></span><span class="hb">H ${esc(e.h)}</span></a>`).join('')
+   :filt==='FAV'?`<div class="empty"><b>Your collection is empty.</b><br>Open any entry and tap “Add to my collection”.</div>`:`<div class="empty"><b>No matches.</b><br>Try a shorter word, a colour or a place.<div class="qsug">${['blue','green','opal','Kalgoorlie','Broken Hill','fluorescent'].map(w=>`<button class="chip" data-qs="${w}">${w}</button>`).join('')}</div></div>`);
+}
+
+function copyCol(b){const txt=DATA.filter(e=>FAV.has(e.n)).map(e=>`${e.n} (${CAT[e.c]})`).join('\n');const ok=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy my list',1600)};try{navigator.clipboard.writeText(txt).then(ok,()=>{prompt('Copy your list:',txt)})}catch(_){prompt('Copy your list:',txt)}}
+function mohs(e){
+  const n=(e.h.match(/\d+(\.\d+)?/g)||[]).map(Number);if(!n.length)return '';
+  const lo=Math.min(...n),hi=Math.max(...n);
+  return `<div class="mohs" style="--c:var(--${e.c})" role="img" aria-label="Mohs hardness ${esc(e.h)} out of 10">${Array.from({length:10},(_,i)=>`<i class="${i<Math.round(hi)?'on':''}"></i>`).join('')}</div><small><span>1 talc</span><span>10 diamond</span></small>`;
+}
+
+function renderDetail(e){
+  const R=e.c==='R';
+  const fact=(k,v,w,t)=>v?(t&&G[t]?`<button class="f tap${w?' w':''}" data-t="${t}"><span>${k}</span><b>${esc(v)}</b></button>`:`<div class="f${w?' w':''}"><span>${k}</span><b>${esc(v)}</b></div>`):'';
+  const lk=x=>linkify(x,e.n);
+  const wp='https://en.wikipedia.org/wiki/'+encodeURIComponent((e.wp||e.n).replace(/ /g,'_'));
+  const md='https://www.mindat.org/search.php?search='+encodeURIComponent(e.n);
+  const ph='https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search='+encodeURIComponent(e.n+(e.c==='R'?' rock':e.c==='G'?' gemstone':' mineral'));
+  det.innerHTML=`<button class="back" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+  <div class="hero" style="--sw:${esc(e.sw)}"><div><span class="pill p${e.c}">${CAT[e.c]}</span><h2>${esc(e.n)}</h2>${e.aka?`<div class="aka">Also: ${esc(e.aka)}</div>`:''}<button class="fav" id="fav" aria-pressed="${FAV.has(e.n)}">${FAV.has(e.n)?'★ In my collection':'☆ Add to my collection'}</button></div>${icon(e,'')}</div>
+  ${e.img?`<figure class="photo" style="--sw:${esc(e.sw)}"><img src="${esc(e.img)}" alt="Photo of ${esc(e.n)}"><figcaption>Photo: ${esc(e.cr.a||'Wikimedia Commons')} · ${esc(e.cr.l)} · <a href="${esc(e.cr.p)}" target="_blank" rel="noopener">source</a></figcaption></figure>`:''}
+  <div class="facts">
+    ${R&&e.grp?fact('Rock type',e.grp,1,(e.grp.match(/^(Igneous|Sedimentary|Metamorphic)/)||[''])[0].toLowerCase()):''}
+    ${fact(R?'Made of':'Chemical formula',e.f,1,R?'':'formula')}
+    ${fact(R?'Texture':'Crystal system',e.s,0,R?'':'system')}
+    ${fact('Specific gravity',e.sg,0,'sg')}
+    <button class="f w tap" data-t="mohs"><span>Mohs hardness</span><b>${esc(e.h)}</b>${mohs(e)}</button>
+    ${fact('Lustre',e.l,0,'lustre')}${fact('Streak',e.st,0,'streak')}${fact('Cleavage',e.cl,0,'cleavage')}${fact('Fracture',e.fr,0,'fracture')}
+    ${fact('Colours',e.col,1,'colour')}
+    ${fact('Birthstone',e.bs,0,'birthstone')}${fact('Typical cuts',e.cut,0,'cut')}${fact('Emblem',e.emb,1)}
+  </div>
+  <section class="s"><h3>How it forms</h3><p>${lk(e.form)}</p></section>
+  <section class="s"><h3>Where it's found <small style="display:block;font:400 14px 'Atkinson Hyperlegible',sans-serif;color:var(--mute);margin-top:2px">Tap a place to open it in maps.</small></h3><ul class="locs">${e.loc.map(l=>{const a=AU.test(l);return `<li class="${a?'au':''}"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.replace(/\s*\([^)]*\)/g,''))}" target="_blank" rel="noopener"><span>${esc(l)}</span><i>Map ↗</i></a>${a?'<em>Australia</em>':''}</li>`}).join('')}</ul>${PIN&&PIN.pins.some(p=>(p.find||[]).includes(e.n))?`<p style="margin:10px 0 0"><a class="btn" href="#map:${encodeURIComponent(e.n)}">📍 See ${PIN.pins.filter(p=>(p.find||[]).includes(e.n)).length} Australian ${esc(e.n)} pin${PIN.pins.filter(p=>(p.find||[]).includes(e.n)).length>1?'s':''} on the map</a></p>`:''}</section>
+  ${learnLinks(e)}
+  ${e.mins&&e.mins.length?`<section class="s"><h3>Key minerals</h3><div class="simr">${e.mins.map(n=>DATA.find(x=>x.n===n)).filter(Boolean).map(x=>`<a href="#${x._id}">${x.img?`<img class="thumb" style="width:30px;height:30px;border-radius:50%" src="${esc(x.img)}" alt="">`:icon(x,'')}${esc(x.n)}</a>`).join('')}</div></section>`:''}
+  ${e.id?`<section class="s"><h3>How to identify it</h3><p>${lk(e.id)}</p></section>`:''}
+  <section class="s"><h3>${R?'Notes':'Structure and notes'}</h3><p>${lk(e.note)}</p>${e.ety?`<p class="ety"><b>Name:</b> ${esc(e.ety)}</p>`:''}</section>
+  ${e.use?`<section class="s"><h3>Uses</h3><p>${lk(e.use)}</p></section>`:''}
+  ${e.care?`<section class="s"><h3>Wearing and care</h3><p>${lk(e.care)}</p></section>`:''}
+  ${e.treat?`<section class="s warn"><h3>Treatments and imitations</h3><p>${lk(e.treat)}</p></section>`:''}
+  ${e.sim&&e.sim.length?`<section class="s"><h3>Easily confused with</h3><div class="simr">${e.sim.map(n=>DATA.find(x=>x.n===n)).filter(Boolean).map(x=>`<a href="#${x._id}">${icon(x,'')}${esc(x.n)}</a>`).join('')}</div></section>`:''}
+  <section class="s"><h3>Compare</h3><p style="margin-bottom:8px;color:var(--mute);font-size:15px">See ${esc(e.n)} side by side with another specimen.</p><select id="cmp" aria-label="Compare with" style="width:100%;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;padding:0 10px"><option value="">Choose a specimen…</option>${(e.sim||[]).map(n=>DATA.find(x=>x.n===n)).filter(Boolean).map(x=>`<option value="${x._id}">${esc(x.n)} (look-alike)</option>`).join('')}${DATA.filter(x=>x!==e).map(x=>`<option value="${x._id}">${esc(x.n)}</option>`).join('')}</select></section>
+  <section class="s"><h3>Photos and more</h3><div class="links"><a href="${ph}" target="_blank" rel="noopener">See photos</a><a href="${md}" target="_blank" rel="noopener">Mindat (all localities)</a><a href="${wp}" target="_blank" rel="noopener">Wikipedia</a></div></section>
+  <p class="src">Entry compiled by Claude from standard mineralogy references. Values are typical ranges; Mindat has full locality lists.</p>`;
+  $('fav').onclick=()=>{FAV.has(e.n)?FAV.delete(e.n):FAV.add(e.n);try{localStorage.setItem('rg-fav',JSON.stringify([...FAV]))}catch(_){};renderDetail(e)};
+  $('back').onclick=()=>{if(came)history.back();else location.hash=''};
+  $('cmp').onchange=ev=>{if(ev.target.value){came=true;location.hash=e._id+'--vs--'+ev.target.value}};
+}
+
+let came=false,rg='All rocks',gs='All gems';
+const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const L=n=>{const x=DATA.find(e=>e.n===n);return x?`<a href="#${x._id}">${esc(n)}</a>`:esc(n)};
+let G={},GRX=null,GMAP={};
+const NOLINK=new Set(['Jet','Gold','Silver','Copper','Amber','Pearl','Coal','Slate','Chalk','Onyx','Sulfur','Garnet','Opal']);
+function buildRx(){
+  const items=[];
+  for(const [k,v] of Object.entries(G))for(const a of v.a){items.push(a);GMAP[a.toLowerCase()]='g:'+k}
+  for(const e of DATA){if(NOLINK.has(e.n)||e.n.length<4)continue;const lc=e.n.toLowerCase();if(!GMAP[lc]){items.push(e.n);GMAP[lc]='e:'+e._id}}
+  items.sort((x,y)=>y.length-x.length);
+  GRX=new RegExp('\\b('+items.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\b','gi');
+}
+function linkify(txt,self){
+  if(!txt)return '';if(!GRX)return esc(txt);
+  const used=new Set();let out='',last=0;
+  txt.replace(GRX,(m,_,i)=>{const key=GMAP[m.toLowerCase()];if(!key||used.has(key)||(key.startsWith('e:')&&BYID.get(key.slice(2))?.n===self))return m;
+    used.add(key);out+=esc(txt.slice(last,i));last=i+m.length;
+    out+=key.startsWith('g:')?`<button class="term" data-t="${key.slice(2)}">${esc(m)}</button>`:`<a class="ent" href="#${key.slice(2)}">${esc(m)}</a>`;return m});
+  return out+esc(txt.slice(last));
+}
+let lastFocus=null;
+function openSheet(k){
+  const g=G[k];if(!g)return;lastFocus=document.activeElement;
+  const kn=(LS.get('rg-fc')||{})[k];
+  $('sp').innerHTML=`<div class="grab" aria-hidden="true"></div><button class="x" id="shx" aria-label="Close">×</button><p class="sgl">Glossary</p><h3 id="sht">${esc(g.t)}</h3><p>${linkify(g.x,'')}</p>${g.see&&g.see.length?`<p class="sgl" style="margin-top:4px">Examples</p><div class="simr">${g.see.map(n=>DATA.find(x=>x.n===n)).filter(Boolean).map(x=>`<a href="#${x._id}">${x.img?`<img class="thumb" style="width:30px;height:30px;border-radius:50%" src="${esc(x.img)}" alt="">`:''}${esc(x.n)}</a>`).join('')}</div>`:''}<button class="btn sknow" id="shk" aria-pressed="${!!kn}">${kn?'✓ Known in flashcards':'Mark as known in flashcards'}</button>`;
+  $('shk').onclick=()=>{const m=LS.get('rg-fc')||{};if(m[k])delete m[k];else m[k]=1;LS.set('rg-fc',m);const on=!!m[k];$('shk').setAttribute('aria-pressed',on);$('shk').textContent=on?'✓ Known in flashcards':'Mark as known in flashcards'};
+  $('sheet').hidden=false;$('shx').focus();
+}
+function closeSheet(){$('sheet').hidden=true;if(lastFocus)try{lastFocus.focus()}catch(_){}}
+let P=null;
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
+let PS=LS.get('rg-pstate','wa'),PT='rules',PF='All',VIEW='prospect';
+const gmap=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+function entChip(n){const x=DATA.find(e=>e.n===n);return x?`<a href="#${x._id}">${x.img?`<img class="thumb" style="width:30px;height:30px;border-radius:50%" src="${esc(x.img)}" alt="">`:''}${esc(n)}</a>`:''}
+function renderSafety(){const TP=LS.get('rg-trip',{});const f=(k,l,ph,ty)=>`<label><span>${l}</span><input data-trip="${k}" ${ty?`type="${ty}"`:''} value="${esc(TP[k]||'')}" placeholder="${ph}"></label>`;const TK=['who','where','car','leave','back','alarm','kit'],tn=TK.filter(k=>TP[k]).length;
+  det.innerHTML=`<button class="back" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+  <h2 style="font-size:clamp(30px,8vw,44px);margin:6px 0 4px">Safety kit</h2><p style="margin:0 0 10px;color:var(--mute)">Works offline. Read it before you need it.</p>
+  <section class="sos"><b>Emergency</b><div class="big">000</div><p>Police, fire and ambulance. 112 also works from mobiles and can use any carrier's network in range. In remote areas a satellite phone or PLB is more reliable than a mobile.</p><p>Give your coordinates: <span id="sospos">tap below</span></p><button class="btn" id="sosloc">Show my coordinates</button></section>
+  <section class="s"><h3>Personal locator beacon (PLB)</h3><ul class="ul"><li>Carry a 406 MHz PLB when you leave mobile coverage, and keep it on your body, not in the car.</li><li>Register it with AMSA (free) at amsa.gov.au/beacons or on 1800 406 406, and update the record with each trip plan.</li><li>Activate only in grave and imminent danger, then stay put with the beacon in the open.</li></ul></section>
+  <section class="s"><h3>If you break down or get lost</h3><ul class="ul"><li><b>Stay with your vehicle.</b> It gives shade and is far easier to spot from the air than a person walking.</li><li>Open the bonnet, lay out something bright, and use a mirror or fire to signal aircraft.</li><li>Ration sweat, not water: rest in shade during the heat of the day.</li></ul></section>
+  <section class="s"><h3>Water</h3><ul class="ul"><li>Plan about 6 litres per person per day in mild weather and 10 litres in extreme heat, plus a reserve of several days (SA Police and RFDS guidance).</li><li>Carry it in several smaller containers spread through the vehicle, so one leak doesn't lose it all.</li><li>Don't rely on bores, dams, tanks or troughs: they may be dry, private or unsafe.</li></ul></section>
+  <section class="s"><h3>Snakebite first aid (Australian guidelines)</h3><ol class="ul"><li>Call 000 or activate your beacon. Keep the person lying still and calm.</li><li>Apply a broad, firm (ideally elastic) bandage over the bite, then bandage the whole limb, about as tight as for a sprained ankle.</li><li>Splint the limb and keep the whole person still until help arrives.</li><li>Don't cut, suck or wash the bite, and don't use a tourniquet.</li></ol></section>
+  <section class="s"><h3>Heat illness</h3><ul class="ul"><li>Warning signs: headache, dizziness, nausea, cramps, heavy sweating or hot dry skin, confusion.</li><li>Move into shade, cool with water and airflow, and give small sips of water if the person is alert.</li><li>Confusion or collapse is an emergency: call 000.</li></ul></section>
+  <section class="s"><h3>Old mine workings</h3><ul class="ul"><li>Shafts can be hidden by brush or rotten timber and may hold bad air. Keep well back from collapsed edges.</li><li>Never enter old workings, and keep children and dogs close in historic fields.</li></ul></section>
+  <section class="s fm"><h3>Trip plan</h3><p style="margin:0 0 6px;color:var(--mute)">Fill this in, copy it and send it to someone who isn't coming. Agree on a time when they should raise the alarm.</p><p class="tripn" id="tripn">${tn} of 7 filled in · saved on this device</p>
+  ${f('who','Who is going','Names, phone numbers')}${f('where','Where','Area, tracks, campsites')}${f('car','Vehicle','Make, colour, rego')}${f('leave','Leaving','Date and time','datetime-local')}${f('back','Due back','Date and time','datetime-local')}${f('alarm','Raise the alarm if no contact by','Date and time','datetime-local')}${f('kit','Safety gear','PLB, sat phone, UHF channel, water (L)')}
+  <div class="row2" style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn pr" id="tripcopy">Copy trip plan</button>${navigator.share?'<button class="btn" id="tripshare">Share…</button>':''}<button class="btn" id="tripclr">Clear</button></div><p id="tripout" class="src"></p></section>
+  <p class="src">Summarised from SA Police, WA Police, the Royal Flying Doctor Service, AMSA and Australian snakebite first-aid guidance, compiled 2026. This is general information, not medical training: do a first-aid course before remote trips.</p>`;
+  $('back').onclick=()=>{location.hash=''};
+}
+document.addEventListener('input',ev=>{const k=ev.target.dataset&&ev.target.dataset.trip;if(!k)return;const t=LS.get('rg-trip',{});t[k]=ev.target.value;LS.set('rg-trip',t);const n=$('tripn');if(n)n.textContent=['who','where','car','leave','back','alarm','kit'].filter(x=>t[x]).length+' of 7 filled in · saved on this device'});
+function tripText(){const t=LS.get('rg-trip',{});const fm=v=>v&&/^\d{4}-\d\d-\d\dT/.test(v)?new Date(v).toLocaleString('en-AU',{weekday:'short',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}):v;return 'TRIP PLAN\n'+[['Who','who'],['Where','where'],['Vehicle','car'],['Leaving','leave'],['Due back','back'],['Raise the alarm if no contact by','alarm'],['Safety gear','kit']].map(([a,k])=>a+': '+(fm(t[k])||'-')).join('\n')+'\nIf overdue, call 000 (Police) with this plan.'}
+document.addEventListener('click',ev=>{const id=ev.target&&ev.target.id;if(id==='tripshare'){try{navigator.share({title:'Trip plan',text:tripText()}).catch(()=>{})}catch(_){}}else if(id==='tripclr'){if(confirm('Clear the trip plan on this device?')){LS.set('rg-trip',{});renderSafety()}}});
+document.addEventListener('click',ev=>{if(ev.target.id==='sosloc'){const s=$('sospos');s.textContent='Locating…';locate(c=>{s.textContent=c.latitude.toFixed(5)+', '+c.longitude.toFixed(5)+' (±'+Math.round(c.accuracy)+' m)'},m=>{s.textContent=m})}
+  if(ev.target.id==='tripcopy'){const txt=tripText();const o=$('tripout');try{navigator.clipboard.writeText(txt).then(()=>{o.textContent='Copied. Paste it into a text or email to your contact.'},()=>{o.textContent=txt})}catch(_){o.textContent=txt}}});
+function renderProspect(){
+  if(!P){det.innerHTML='<p class="empty">Prospecting data could not load.</p>';return}
+  const st=P.states.find(x=>x.id===PS)||P.states[0];
+  const back=`<button class="back" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>Back</button>`;
+  const tabs=[['rules','Rules'],['where','Where to go'],['tips','Field tips'],['check','Checklist'],['finds','My finds'],['permits','My permits']];
+  let body='';
+  if(PT==='permits'){body=permitsHTML()}
+  else if(PT==='rules'){
+    body=`<div class="permit"><h3>Permit you need in ${esc(st.short)}</h3><b>${esc(st.permit.name)}</b><dl><dt>Cost</dt><dd>${esc(st.permit.cost)}</dd><dt>Who</dt><dd>${esc(st.permit.who)}</dd><dt>Get it</dt><dd>${esc(st.permit.from)}</dd></dl></div>
+    <section class="s"><h3>Key rules</h3><ul class="ul">${st.rules.map(r=>`<li>${linkify(r,'')}</li>`).join('')}</ul></section>
+    <section class="s"><h3>Check the land before you go</h3><ul class="ul">${st.tools.map(r=>`<li>${linkify(r,'')}</li>`).join('')}</ul></section>
+    <section class="s"><h3>Who holds the ground? (official map viewers)</h3><div class="links">${(LAND[st.short]||[]).map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}<a href="${NNTT}" target="_blank" rel="noopener">National Native Title Tribunal ↗</a></div><ul class="ul" style="margin-top:8px"><li>National parks, conservation reserves and geoheritage sites are generally closed to fossicking.</li><li>Pastoral leases and freehold need the holder's or owner's permission, even with a permit.</li><li>Granted mining tenements need the tenement holder's consent in most states.</li><li>Aboriginal land often needs a separate entry permit from the land council.</li></ul></section>
+    <section class="s"><h3>Official sources</h3><div class="links">${st.links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</div><p class="src" style="margin-top:10px">Rules summarised from official ${esc(st.short)} government pages, checked ${esc(P.checked)}. Fees and rules change: confirm with the official source before you go. This is general information, not legal advice.</p></section><a class="lmod" href="#safety-kit" style="margin-top:10px"><span class="ln">⛑️</span><span><b>Safety kit</b><small>Emergency numbers, beacons, water, snakebite first aid and a trip plan.</small></span></a>`;
+  }else if(PT==='where'){
+    const all=['All',...new Set(st.spots.flatMap(x=>x.find))];
+    const sp=st.spots.filter(x=>PF==='All'||x.find.includes(PF));
+    body=`<section class="s"><h3>What are you after?</h3><div class="stabs">${all.map(f=>`<button data-pf="${esc(f)}" aria-pressed="${PF===f}">${esc(f)}</button>`).join('')}</div></section>`+
+    sp.map(x=>`<section class="s spot"><h3>${esc(x.n)}</h3>${x.find.length?`<div class="simr" style="margin:4px 0 8px">${x.find.map(entChip).join('')}</div>`:''}<p>${linkify(x.note,'')}</p>${x.tip?`<div class="tip"><b>Tip:</b> ${linkify(x.tip,'')}</div>`:''}<div class="row2"><a class="btn pr" href="${gmap(x.q)}" target="_blank" rel="noopener">Open in Maps ↗</a><button class="btn" data-log="${esc(x.n)}">Log a find here</button></div></section>`).join('')+
+    (st.tips.length?`<section class="s"><h3>Local know-how</h3><ul class="ul">${st.tips.map(t=>`<li>${linkify(t,'')}</li>`).join('')}</ul></section>`:'')+
+    `<p class="src">Spots are well-known public or designated areas, current as of ${esc(P.checked)}. Land status changes: always check access and tenements first.</p>`;
+  }else if(PT==='tips'){
+    body=P.guides.map(g=>`<section class="s"><h3>${esc(g.t)}</h3><ul class="ul">${g.items.map(i=>`<li>${linkify(i,'')}</li>`).join('')}</ul><p class="src" style="margin-top:8px">${esc(g.src)}</p></section>`).join('');
+  }else if(PT==='check'){
+    const ck=LS.get('rg-check',{});
+    body=P.checklist.map((g,gi)=>`<section class="s chk"><h3>${esc(g.g)}</h3>${g.items.map((it,ii)=>{const k=gi+'-'+ii;return `<label><input type="checkbox" data-ck="${k}" ${ck[k]?'checked':''}><span>${linkify(it,'')}</span></label>`}).join('')}</section>`).join('')+`<button class="btn" id="ckreset">Clear checklist for a new trip</button>`;
+  }else{
+    const F=LS.get('rg-finds',[]);const today=new Date().toISOString().slice(0,10);
+    body=`<section class="s"><h3>Log a find</h3><form class="fm" id="ff"><label for="fd">Date</label><input id="fd" type="date" value="${today}"><label for="fw">What did you find?</label><input id="fw" list="dl" placeholder="e.g. Gold, Sapphire, Agate" required><datalist id="dl">${DATA.map(e=>`<option value="${esc(e.n)}">`).join('')}</datalist><label for="fp">Place</label><input id="fp" placeholder="e.g. Middle Ridge, Rubyvale" value="${esc(pendingPlace||'')}"><label for="fc">GPS (optional)</label><div style="display:flex;gap:8px"><input id="fc" placeholder="-30.7489, 121.4660" inputmode="decimal" style="flex:1"><button type="button" class="btn" id="fgps">Use my location</button></div><small style="color:var(--mute);font-size:13px">In Google Maps, press and hold on your blue dot to copy its coordinates, then paste them here.</small><label for="fn">Notes (weight, depth, ground)</label><textarea id="fn" rows="3"></textarea><button class="btn pr" type="submit" style="justify-self:start">Save find</button></form></section>
+    <section class="s"><h3>My finds (${F.length})</h3>${F.length?F.map((f,i)=>`<div class="find"><b>${esc(f.w)}</b> <small>${esc(f.d)}</small><br>${esc(f.p||'')}${f.c?` · <a href="${gmap(f.c)}" target="_blank" rel="noopener">${esc(f.c)} ↗</a>`:f.p?` · <a href="${gmap(f.p)}" target="_blank" rel="noopener">map ↗</a>`:''}${f.n?`<br><small>${esc(f.n)}</small>`:''}<br><button class="btn" data-del="${i}" style="height:32px;margin-top:6px">Delete</button></div>`).join('')+`<div class="row2" style="display:flex;gap:8px;margin-top:10px"><button class="btn" id="fcopy">Copy all as text</button></div>`:'<p style="color:var(--mute)">No finds yet. Good luck out there!</p>'}<p class="src">Finds are saved on this device only.</p></section>`;
+  }
+  det.innerHTML=back+`<h2 style="font-size:clamp(28px,7vw,40px);margin:6px 0 4px">Prospecting in Australia</h2><p style="margin:0 0 10px;color:var(--mute)">Permits, places, field tips and your own records, for each state. <a href="#map" style="color:var(--M);font-weight:700">Open the map</a></p>
+  <div class="ptabs pstates" role="group" aria-label="State">${P.states.map(x=>`<button data-ps="${x.id}" aria-pressed="${x.id===st.id}" title="${esc(x.name)}">${esc(x.short)}</button>`).join('')}</div>
+  <div class="qmodes ptabs" role="group" aria-label="Section">${tabs.map(([k,t])=>`<button data-pt="${k}" aria-pressed="${PT===k}">${t}</button>`).join('')}</div>
+  <h3 style="font-size:20px;margin:4px 0 10px">${esc(st.name)}</h3>`+body;
+  $('back').onclick=()=>{location.hash=''};
+  if(PT==='permits')initPermits();
+  const ff=$('ff');if(ff)ff.onsubmit=ev=>{ev.preventDefault();const F=LS.get('rg-finds',[]);F.unshift({d:$('fd').value,w:$('fw').value.trim(),p:$('fp').value.trim(),c:$('fc').value.trim(),n:$('fn').value.trim(),s:st.short});LS.set('rg-finds',F);pendingPlace='';renderProspect()};
+}
+let pendingPlace='';
+/* ---------- MAP ---------- */
+let PIN=null,AUS=null,selPin=-1,fitTo=true,VB=null,ST_D=null;
+const MF={cats:{},era:'',all:true,min:'',src:''};let MFOPEN=false;
+document.addEventListener('toggle',e=>{if(e.target.id==='mfd')MFOPEN=e.target.open},true);
+const ERAS=[['historic','Historic (before 2000)',y=>!!y&&y<2000],['recent','Recent (2000–today)',y=>y>=2000],['pre1900','Before 1900',y=>!!y&&y<1900],['1900s','1900–1949',y=>y>=1900&&y<1950],['1950s','1950–1999',y=>y>=1950&&y<2000],['2000s','2000–today',y=>y>=2000],['undated','Undated',y=>!y]];
+const STN={wa:'Western Australia',nsw:'New South Wales',vic:'Victoria',qld:'Queensland',sa:'South Australia',tas:'Tasmania',nt:'Northern Territory'};
+const SLBL=[['WA',121,-25],['NT',133.5,-20],['SA',135,-30],['QLD',144,-22],['NSW',146,-32],['VIC',144,-37],['TAS',146.6,-42.2]];
+const KX=Math.cos(25*Math.PI/180)*10;
+const prj=(lon,lat)=>[(lon-112)*KX,(-lat-9)*10];
+function stPaths(){if(ST_D)return ST_D;ST_D=(AUS||[]).map(s=>({n:s.n,d:s.r.map(r=>'M'+r.map(([x,y])=>prj(x,y).map(v=>v.toFixed(1)).join(',')).join('L')+'Z').join(''),bb:s.r.flat().reduce((b,[x,y])=>{const[px,py]=prj(x,y);return[Math.min(b[0],px),Math.min(b[1],py),Math.max(b[2],px),Math.max(b[3],py)]},[1e9,1e9,-1e9,-1e9])}));return ST_D}
+function catInfo(c){return c==='mine'?{t:'My finds',c:'#e0501b'}:(PIN.cats[c]||{t:c,c:'#888'})}
+function allPins(){
+  if(!PIN)return[];const F=LS.get('rg-finds',[]);
+  const mine=F.map(f=>{const m=(f.c||'').match(/(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)/);return m?{n:f.w+' – '+(f.p||'my find'),st:f.s||'',lat:+m[1],lon:+m[2],find:DATA.some(e=>e.n===f.w)?[f.w]:[],cat:'mine',src:'My finds log',yr:+(f.d||'').slice(0,4)||null,note:f.n||'',acc:'Your own record.',mine:1}:null}).filter(Boolean);
+  return PIN.pins.concat(mine).map((p,i)=>({...p,i}));
+}
+function pinOK(p,skip){return(skip==='min'||!MF.min||(p.find||[]).includes(MF.min))&&(skip==='src'||!MF.src||p.cat===MF.src)&&(skip==='era'||!MF.era||ERAS.find(e=>e[0]===MF.era)[2](p.yr))}
+function visiblePins(st){return allPins().filter(p=>(MF.all||p.st===st.short||p.mine)&&pinOK(p))}
+function areaPins(st){return allPins().filter(p=>MF.all||p.st===st.short||p.mine)}
+function filtersOn(){return !!(MF.min||MF.src||MF.era)}
+function filterBar(st){
+  const ap=areaPins(st),cnt=(skip,f)=>ap.filter(p=>pinOK(p,skip)&&f(p)).length;
+  const mins={};ap.forEach(p=>(p.find||[]).forEach(m=>mins[m]=1));
+  const ml=Object.keys(mins).map(m=>[m,cnt('min',p=>(p.find||[]).includes(m))]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  const cats=Object.entries(PIN.cats).concat([['mine',{t:'My finds',c:'#e0501b'}]]);
+  const o=(v,t,n,sel)=>`<option value="${esc(v)}"${sel?' selected':''}${n===0&&!sel?' disabled':''}>${esc(t)}${n!=null?' ('+n+')':''}</option>`;
+  return `<div class="mfbar" role="group" aria-label="Filter pins">
+  <label><span>Mineral or gem</span><select id="mfmin">${o('','Any mineral',cnt('min',()=>1),!MF.min)}${ml.map(([m,n])=>o(m,m,n,MF.min===m)).join('')}</select></label>
+  <label><span>Information source</span><select id="mfsrc">${o('','All sources',cnt('src',()=>1),!MF.src)}${cats.map(([k,v])=>o(k,v.t,cnt('src',p=>p.cat===k),MF.src===k)).join('')}</select></label>
+  <label><span>When recorded</span><select id="mfera">${o('','Any time',cnt('era',()=>1),!MF.era)}${ERAS.slice(0,2).map(([k,t,f])=>o(k,t,cnt('era',p=>f(p.yr)),MF.era===k)).join('')}<optgroup label="Narrower">${ERAS.slice(2).map(([k,t,f])=>o(k,t,cnt('era',p=>f(p.yr)),MF.era===k)).join('')}</optgroup></select></label>
+  ${filtersOn()?`<button id="mfclear" class="btn">Clear filters</button>`:''}</div>
+  ${MF.min&&DATA.some(e=>e.n===MF.min)?`<p style="margin:0 0 8px;font-size:15px"><a href="#${esc(DATA.find(e=>e.n===MF.min)._id)}">About ${esc(MF.min)} →</a></p>`:''}
+  <details class="s" style="padding:8px 14px;margin-bottom:10px"${MFOPEN?' open':''} id="mfd"><summary style="font-weight:700;cursor:pointer;min-height:32px">Pin colour key</summary><div class="mleg">${cats.map(([k,v])=>`<button data-mc="${k}" aria-pressed="${!MF.src||MF.src===k}"><i style="background:${v.c}"></i>${esc(v.t)}</button>`).join('')}</div><p class="src" style="margin:4px 0 0">Tap a colour to show only that source.</p></details>`}
+function mapHTML(st,page){
+  if(!PIN||!AUS)return '<p class="empty">Map data could not load.</p>';
+  const cats=Object.entries(PIN.cats).concat([['mine',{t:'My finds',c:'#e0501b'}]]);
+  const vis=visiblePins(st);
+  return `<p style="margin:0 0 6px;color:var(--mute);font-size:15px">${PIN.pins.length} places from library archives, old newspapers, geological surveys, museums and fossicking guides. Filter by mineral, source or date.</p>
+  ${filterBar(st)}<div class="mleg"${page?' hidden':''}><button data-mall="1" aria-pressed="true">${MF.all?'Showing all Australia – tap for '+esc(st.short)+' only':'Showing '+esc(st.short)+' only – tap for all Australia'}</button></div>
+  <div class="mapw" id="mapw"><div class="bmseg" id="bmseg" role="group" aria-label="Map style"><button data-bm="outline" aria-pressed="${BM==='outline'}">Outline</button><button data-bm="topo" aria-pressed="${BM==='topo'}">Topo</button><button data-bm="sat" aria-pressed="${BM==='sat'}">Satellite</button></div><div id="lmap" hidden></div><svg id="msvg" role="img" aria-label="Map with ${vis.length} pins"></svg><div class="mctl"><button id="mzin" aria-label="Zoom in">+</button><button id="mzout" aria-label="Zoom out">−</button><button id="mzfit" aria-label="Fit map" style="font-size:14px">Fit</button><button id="mzme" aria-label="Show my location" style="font-size:18px">◎</button></div></div><p id="bmmsg" class="src" style="margin:6px 0 0"></p><p id="mgeo" class="src" style="margin-top:4px"></p>
+  <div class="wpbar"><button class="btn pr" id="wpadd">Save a waypoint here</button><span id="wpform" hidden><input id="wpname" placeholder="Name (e.g. quartz reef, camp)" maxlength="60"><button class="btn" id="wpsave">Save</button></span></div>
+  <div id="wplist"></div>
+  <div id="pinfo"></div>
+  <section class="s" style="margin-top:10px"><h3>${vis.length} place${vis.length===1?'':'s'}${filtersOn()?' matching your filters':''}, oldest record first</h3><div class="mlist">${vis.sort((a,b)=>(a.yr||9999)-(b.yr||9999)).map(p=>`<button data-pin="${p.i}"><i style="background:${catInfo(p.cat).c}"></i><span>${esc(p.n)}</span><small>${p.yr||'undated'}</small></button>`).join('')||'<p style="color:var(--mute)">No pins match these filters.</p>'}</div>
+  <p class="src" style="margin-top:8px">Most positions are town- or area-level, not exact spots. Always check land status, tenements and permits before visiting a pin. Drag to pan; pinch, scroll or use +/− to zoom. Map outline: Australian state boundaries (open data), simplified.</p></section>`;
+}
+function renderMapPage(){
+  if(!P||!PIN){det.innerHTML='<p class="empty">Map data could not load.</p>';return}
+  const st=P.states.find(x=>x.id===PS)||P.states[0];
+  det.innerHTML=`<button class="back" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+  <h2 style="font-size:clamp(28px,7vw,40px);margin:6px 0 4px">Prospecting map</h2>
+  <div class="ptabs" role="group" aria-label="Area"><button data-ps="all" aria-pressed="${MF.all}">All</button>${P.states.map(x=>`<button data-ps="${x.id}" aria-pressed="${!MF.all&&x.id===st.id}" title="${esc(x.name)}">${esc(x.short)}</button>`).join('')}</div>`+mapHTML(st,true)+`<p style="margin-top:10px"><a class="btn" href="#prospect">Permits, rules and tips for ${esc(st.short)} →</a></p>`;
+  $('back').onclick=()=>{location.hash=''};initMap(st);
+}
+function initMap(st){
+  const svg=$('msvg');if(!svg)return;const P2=stPaths();
+  svg.innerHTML=`<g id="gst">${P2.map(s=>`<path class="st${!MF.all&&s.n===STN[st.id]?' on':''}" d="${s.d}"/>`).join('')}</g><g id="glb"></g><g id="gpin"></g>`;
+  if(fitTo||!VB){const s2=P2.find(s=>s.n===STN[st.id]);const b=MF.all||!s2?[0,0,390,360]:s2.bb;const pad=Math.max(6,(b[2]-b[0])*0.06);VB={x:b[0]-pad,y:b[1]-pad,w:b[2]-b[0]+pad*2,h:b[3]-b[1]+pad*2};fitTo=false}
+  lastW=null;setVBnow(true);showPin();{const wl=$('wplist');if(wl)wl.innerHTML=wpHTML()}LM=null;LBASE=null;if(BM!=='outline')setBasemap(BM);
+  const pts=new Map();let start=null;
+  svg.onpointerdown=e=>{if(e.target.closest('.pin'))return;try{svg.setPointerCapture(e.pointerId)}catch(_){}pts.set(e.pointerId,[e.clientX,e.clientY]);start={vb:{...VB},pts:new Map(pts)}};
+  svg.onpointermove=e=>{if(!pts.has(e.pointerId)||!start)return;pts.set(e.pointerId,[e.clientX,e.clientY]);const r=svg.getBoundingClientRect();const sc=Math.max(start.vb.w/r.width,start.vb.h/r.height);
+    if(pts.size===1&&start.pts.size===1){const[a]=[...pts.values()],[b]=[...start.pts.values()];VB.x=start.vb.x-(a[0]-b[0])*sc;VB.y=start.vb.y-(a[1]-b[1])*sc;setVB()}
+    else if(pts.size===2&&start.pts.size===2){const p=[...pts.values()],q=[...start.pts.values()];const d=Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1])||1,d0=Math.hypot(q[0][0]-q[1][0],q[0][1]-q[1][1])||1;const nw=clampW(start.vb.w*d0/d),k=nw/start.vb.w;const cx=(q[0][0]+q[1][0])/2,cy=(q[0][1]+q[1][1])/2;const ox=start.vb.x+(cx-r.left)*sc,oy=start.vb.y+(cy-r.top)*sc;VB={x:ox-(ox-start.vb.x)*k,y:oy-(oy-start.vb.y)*k,w:nw,h:start.vb.h*k};setVB()}};
+  const up=e=>{pts.delete(e.pointerId);start={vb:{...VB},pts:new Map(pts)}};svg.onpointerup=up;svg.onpointercancel=up;
+  svg.onwheel=e=>{e.preventDefault();const r=svg.getBoundingClientRect();const sc=Math.max(VB.w/r.width,VB.h/r.height);const x=VB.x+(e.clientX-r.left)*sc,y=VB.y+(e.clientY-r.top)*sc;const nw=clampW(VB.w*(e.deltaY>0?1.2:0.83)),k=nw/VB.w;VB={x:x-(x-VB.x)*k,y:y-(y-VB.y)*k,w:nw,h:VB.h*k};setVB()};
+}
+const clampW=w=>Math.max(3,Math.min(500,w));
+let vbRaf=0,lastW=null;function setVB(){if(vbRaf)return;vbRaf=requestAnimationFrame(()=>{vbRaf=0;setVBnow()})}
+function setVBnow(force){const svg=$('msvg');if(!svg)return;svg.setAttribute('viewBox',`${VB.x} ${VB.y} ${VB.w} ${VB.h}`);if(!force&&lastW===VB.w&&$('gpin').childElementCount)return;lastW=VB.w;$('gst').style.strokeWidth=VB.w/450;
+  $('glb').innerHTML=VB.w>60?SLBL.map(([t,lo,la])=>{const[x,y]=prj(lo,la);return `<text class="lbl" x="${x}" y="${y}" text-anchor="middle" style="font-size:${VB.w/32}px">${t}</text>`}).join(''):'';drawPins()}
+function zoomBy(f){const cx=VB.x+VB.w/2,cy=VB.y+VB.h/2;const nw=clampW(VB.w*f),k=nw/VB.w;VB={x:cx-nw/2,y:cy-VB.h*k/2,w:nw,h:VB.h*k};setVB()}
+let ME=null,BM='outline',LM=null,LLAY=null,LPIN=null,LBASE=null;
+const WP={get(){return LS.get('rg-wpt',[])},set(v){LS.set('rg-wpt',v)}};
+function wpHTML(){const w=WP.get();if(!w.length)return '<p class="src">No waypoints yet. Saved waypoints stay on this device, show on the map as orange triangles. Copy them as GPX to keep a backup.</p>';
+  return `<section class="s"><h3>My waypoints (${w.length})</h3><div class="mlist">${w.map((p,i)=>`<div class="wprow"><span><b>${esc(p.n)}</b><small>${p.lat.toFixed(5)}, ${p.lon.toFixed(5)} · ${esc(p.t)}${p.acc?' · ±'+p.acc+' m':''}</small></span><a class="btn" href="${gmap(p.lat+','+p.lon)}" target="_blank" rel="noopener">Maps ↗</a><button class="btn" data-wpdel="${i}" aria-label="Delete ${esc(p.n)}">Delete</button></div>`).join('')}</div><div class="row2"><button class="btn" data-copy="${esc(gpx(w))}">Copy all as GPX</button></div><p class="src">Paste the GPX text into a file ending in .gpx to open it in other mapping apps.</p></section>`}
+function gpx(w){return '<?xml version="1.0" encoding="UTF-8"?><gpx version="1.1" creator="Rock and Gem Guide" xmlns="http://www.topografix.com/GPX/1/1">'+w.map(p=>`<wpt lat="${p.lat}" lon="${p.lon}"><name>${p.n.replace(/[<&>"]/g,'')}</name><desc>${p.t}</desc></wpt>`).join('')+'</gpx>'}
+function today(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
+function loadLeaflet(){return new Promise((res,rej)=>{if(window.L)return res();const c=document.createElement('link');c.rel='stylesheet';c.href='lib/leaflet.css';document.head.appendChild(c);const sc=document.createElement('script');sc.src='lib/leaflet.js';sc.onload=()=>res();sc.onerror=rej;document.head.appendChild(sc)})}
+const TILES={topo:['https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png','Map data © OpenStreetMap contributors, SRTM · style © OpenTopoMap (CC-BY-SA)',17],sat:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}','Imagery © Esri and its data providers',18]};
+function probeTile(kind){return new Promise(res=>{const i=new Image();const t=setTimeout(()=>res(false),6000);i.onload=()=>{clearTimeout(t);res(true)};i.onerror=()=>{clearTimeout(t);res(false)};i.src=kind==='sat'?'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/4/9/14':'https://a.tile.opentopomap.org/4/14/9.png'})}
+async function setBasemap(kind){BM=kind;document.querySelectorAll('#bmseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bm===kind));const msg=$('bmmsg'),lm=$('lmap'),sv=$('msvg');if(!lm)return;
+  if(kind==='outline'){lm.hidden=true;sv.style.display='';msg.textContent='';return}
+  msg.textContent='Loading '+(kind==='sat'?'satellite imagery':'topographic map')+'…';
+  const ok=await probeTile(kind).catch(()=>false);
+  if(!ok){BM='outline';document.querySelectorAll('#bmseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bm==='outline'));lm.hidden=true;sv.style.display='';msg.innerHTML='<span class="bmwarn"><b>Satellite and topographic maps can\'t load here.</b> This preview blocks images from other websites, so they only work in the Android app with mobile data or Wi-Fi. Showing the outline map instead.</span>';return}
+  try{await loadLeaflet()}catch(_){msg.textContent='The map library could not load.';return}
+  sv.style.display='none';lm.hidden=false;msg.textContent='Needs mobile data or Wi-Fi; tiles you have viewed may stay cached for a while.';
+  if(!LM){LM=window.L.map(lm,{zoomControl:false,attributionControl:true,preferCanvas:true});LM.setView([-26,134],4);window.__lm=LM;LM.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');LPIN=window.L.layerGroup().addTo(LM)}
+  if(LBASE)LM.removeLayer(LBASE);const t=TILES[kind];LBASE=window.L.tileLayer(t[0],{attribution:t[1],maxZoom:t[2],subdomains:'abc'}).addTo(LM);
+  setTimeout(()=>LM.invalidateSize(),50);drawLeaf(true)}
+function drawLeaf(fit){if(!LM||BM==='outline')return;const st=P.states.find(x=>x.id===PS)||P.states[0];LPIN.clearLayers();const vp=visiblePins(st);
+  vp.forEach(p=>{const m=window.L.circleMarker([p.lat,p.lon],{radius:p.i===selPin?10:7,color:'#fff',weight:2,fillColor:catInfo(p.cat).c,fillOpacity:1}).addTo(LPIN);m.bindTooltip(p.n);m.on('click',()=>{selPin=p.i;showPin();drawLeaf();const el=$('pinfo');if(el)el.scrollIntoView({behavior:'smooth',block:'nearest'})})});
+  WP.get().forEach(w=>window.L.marker([w.lat,w.lon],{icon:window.L.divIcon({className:'wpic',html:'▲',iconSize:[18,18]})}).bindTooltip(w.n).addTo(LPIN));
+  if(ME)window.L.circleMarker([ME[1],ME[0]],{radius:8,color:'#fff',weight:3,fillColor:'#2f6fd0',fillOpacity:1}).bindTooltip('You are here').addTo(LPIN);
+  if(fit&&vp.length){if(ME)LM.setView([ME[1],ME[0]],11);else LM.fitBounds(vp.map(p=>[p.lat,p.lon]),{padding:[24,24],maxZoom:9})}}
+function locate(ok,bad){if(!navigator.geolocation){bad('Location is not available here. In the Android app, allow location access.');return}navigator.geolocation.getCurrentPosition(p=>ok(p.coords),e=>bad(e.code===1?'Location permission was denied.':'Could not get your location ('+(e.message||'unavailable')+'). This works in the Android app with GPS on.'),{enableHighAccuracy:true,timeout:15000,maximumAge:30000})}
+document.addEventListener('click',ev=>{
+  if(ev.target.id==='fgps'){const b=ev.target;b.textContent='Locating…';locate(c=>{$('fc').value=c.latitude.toFixed(5)+', '+c.longitude.toFixed(5);b.textContent='Use my location'},m=>{b.textContent='Use my location';$('fc').placeholder=m})}
+  const bm=ev.target.closest('[data-bm]');if(bm){setBasemap(bm.dataset.bm);return}
+  if(ev.target.id==='wpadd'){$('wpform').hidden=false;$('wpname').focus();return}
+  if(ev.target.id==='wpsave'){const n=($('wpname').value||'Waypoint').trim();const g=$('mgeo');g.textContent='Getting your position…';locate(c=>{const w=WP.get();w.unshift({n,lat:+c.latitude.toFixed(6),lon:+c.longitude.toFixed(6),acc:Math.round(c.accuracy),t:today()});WP.set(w);ME=[c.longitude,c.latitude];$('wpform').hidden=true;$('wpname').value='';g.textContent='Saved "'+n+'" at '+c.latitude.toFixed(5)+', '+c.longitude.toFixed(5);$('wplist').innerHTML=wpHTML();drawPins();drawLeaf()},m=>{g.textContent=m});return}
+  const wd=ev.target.closest('[data-wpdel]');if(wd){const w=WP.get();w.splice(+wd.dataset.wpdel,1);WP.set(w);$('wplist').innerHTML=wpHTML();drawPins();drawLeaf();return}
+  if(BM!=='outline'&&LM&&['mzin','mzout','mzfit'].includes(ev.target.id)){ev.stopImmediatePropagation();if(ev.target.id==='mzin')LM.zoomIn();else if(ev.target.id==='mzout')LM.zoomOut();else drawLeaf(true);return}
+  if(ev.target.id==='mzme'&&BM!=='outline'&&LM){const g=$('mgeo');g.textContent='Finding you…';locate(c=>{ME=[c.longitude,c.latitude];LM.setView([c.latitude,c.longitude],13);g.textContent='You are at '+c.latitude.toFixed(4)+', '+c.longitude.toFixed(4)+' (±'+Math.round(c.accuracy)+' m)';drawLeaf();drawPins()},m=>{g.textContent=m});return}
+  if(ev.target.id==='mzme'){const g=$('mgeo');g.textContent='Finding you…';locate(c=>{ME=[c.longitude,c.latitude];const[x,y]=prj(ME[0],ME[1]);VB={x:x-15,y:y-14,w:30,h:28};g.textContent='You are at '+c.latitude.toFixed(4)+', '+c.longitude.toFixed(4)+' (±'+Math.round(c.accuracy)+' m)';setVB()},m=>{g.textContent=m})}
+});
+function drawPins(){const g=$('gpin');if(!g||!VB)return;const st=P.states.find(x=>x.id===PS)||P.states[0];const r=VB.w/70,sw=VB.w/260;
+  const vp=visiblePins(st).map(p=>{const[x,y]=prj(p.lon,p.lat);return{...p,x,y}});const cell=r*2.2,B={};vp.forEach(p=>{const k=Math.round(p.x/cell)+','+Math.round(p.y/cell);(B[k]=B[k]||[]).push(p)});
+  Object.values(B).forEach(gp=>{if(gp.length>1){const cx=gp.reduce((a,p)=>a+p.x,0)/gp.length,cy=gp.reduce((a,p)=>a+p.y,0)/gp.length,R=r*1.3*Math.max(1,gp.length/5);gp.forEach((p,i)=>{const a=2*Math.PI*i/gp.length;p.x=cx+R*Math.cos(a);p.y=cy+R*Math.sin(a)})}});
+  g.innerHTML=vp.map(p=>{const x=p.x,y=p.y;const sel=p.i===selPin;return `<circle class="pin${sel?' sel':''}" data-pin="${p.i}" cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${(sel?r*1.6:r).toFixed(3)}" fill="${catInfo(p.cat).c}" stroke-width="${(sel?sw*2:sw).toFixed(3)}"><title>${esc(p.n)}</title></circle>`}).join('')+WP.get().map(w=>{const[x,y]=prj(w.lon,w.lat);const k=r*1.3;return `<path d="M${x} ${y-k}L${x+k} ${y+k*.8}L${x-k} ${y+k*.8}Z" fill="#e0501b" stroke="#fff" stroke-width="${sw}"><title>${esc(w.n)}</title></path>`}).join('')+(ME?(()=>{const[x,y]=prj(ME[0],ME[1]);return `<circle cx="${x}" cy="${y}" r="${r*2.2}" fill="#2f6fd0" opacity=".25"/><circle cx="${x}" cy="${y}" r="${r*.9}" fill="#2f6fd0" stroke="#fff" stroke-width="${sw*1.5}"><title>You are here</title></circle>`})():'')}
+const LAND={WA:[['TENGRAPH Web – mining tenements','https://www.wa.gov.au/service/natural-resources/mineral-resources/access-tengraph-web'],['GeoVIEW.WA – geology and land','https://www.wa.gov.au/service/natural-resources/mineral-resources/geoview-search-geoscience-and-titles-information']],QLD:[['GeoResGlobe – tenements and fossicking land','https://georesglobe.information.qld.gov.au']],NSW:[['MinView – titles and geology','https://minview.geoscience.nsw.gov.au']],VIC:[['GeoVic – tenements and land status','https://resources.vic.gov.au/geology-and-data/maps-reports-data/geovic']],SA:[['SARIG map – tenements and geology','https://energymining.sa.gov.au/industry/geological-survey/products-and-services/map-viewers-databases-and-services/sarig-map']],TAS:[['MRT fossicking areas and map viewer','https://mrt.tas.gov.au/prospecting_and_fossicking/fossicking_areas']],NT:[['STRIKE – NT titles and geology','https://strike.nt.gov.au']]};
+const NNTT='https://www.nntt.gov.au';
+function landHTML(st,lat,lon){const LL=LAND[st]||[];return `<div class="land"><b>Before you go: check who holds this ground</b><p>Look up tenements, parks and reserves at these coordinates, and get the holder's or landowner's permission. Native title and Aboriginal land may also apply.</p><div class="coords"><span>${(+lat).toFixed(4)}, ${(+lon).toFixed(4)}</span><button class="btn" data-copy="${(+lat).toFixed(5)}, ${(+lon).toFixed(5)}">Copy coordinates</button></div><div class="links">${LL.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}<a href="${NNTT}" target="_blank" rel="noopener">National Native Title Tribunal ↗</a></div></div>`}
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-copy]');if(!b)return;const t=b.dataset.copy;const done=()=>{const o=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=o,1400)};try{navigator.clipboard.writeText(t).then(done,()=>{b.textContent=t})}catch(_){b.textContent=t}});
+function showPin(){const el=$('pinfo');if(!el)return;const p=allPins().find(x=>x.i===selPin);if(!p){el.innerHTML='';return}const c=catInfo(p.cat);
+  el.innerHTML=`<section class="s pcard" style="--pc:${c.c};margin-top:10px"><h3>${esc(p.n)}</h3><div class="pchips"><span class="pchip" style="border-color:${c.c};color:${c.c}">${esc(c.t)}</span><span class="pchip">${esc(p.st)}</span>${p.yr?`<span class="pchip">${p.yr}</span>`:''}${p.approx?'<span class="pchip">≈ approximate</span>':''}</div><div class="pmeta">Source: ${esc(p.src)}</div>${p.find.length?`<div class="simr" style="margin-bottom:8px">${p.find.map(entChip).join('')}</div>`:''}<p>${linkify(p.note,'')}</p><div class="tip"><b>Access:</b> ${linkify(p.acc,'')}</div>${p.mine?'':landHTML(p.st,p.lat,p.lon)}<p class="src" style="margin:8px 0 0">${p.mine?'Your own record.':'Last checked December 2026 against the source shown. Access, tenements and rules change, so confirm before you go.'+(p.approx?' This position is approximate.':'')}</p><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><a class="btn pr" href="${gmap(p.lat+','+p.lon)}" target="_blank" rel="noopener">Open in Google Maps ↗</a>${p.url?`<a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">Source ↗</a>`:''}${p.mine?'':`<button class="btn" data-log="${esc(p.n)}">Log a find here</button>`}</div></section>`}
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-qs]');if(!b)return;const q=$('q');q.value=b.dataset.qs;q.dispatchEvent(new Event('input',{bubbles:true}));q.focus()});
+/* ---------- PERMIT WALLET (IndexedDB) ---------- */
+const PDB={db:null,open(){return new Promise((res,rej)=>{if(this.db)return res(this.db);try{const r=indexedDB.open('rg-permits',1);r.onupgradeneeded=()=>r.result.createObjectStore('p',{keyPath:'id',autoIncrement:true});r.onsuccess=()=>{this.db=r.result;res(this.db)};r.onerror=()=>rej(r.error)}catch(e){rej(e)}})},
+ async all(){const db=await this.open();return new Promise(res=>{const q=db.transaction('p').objectStore('p').getAll();q.onsuccess=()=>res(q.result||[]);q.onerror=()=>res([])})},
+ async put(v){const db=await this.open();return new Promise((res,rej)=>{const t=db.transaction('p','readwrite');t.objectStore('p').put(v);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})},
+ async del(id){const db=await this.open();return new Promise(res=>{const t=db.transaction('p','readwrite');t.objectStore('p').delete(id);t.oncomplete=()=>res()})}};
+const PTYPES=["WA Miner's Right","VIC Miner's Right","QLD Fossicking Licence","NT Fossicking Permit","SA Precious Stones Prospecting Permit","TAS Prospecting Licence","WA Section 40E Permit","QLD Fossicking Camping Permit","Landholder or tenement-holder permission","Other"];
+let PERMS=[];
+function permitsHTML(){return `<div id="plist"><p style="color:var(--mute)">Loading…</p></div><section class="s"><h3>Add a permit or licence</h3><form class="fm" id="pf"><label for="pt">Type</label><select id="pt">${PTYPES.map(t=>`<option>${esc(t)}</option>`).join('')}</select><label for="ph">Holder name</label><input id="ph" autocomplete="name"><label for="pn">Permit / licence number</label><input id="pn"><label for="pi">Issued</label><input id="pi" type="date"><label for="pe">Expires</label><input id="pe" type="date"><label for="pp">Photo of the card or letter (optional)</label><input id="pp" type="file" accept="image/*" capture="environment"><label for="pno">Notes (tenement number, landholder contact, conditions)</label><textarea id="pno" rows="2"></textarea><button class="btn pr" type="submit" style="justify-self:start">Save permit</button></form><p class="src">Stored privately on this device only. Carry the original or official digital copy too: inspectors can ask to see it.</p></section>`}
+async function initPermits(){
+  const pf=$('pf');if(!pf)return;
+  pf.onsubmit=async ev=>{ev.preventDefault();const btn=pf.querySelector('[type=submit]');btn.textContent='Saving…';let img='';const f=$('pp').files[0];if(f)img=await shrink(f);
+    try{await PDB.put({type:$('pt').value,holder:$('ph').value.trim(),num:$('pn').value.trim(),issued:$('pi').value,exp:$('pe').value,notes:$('pno').value.trim(),img});pf.reset();btn.textContent='Save permit';listPermits()}catch(_){btn.textContent='Could not save on this device'}};
+  listPermits();
+}
+function shrink(file){return new Promise(res=>{const u=URL.createObjectURL(file);const im=new Image();im.onload=()=>{const k=Math.min(1,1400/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',0.82))};im.onerror=()=>res('');im.src=u})}
+async function listPermits(){const el=$('plist');if(!el)return;try{PERMS=await PDB.all()}catch(_){el.innerHTML='<p style="color:var(--mute)">Storage is not available in this browser.</p>';return}
+  const today=new Date();today.setHours(0,0,0,0);
+  el.innerHTML=PERMS.length?PERMS.map((p,i)=>{let stt,cl='ok';if(p.exp){const d=Math.round((new Date(p.exp+'T00:00')-today)/864e5);if(d<0){stt='Expired '+(-d)+' days ago';cl='bad'}else if(d<=30){stt='Expires in '+d+' days – renew soon';cl='warn2'}else stt='Valid until '+p.exp}else stt='No expiry recorded';
+    return `<div class="permit-card"><h4>${esc(p.type)}</h4><div class="${cl}" style="font-weight:700;margin:4px 0">${esc(stt)}</div><div>${[p.holder,p.num&&('No. '+p.num)].filter(Boolean).map(esc).join(' · ')}</div>${p.issued?`<small>Issued ${esc(p.issued)}</small>`:''}${p.notes?`<p style="margin:6px 0 0;font-size:14px">${esc(p.notes)}</p>`:''}${p.img?`<img src="${p.img}" alt="Photo of ${esc(p.type)}">`:''}<div style="display:flex;gap:8px;margin-top:10px">${p.img?`<button class="btn" data-pview="${i}">Show full screen</button>`:''}<button class="btn" data-pdel="${i}">Delete</button></div></div>`}).join(''):'<p style="color:var(--mute);margin:0 0 10px">No permits saved yet. Add your Miner\'s Right or licence below.</p>'}
+function viewPermit(i){const p=PERMS[i];if(!p||!p.img)return;$('pfimg').src=p.img;$('pftxt').textContent=[p.type,p.holder,p.num&&('No. '+p.num),p.exp&&('Expires '+p.exp)].filter(Boolean).join(' · ');$('pfull').hidden=false}
+async function delPermit(i){const p=PERMS[i];if(!p)return;const b=document.querySelector(`[data-pdel="${i}"]`);if(b&&b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='Tap again to delete';return}await PDB.del(p.id);listPermits()}
+document.addEventListener('click',e=>{if(e.target.id==='pclose')$('pfull').hidden=true});
+
+det.addEventListener('click',ev=>{
+  const b=ev.target.closest('#mfclear,[data-ps],[data-pt],[data-pf],[data-log],[data-del],#ckreset,#fcopy,[data-mc],[data-me],[data-mall],[data-pin],#mzin,#mzout,#mzfit,[data-pdel],[data-pview],#pclose');if(!b)return;
+  if(b.id==='mfclear'){MF.min=MF.src=MF.era='';selPin=-1}
+  else if(b.dataset.mc){MF.src=MF.src===b.dataset.mc?'':b.dataset.mc;selPin=-1}
+  else if(b.dataset.me){MF.era=MF.era===b.dataset.me?'':b.dataset.me;selPin=-1}
+  else if(b.dataset.mall){MF.all=!MF.all;fitTo=true}
+  else if(b.dataset.pin){selPin=+b.dataset.pin;if(b.tagName==='BUTTON'){const q=allPins().find(x=>x.i===selPin);if(q){const[x,y]=prj(q.lon,q.lat);VB.x=x-VB.w/2;VB.y=y-VB.h/2;setVB()}}drawPins();showPin();if(b.tagName==='BUTTON')$('mapw').scrollIntoView({block:'start'});return}
+  else if(b.id==='mzin'||b.id==='mzout'){zoomBy(b.id==='mzin'?0.6:1.6);return}
+  else if(b.id==='mzfit'){fitTo=true}
+  else if(b.dataset.pdel){delPermit(+b.dataset.pdel);return}
+  else if(b.dataset.pview){viewPermit(+b.dataset.pview);return}
+  else if(b.id==='pclose'){$('pfull').hidden=true;return}
+  else if(b.dataset.ps){if(b.dataset.ps==='all'){MF.all=true}else{PS=b.dataset.ps;MF.all=false;PF='All';LS.set('rg-pstate',PS)}fitTo=true;selPin=-1}
+  else if(b.dataset.pt)PT=b.dataset.pt;
+  else if(b.dataset.pf)PF=b.dataset.pf;
+  else if(b.dataset.log){pendingPlace=b.dataset.log;PT='finds';if(VIEW==='map'){location.hash='prospect'}else{renderProspect();window.scrollTo(0,0)}return}
+  else if(b.dataset.del){const F=LS.get('rg-finds',[]);F.splice(+b.dataset.del,1);LS.set('rg-finds',F)}
+  else if(b.id==='ckreset')LS.set('rg-check',{});
+  else if(b.id==='fcopy'){const F=LS.get('rg-finds',[]);const t=F.map(f=>[f.d,f.w,f.p,f.c,f.n].filter(Boolean).join(' | ')).join('\n');try{navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied ✓'},()=>{b.textContent='Copy failed'})}catch(_){b.textContent='Copy failed'}return}
+  if(VIEW==='map')renderMapPage();else renderProspect();
+});
+det.addEventListener('change',ev=>{const t=ev.target;if(t.id==='mfmin'||t.id==='mfsrc'||t.id==='mfera'){MF[{mfmin:'min',mfsrc:'src',mfera:'era'}[t.id]]=t.value;selPin=-1;if(VIEW==='map')renderMapPage();else renderProspect();return}const c=ev.target.closest('[data-ck]');if(!c)return;const ck=LS.get('rg-check',{});ck[c.dataset.ck]=c.checked;LS.set('rg-check',ck)});
+function renderCompare(a,b){
+  const v=(e,k)=>esc(e[k]||'—');
+  const RT={'Hardness':'mohs','Specific gravity':'sg','Lustre':'lustre','Streak':'streak','Cleavage':'cleavage','Fracture':'fracture','Crystal system / texture':'system','Formula / made of':'formula'};
+  const rows=[['Type',e=>CAT[e.c]+(e.grp?' · '+esc(e.grp):'')],['Formula / made of',e=>v(e,'f')],['Crystal system / texture',e=>v(e,'s')],['Hardness',e=>v(e,'h')+mohs(e)],['Specific gravity',e=>v(e,'sg')],['Lustre',e=>v(e,'l')],['Streak',e=>v(e,'st')],['Cleavage',e=>v(e,'cl')],['Fracture',e=>v(e,'fr')],['Colours',e=>v(e,'col')],['How to identify',e=>v(e,'id')],['Found at',e=>e.loc.slice(0,3).map(esc).join('<br>')],['Uses',e=>v(e,'use')]];
+  const head=e=>`<a href="#${e._id}" style="text-decoration:none">${e.img?`<img src="${esc(e.img)}" alt="" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block">`:''}<b style="display:block;font:800 20px Outfit,sans-serif;margin-top:6px">${esc(e.n)}</b></a>`;
+  det.innerHTML=`<button class="back" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+  <h2 style="font-size:28px;margin:6px 0 10px">Compare</h2>
+  <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px">${head(a)}${head(b)}</div>
+  <div class="seg" style="margin-top:10px"><button id="cmpall" aria-pressed="true">All properties</button><button id="cmpdif" aria-pressed="false">Differences only</button></div>
+  ${rows.map(([k,f])=>{const same=f(a)===f(b);return `<section class="s cmrow${same?' cmsame':' cmdiff'}" style="margin-top:10px;padding:12px 14px"><h3 style="font-size:14px;color:var(--mute);font-family:inherit;font-weight:600;margin-bottom:6px">${RT[k]?`<button class="term" data-t="${RT[k]}">${k} ⓘ</button>`:k}</h3><div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;font-size:15px"><div style="--c:var(--${a.c})">${f(a)}</div><div style="--c:var(--${b.c})">${f(b)}</div></div>${same?'<span class="cmtag">Same</span>':''}</section>`}).join('')}
+  <button class="fav" id="swap" style="margin-top:6px">⇄ Swap sides</button>`;
+  $('back').onclick=()=>{if(came)history.back();else location.hash=''};
+  $('swap').onclick=()=>{location.hash=b._id+'--vs--'+a._id};
+  const cm=d=>{det.classList.toggle('cmonly',d);$('cmpall').setAttribute('aria-pressed',!d);$('cmpdif').setAttribute('aria-pressed',d)};$('cmpall').onclick=()=>cm(false);$('cmpdif').onclick=()=>cm(true);cm(false);
+}
+
+
+/* ---------- LEARN ---------- */
+const LL={rare:['Spodumene','Lepidolite','Tantalite','Cassiterite','Beryl','Tourmaline','Topaz','Microcline','Muscovite','Pegmatite','Ilmenite','Rutile','Monazite','Zircon','Wolframite','Scheelite','Aquamarine','Morganite','Emerald'],
+deposits:['Malachite','Azurite','Cuprite','Cerussite','Goethite','Pyromorphite','Gaspeite','Annabergite','Chalcocite','Covellite','Chrysocolla','Anglesite','Smithsonite','Hemimorphite','Mimetite','Adamite','Libethenite','Bornite','Galena','Sphalerite','Pentlandite','Pyrrhotite','Chalcopyrite','Tetrahedrite','Millerite','Erythrite','Copper','Silver'],
+veins:['Gold','Calaverite','Quartz','Arsenopyrite','Pyrite','Fuchsite','Dolomite','Calcite','Muscovite'],
+augold:['Gold','Calaverite'],regolith:['Laterite','Goethite','Hematite','Kaolinite','Gibbsite','Bauxite','Chrysoprase','Gaspeite'],
+geophys:['Magnetite','Pyrrhotite','Ilmenite','Banded iron formation','Hematite'],
+provinces:['Komatiite','Banded iron formation','Kimberlite','Gneiss','Greenstone'],augems:['Opal','Sapphire','Ruby','Diamond','Chrysoprase','Zircon','Topaz','Garnet','Agate','Thunder egg','Zebra rock','Gaspeite','Spinel','Variscite'],
+time:['Conglomerate','Breccia'],structure:['Slate','Schist','Quartzite'],
+agate:['Agate','Chalcedony','Chrysoprase','Jasper','Thunder egg','Carnelian','Onyx','Bloodstone','Prase'],tinw:['Cassiterite','Wolframite','Scheelite','Topaz','Molybdenite','Bismuthinite','Greisen'],
+vhmsni:['Pentlandite','Chalcopyrite','Sphalerite','Galena','Pyrite','Komatiite','Millerite','Gaspeite','Pyrrhotite'],lithium:['Spodumene','Lepidolite','Tantalite','Pegmatite','Microcline','Beryl'],
+ironore:['Hematite','Magnetite','Goethite','Banded iron formation','Martite'],coal:['Coal','Lignite','Anthracite','Jet','Shale'],cuau:['Chalcopyrite','Bornite','Malachite','Azurite','Chrysocolla','Cuprite','Copper','Chalcocite'],remote:['Laterite','Banded iron formation','Kaolinite','Goethite'],stereo:['Quartzite','Slate','Schist','Gneiss'],sandscape:['Sandstone','Conglomerate','Quartz','Orthoclase'],granite:['Granite','Orthoclase','Microcline','Biotite','Kaolinite'],coast:['Limestone','Sandstone','Calcite'],iceages:['Tillite','Granite','Quartzite','Conglomerate','Siltstone'],taswest:['Sphalerite','Galena','Chalcopyrite','Cassiterite','Crocoite','Dundasite','Stichtite'],opalsci:['Opal','Chalcedony','Sandstone'],karst:['Limestone','Calcite','Aragonite','Travertine','Dolomite','Gypsum'],phosphate:['Apatite','Limestone','Chert','Wavellite','Variscite','Turquoise'],saltlake:['Gypsum','Halite','Anhydrite','Sylvite'],cuhist:['Malachite','Azurite','Atacamite','Brochantite','Chrysocolla','Linarite','Chalcocite','Chalcanthite'],heritage:['Chert','Hematite','Jasper','Quartzite','Obsidian']};
+function learnLinks(e){if(!LRN)return '';const ids=new Set();
+  Object.entries(LL).forEach(([k,a])=>{if(a.includes(e.n))ids.add(k)});
+  if(e.c==='G')ids.add('augems');if(e.c==='R')ids.add('rocks');if(e.c==='M')ids.add('identify');if(e.c!=='R'&&ids.size<3)ids.add('minerals');
+  const ms=[...ids].map(id=>LRN.modules.find(m=>m.id===id)).filter(Boolean).slice(0,4);if(!ms.length)return '';
+  return `<section class="s"><h3>Learn more</h3><p style="margin:0 0 8px;color:var(--mute);font-size:14px">Lessons in the Learn course that explain ${esc(e.n)} and where to find it.</p><div class="lmods">${ms.map(m=>`<a class="lmod" href="#learn/${m.id}"><span class="ln">${m.n}</span><span><b>${esc(m.t)}</b><small>${esc(m.sum)}</small></span></a>`).join('')}</div></section>`}
+
+let LRN=null;const LQ={};let WZ={lu:'',st:'',h:'',sg:'',cl:''},RK=[],FC={i:0,flip:0,only:0,ord:null};
+const BACK=`<button class="back" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>Back</button>`;
+const md=t=>String(t||'').split('**').map((x,i)=>i%2?'<b>'+linkify(x,'')+'</b>':linkify(x,'')).join('');
+const lprog=()=>LS.get('rg-learn',{});
+const ent=n=>DATA.find(e=>e.n===n);
+const chip=n=>{const e=ent(n);return e?`<a href="#${e._id}">${e.img?`<img class="thumb" style="width:30px;height:30px;border-radius:50%" src="${esc(e.img)}" alt="">`:''}${esc(e.n)}</a>`:''};
+let LTRACK='all';
+const LTR=[['all','All'],['found','Foundations'],['field','Field skills'],['aus','Deposits'],['sci','Science']];
+const LTG={found:['earth','minerals','identify','rocks','time','structure','metamorphic','sediment','tectonics'],field:['maps','field','safety','heritage','drilling','geophys','remote','stereo','water','optical','fossils','meteorites','gemcraft'],aus:['deposits','regolith','provinces','augold','augems','veins','rare','laterites','diamonds','minsands','uranium','basemetals','agate','tinw','vhmsni','lithium','ironore','coal','cuau','cuhist','saltlake','phosphate','karst','opalsci','taswest','iceages','coast','granite','sandscape','energy'],sci:['volcbasin','dating','alteration','tectonics','optical','vhmsni','energy']};
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-lt]');if(!b||location.hash!=='#learn')return;LTRACK=b.dataset.lt;renderLearn()});
+function learnHome(){
+  const P=lprog(),M=LRN.modules,done=M.filter(m=>P[m.id]&&P[m.id].q!=null&&P[m.id].q>=Math.ceil(m.quiz.length*0.75)).length;
+  return `${BACK}<h2 style="font-size:clamp(28px,7vw,40px);margin:6px 0 2px">Learn geology for prospecting</h2>
+  <p style="margin:0 0 10px;color:var(--mute)">${M.length} short lessons, built from university courses and government geological surveys, from how rocks form to finding and identifying a specimen in the field. Tap any underlined word for an explanation. Pass a lesson by scoring 75% or more on its quiz.</p>
+  <div class="lprog" role="progressbar" aria-valuemin="0" aria-valuemax="${M.length}" aria-valuenow="${done}"><i style="width:${done/M.length*100}%"></i></div><p class="src" style="margin:4px 0 12px">${done} of ${M.length} lessons passed</p>
+  ${(()=>{const ok=m=>{const p=P[m.id]||{};return p.q!=null&&p.q>=Math.ceil(m.quiz.length*0.75)};const nx=M.find(m=>(P[m.id]||{}).r&&!ok(m))||M.find(m=>!ok(m));return nx&&done<M.length?`<a class="lnext" href="#learn/${nx.id}"><small>${(P[nx.id]||{}).r?'Continue where you left off':(done?'Next lesson':'Start here')}</small><b>${esc(nx.t)}</b><span>${nx.min} min read · quiz ${nx.quiz.length} questions</span></a>`:''})()}
+  <div class="qmodes ltr" role="group" aria-label="Show lessons">${LTR.map(([k,t])=>`<button data-lt="${k}" aria-pressed="${LTRACK===k}">${t}</button>`).join('')}</div>
+  <div class="lmods">${M.filter(m=>LTRACK==='all'||(LTG[LTRACK]||[]).includes(m.id)).map(m=>{const p=P[m.id]||{};const pass=p.q!=null&&p.q>=Math.ceil(m.quiz.length*0.75);return `<a class="lmod${pass?' pass':''}" href="#learn/${m.id}"><span class="ln">${pass?'✓':m.n}</span><span><b>${esc(m.t)}</b><small>${esc(m.sum)}</small><small class="lmeta">${m.min} min read${p.q!=null?` · quiz ${p.q}/${m.quiz.length}`:(p.r?' · read, quiz not taken':'')}</small></span></a>`}).join('')}</div>
+  <h3 style="margin:18px 0 8px">Field tools</h3>
+  <div class="lmods">
+   <a class="lmod" href="#learn/tool/idwiz"><span class="ln">🔍</span><span><b>Step-by-step mineral identifier</b><small>Answer five questions about lustre, streak, hardness, weight and breakage to get the best matches.</small></span></a>
+   <a class="lmod" href="#learn/tool/rockkey"><span class="ln">🪨</span><span><b>Rock identification key</b><small>A yes/no key that leads to the right rock type.</small></span></a>
+   <a class="lmod" href="#learn/tool/flash"><span class="ln">🃏</span><span><b>Glossary flashcards</b><small>Flip through every geology term in the app. Mark the ones you know and keep drilling the rest.</small></span></a>
+   <a class="lmod" href="#learn/tool/models"><span class="ln">⛏</span><span><b>Deposit models</b><small>What to look for, by target: gold, gossans, pegmatites, sapphire, opal and more.</small></span></a>
+   <a class="lmod" href="#safety-kit"><span class="ln">⛑️</span><span><b>Safety kit</b><small>Emergency numbers, PLBs, water, snakebite first aid and a trip plan. Works offline.</small></span></a>
+   <a class="lmod" href="#field-tests"><span class="ln">🧪</span><span><b>Field tests guide</b><small>Mohs hardness kit, streak, acid, magnet and UV tests.</small></span></a>
+   <a class="lmod" href="#quiz"><span class="ln">❓</span><span><b>Practice quiz</b><small>Name the photo, which is harder, rock type and more.</small></span></a>
+  </div>
+  ${LRN.library?`<h3 style="margin:18px 0 8px">Further study: free university courses</h3><p class="src" style="margin:0 0 8px">These are the open textbooks, lecture courses and research guides the lessons draw on. All are free online.</p><div class="lmods">${LRN.library.map(x=>`<a class="lmod" href="${esc(x.u)}" target="_blank" rel="noopener"><span class="ln">🎓</span><span><b>${esc(x.t)}</b><small>${esc(x.w)}</small></span></a>`).join('')}</div>`:''}`;
+}
+function figHTML(f){return `<figure class="lfig"><button class="lzoom" data-zoom="${esc(f.src)}" data-cap="${esc(f.cap)}" aria-label="Enlarge diagram: ${esc(f.cap)}"><img src="${esc(f.src)}" alt="${esc(f.cap)}" loading="lazy"></button><figcaption>${md(f.cap)}<small>${f.u?`<a href="${esc(f.u)}" target="_blank" rel="noopener">${esc(f.cr)}</a>`:esc(f.cr)}</small></figcaption></figure>`}
+function secHTML(x){return `<section class="s${x.deep?' ldeep':''}">${x.deep?'<span class="pill pM" style="margin-bottom:6px">🎓 University level</span>':''}<h3>${esc(x.h)}</h3>${(x.p||[]).map(p=>`<p>${md(p)}</p>`).join('')}${x.list?`<ul class="lul">${x.list.map(l=>`<li>${md(l)}</li>`).join('')}</ul>`:''}${(x.p2||[]).map(p=>`<p>${md(p)}</p>`).join('')}${x.tip?`<p class="ltip">💡 ${md(x.tip)}</p>`:''}${(x.figs||[]).map(figHTML).join('')}</section>`}
+function quizHTML(m){const st=LQ[m.id]||(LQ[m.id]={a:{}});const n=Object.keys(st.a).length,sc=m.quiz.filter((q,i)=>st.a[i]===q.a).length;
+  const pass=sc>=Math.ceil(m.quiz.length*0.75),mi=(LRN.modules||[]).findIndex(x=>x.id===m.id),nx=mi>=0?(LRN.modules||[])[mi+1]:null;
+  return `<section class="s"><h3>Check yourself</h3><div class="lqdots" aria-label="${n} of ${m.quiz.length} answered">${m.quiz.map((q,i)=>`<i class="${st.a[i]==null?'':st.a[i]===q.a?'ok':'bad'}"></i>`).join('')}<span>${n} of ${m.quiz.length} answered</span></div>${m.quiz.map((q,i)=>{const a=st.a[i];return `<div class="lq"><p><b>${i+1}. ${esc(q.q)}</b></p><div class="qopts">${q.o.map((o,j)=>`<button class="qo${a!=null?(j===q.a?' right':j===a?' wrong':''):''}" data-lq="${m.id}|${i}|${j}"${a!=null?' disabled':''}>${esc(o)}</button>`).join('')}</div>${a!=null?`<p class="qres ${a===q.a?'ok':'bad'}">${a===q.a?'Correct.':'Not quite.'} ${md(q.why)}</p>`:''}</div>`}).join('')}
+  ${n===m.quiz.length?`<div class="lqres ${pass?'ok':'bad'}" role="status"><div class="lqbig">${sc}<small>/${m.quiz.length}</small></div><div><b>${pass?'Lesson passed ✓':'Not passed yet'}</b><p>${pass?'Nice work. Your progress is saved on this device.':'You need '+Math.ceil(m.quiz.length*0.75)+' correct to pass. Re-read the sections above, then try again.'}</p></div></div><div class="row2" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><button class="btn" data-lqr="${m.id}">Retry quiz</button>${pass&&nx?`<a class="btn pr" href="#learn/${nx.id}">Next lesson: ${esc(nx.t.split(':')[0])}</a>`:''}</div>`:''}</section>`}
+function hband(e){return hr(e)}
+function sgv(e){const n=(String(e.sg||'').match(/\d+(\.\d+)?/g)||[]).map(Number);return n.length?[Math.min(...n),Math.max(...n)]:null}
+const WQ=[['lu','1. Lustre: how does a fresh surface shine?',[['m','Like metal (opaque, shiny or tarnished)'],['n','Not metallic (glassy, pearly, silky, waxy or dull)']]],
+['st','2. Streak: colour of its powder on an unglazed tile',[['w','White or colourless'],['c','Coloured (red, brown, yellow, green, blue)'],['d','Grey to black'],['x','No streak: it scratches the tile']]],
+['h','3. Hardness: what can scratch it?',[['1','Fingernail scratches it (under 2.5)'],['2','Knife scratches it, fingernail does not (2.5–5.5)'],['3','It scratches glass but not quartz (5.5–7)'],['4','It scratches quartz (over 7)']]],
+['sg','4. Heft: how heavy does it feel for its size?',[['l','Normal or light, like most rocks'],['h','Noticeably heavy'],['v','Very heavy, like lead or metal']]],
+['cl','5. Breakage: does it split along flat shiny planes?',[['y','Yes, clean flat planes (cleavage)'],['n','No, curved, rough or splintery (fracture)']]]];
+function wzScore(e){let s=0,n=0;
+  if(WZ.lu){n++;if(e.l&&(/\bmetallic\b/i.test(e.l)===(WZ.lu==='m')))s++}
+  if(WZ.st){n++;const t=(e.st||'').toLowerCase();if(WZ.st==='x'?/none|harder|colourless|white/.test(t)&&(hr(e)||[0,0])[1]>=6.5:{w:/white|colourless|none/,d:/black|grey|gray/,c:/red|brown|green|blue|yellow|orange|scarlet|gold|pink/}[WZ.st].test(t))s++}
+  if(WZ.h){n++;const r=hr(e);const [a,b]={1:[0,2.5],2:[2.5,5.5],3:[5.5,7],4:[7,10]}[WZ.h];if(r&&r[0]<=b&&r[1]>=a)s++}
+  if(WZ.sg){n++;const r=sgv(e);const [a,b]={l:[0,3.2],h:[3.2,5],v:[5,25]}[WZ.sg];if(r&&r[0]<=b&&r[1]>=a)s++}
+  if(WZ.cl){n++;const t=(e.cl||'').toLowerCase();const y=/perfect|good|distinct|excellent|easy/.test(t)&&!/^none|indistinct|poor|no cleavage/.test(t);if(y===(WZ.cl==='y'))s++}
+  return n?s/n:0}
+function idWizHTML(){const any=Object.values(WZ).some(Boolean);
+  const res=any?DATA.filter(e=>e.c!=='R').map(e=>[e,wzScore(e)]).filter(x=>x[1]>=0.6).sort((a,b)=>b[1]-a[1]||a[0].n.localeCompare(b[0].n)).slice(0,12):[];
+  return `<section class="s"><h3>Step-by-step mineral identifier</h3><p class="src" style="margin-top:0">Answer what you can, and skip what you can't test. Matches update as you go. Use a fresh surface, a steel knife, a piece of glass and an unglazed tile.</p>
+  ${WQ.map(([k,q,o],i)=>`<div class="wzq${WZ[k]?' done':''}"><span><i>${WZ[k]?'✓':i+1}</i>${q.replace(/^\d+\.\s*/,'')}</span><div class="wzo">${o.map(([v,t])=>`<button data-wz="${k}|${v}" aria-pressed="${WZ[k]===v}">${t}</button>`).join('')}</div></div>`).join('')}
+  ${any?`<button class="btn" id="wzclr" style="margin:6px 0">Start again</button><h3 style="margin-top:10px">${res.length?'Best matches':'No close matches'}</h3>${res.length?`<div class="mlist">${res.map(([e,sc])=>`<a class="wzr" href="#${e._id}">${e.tp?`<span class="thumb" style="background:var(--line) url(img/t/s${e.tp[0]}.jpg) ${e.tp[1]%8/7*100}% ${Math.floor(e.tp[1]/8)/7*100}%/800% 800%"></span>`:'<span class="thumb"></span>'}<span><b>${esc(e.n)}</b><small>H ${esc(e.h)} · SG ${esc(e.sg)} · streak ${esc(e.st||'—')}</small></span><em>${Math.round(sc*100)}%</em></a>`).join('')}</div><p class="src">Confirm with a special test: magnet, acid, crystal shape or UV. Open a result to check its "Easily confused with" list.</p>`:'<p>Re-check your answers, especially hardness and streak, or skip a step you are unsure of.</p>'}`:''}</section>`}
+function rkNode(){let n=LRN.rockkey;for(const a of RK)n=n[a];return n}
+function rockKeyHTML(){const n=rkNode();
+  return `<section class="s"><h3>Rock identification key</h3><p class="src" style="margin-top:0">Break off a fresh piece and use a hand lens. Answer each question; you can go back a step at any time.</p>
+  ${RK.length?`<button class="btn" id="rkback" style="margin-bottom:8px">← Previous question</button> `:''}<div class="rkq"><span>${n.opts?'Result':'Question '+(RK.length+1)}</span><b>${esc(n.q)}</b></div>
+  <div class="qopts${n.opts?'':' rkyn'}">${n.opts?n.opts.map(([t,r])=>{const e=ent(r);return `<a class="qo rk" href="#${e?e._id:''}">${e&&e.img?`<img src="${esc(e.img)}" alt="">`:''}<span>${esc(t)}<small> → ${esc(r)}</small></span></a>`}).join(''):`<button class="qo" data-rk="y">Yes</button><button class="qo" data-rk="n">No</button>`}</div></section>`}
+function fcDeck(){const k=Object.keys(G).sort((a,b)=>G[a].t.localeCompare(G[b].t));const kn=LS.get('rg-fc')||{};return FC.only?k.filter(x=>!kn[x]):k}
+function flashHTML(){const d=fcDeck(),kn=LS.get('rg-fc')||{},nk=Object.keys(G).filter(x=>kn[x]).length;
+  if(!FC.ord||FC.ord.length!==d.length||FC.ord.some(x=>!G[x]))FC.ord=d.slice(),FC.i=0;
+  const head=`<section class="s"><h3>Glossary flashcards</h3><p class="src" style="margin-top:0">Read the term, say the meaning out loud, then tap the card to check. You know ${nk} of ${Object.keys(G).length} terms.</p><div class="cbar" role="progressbar" aria-valuemin="0" aria-valuemax="${Object.keys(G).length}" aria-valuenow="${nk}" aria-label="Terms known"><i style="width:${Math.max(1,nk/Object.keys(G).length*100).toFixed(1)}%"></i></div>
+  <div class="seg" style="margin-bottom:8px"><button data-fc="all" aria-pressed="${!FC.only}">All terms</button><button data-fc="todo" aria-pressed="${!!FC.only}">Still learning</button><button data-fc="shuf">🔀 Shuffle</button></div>`;
+  if(!FC.ord.length)return head+'<p class="empty">You have marked every term as known. Switch to All terms to review.</p></section>';
+  const k=FC.ord[FC.i%FC.ord.length],g=G[k];
+  return head+`<button class="fcard" data-fc="flip" aria-label="Flip card"><small>${FC.i%FC.ord.length+1} / ${FC.ord.length}${kn[k]?' <span class="fckn">✓ Known</span>':''}</small><b>${esc(g.t)}</b>${FC.flip?`<span class="fcx">${md(g.x)}</span>`:'<span class="fch">Tap to reveal</span>'}</button>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn" data-fc="prev">← Back</button><button class="btn" data-fc="no">Still learning</button><button class="btn" data-fc="yes">✓ I know this</button><button class="btn" data-fc="next">Next →</button></div>${g.see&&g.see.length&&FC.flip?`<p style="margin:10px 0 4px;font-size:14px;color:var(--mute)">See also</p><div class="simr">${g.see.map(chip).join('')}</div>`:''}</section>`}
+function modelsHTML(){return `<section class="s"><h3>Deposit models: what to look for</h3><p class="src" style="margin-top:0">Each card links to the minerals and host rocks to recognise, plus the map pins for that target.</p>${LRN.models.map(m=>`<div class="lmodel"><h4>${esc(m.k)}</h4><p style="margin:2px 0 6px"><b>Where in Australia:</b> ${md(m.where)}</p><p style="margin:0 0 4px;font-size:14px;color:var(--mute)">Minerals to know</p><div class="simr">${m.f.map(chip).join('')}</div><p style="margin:8px 0 4px;font-size:14px;color:var(--mute)">Host rocks</p><div class="simr">${m.rocks.map(chip).join('')}</div><p style="margin:8px 0 0"><a class="btn" href="#map:${encodeURIComponent(m.m)}">📍 ${esc(m.m)} pins on the map</a></p></div>`).join('')}</section>`}
+function renderLearn(sub){
+  if(!LRN){det.innerHTML=BACK+'<p class="empty">Lessons could not load.</p>';$('back').onclick=()=>{location.hash=''};return}
+  let h;
+  if(!sub)h=learnHome();
+  else if(sub.startsWith('tool/')){const t=sub.slice(5);h=`${BACK}<p style="margin:4px 0"><a href="#learn">← All lessons</a></p>`+({idwiz:idWizHTML,rockkey:rockKeyHTML,models:modelsHTML,flash:flashHTML}[t]||(()=>'<p class="empty">Not found.</p>'))()}
+  else{const i=LRN.modules.findIndex(m=>m.id===sub),m=LRN.modules[i];if(!m){location.hash='learn';return}
+    const P=lprog();P[m.id]=Object.assign(P[m.id]||{},{r:1});LS.set('rg-learn',P);
+    const tool={idwiz:idWizHTML,rockkey:rockKeyHTML,models:modelsHTML}[m.tool];
+    h=`${BACK}<p style="margin:4px 0"><a href="#learn">← All lessons</a></p><div class="hero" style="--sw:#d3a33c;grid-template-columns:minmax(0,1fr)"><div><span class="pill pM">Lesson ${m.n} of ${LRN.modules.length}</span><h2>${esc(m.t)}</h2><div class="aka">${esc(m.sum)} · about ${m.min} minutes</div></div></div>
+    ${m.secs.map(secHTML).join('')}${tool?tool():''}${quizHTML(m)}${m.refs?`<section class="s"><h3>Sources and further reading</h3><ul class="lul lref">${m.refs.map(r=>`<li>${esc(r).replace(/(https?:\/\/[^\s]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>')}</li>`).join('')}</ul><p class="src">Lessons are written in plain language from these university and government sources. Open textbooks are used under their Creative Commons licences.</p></section>`:''}<div class="review"><b>Last checked December 2026.</b> Written from published sources but not yet reviewed by a qualified geologist. If you spot an error, treat the official source as correct.</div>
+    <div style="display:flex;justify-content:space-between;gap:8px;margin-top:10px">${i>0?`<a class="btn" href="#learn/${LRN.modules[i-1].id}">← ${esc(LRN.modules[i-1].t)}</a>`:'<span></span>'}${i<LRN.modules.length-1?`<a class="btn" href="#learn/${LRN.modules[i+1].id}">${esc(LRN.modules[i+1].t)} →</a>`:`<a class="btn" href="#learn">Back to course</a>`}</div>`}
+  const y=window.scrollY;det.innerHTML=h;$('back').onclick=()=>{location.hash=sub?'learn':''};return y;
+}
+document.addEventListener('click',ev=>{const z=ev.target.closest('[data-zoom]');if(z){$('zimg').src=z.dataset.zoom;$('zcap').textContent=z.dataset.cap;$('zoom').hidden=false;$('zx').focus();return}if(ev.target.closest('#zx')||ev.target.id==='zoom')$('zoom').hidden=true});
+det.addEventListener('click',ev=>{if(!location.hash.startsWith('#learn'))return;const b=ev.target.closest('[data-lq],[data-lqr],[data-wz],#wzclr,[data-rk],#rkback,[data-fc]');if(!b)return;ev.stopPropagation();
+  const y=window.scrollY,sub=decodeURIComponent(location.hash.slice(7));
+  if(b.dataset.lq){const [id,i,j]=b.dataset.lq.split('|');const m=LRN.modules.find(x=>x.id===id);const st=LQ[id]||(LQ[id]={a:{}});st.a[+i]=+j;if(Object.keys(st.a).length===m.quiz.length){const sc=m.quiz.filter((q,k)=>st.a[k]===q.a).length;const P=lprog();const p=P[id]||{};p.q=Math.max(p.q==null?0:p.q,sc);P[id]=p;LS.set('rg-learn',P)}}
+  else if(b.dataset.lqr){LQ[b.dataset.lqr]={a:{}}}
+  else if(b.dataset.wz){const [k,v]=b.dataset.wz.split('|');WZ[k]=WZ[k]===v?'':v}
+  else if(b.id==='wzclr'){WZ={lu:'',st:'',h:'',sg:'',cl:''}}
+  else if(b.dataset.rk){RK.push(b.dataset.rk)}
+  else if(b.id==='rkback'){RK.pop()}
+  else if(b.dataset.fc){const c=b.dataset.fc,n=(FC.ord||[]).length||1,kn=LS.get('rg-fc')||{},k=FC.ord&&FC.ord[FC.i%n];
+    if(c==='flip')FC.flip=!FC.flip;else if(c==='next'){FC.i=(FC.i+1)%n;FC.flip=0}else if(c==='prev'){FC.i=(FC.i-1+n)%n;FC.flip=0}
+    else if(c==='yes'||c==='no'){if(k){if(c==='yes')kn[k]=1;else delete kn[k];LS.set('rg-fc',kn)}FC.flip=0;if(FC.only&&c==='yes'){FC.ord=FC.ord.filter(x=>x!==k);FC.i=FC.ord.length?FC.i%FC.ord.length:0}else FC.i=(FC.i+1)%n}
+    else if(c==='shuf'){FC.ord=(FC.ord||[]).slice().sort(()=>Math.random()-.5);FC.i=0;FC.flip=0}
+    else if(c==='all'||c==='todo'){FC.only=c==='todo';FC.ord=null;FC.flip=0}}
+  renderLearn(sub);window.scrollTo(0,y)});
+
+/* ---------- QUIZ ---------- */
+const QZ={mode:'photo',q:null,ans:null,score:0,n:0,streak:0};
+const QMODES=[['photo','Name the photo'],['hard','Which is harder?'],['rock','Rock type'],['aus','Found in Australia?']];
+const hnum=e=>{const m=String(e.h||'').match(/\d+(\.\d+)?/);return m?+m[0]:null};
+const pick=(a,k)=>{const c=a.slice(),o=[];while(o.length<k&&c.length)o.push(c.splice(Math.floor(Math.random()*c.length),1)[0]);return o};
+function newQ(){
+  const m=QZ.mode;let q;
+  if(m==='photo'){const pool=DATA.filter(e=>e.img);const t=pick(pool,1)[0];const same=pool.filter(e=>e!==t&&e.c===t.c);q={t,img:t.img,txt:'What is this?',opts:pick(same,3).concat([t]).sort(()=>Math.random()-.5).map(e=>e.n),ok:t.n}}
+  else if(m==='hard'){const pool=DATA.filter(e=>e.c!=='R'&&hnum(e)!=null);let a,b;do{[a,b]=pick(pool,2)}while(Math.abs(hnum(a)-hnum(b))<1);q={t:hnum(a)>hnum(b)?a:b,txt:'Which one is harder on the Mohs scale?',opts:[a.n,b.n],ok:(hnum(a)>hnum(b)?a:b).n,why:`${a.n} is ${a.h} and ${b.n} is ${b.h}. The harder mineral scratches the softer one.`,pair:[a,b]}}
+  else if(m==='rock'){const pool=DATA.filter(e=>e.c==='R'&&/^(Igneous|Sedimentary|Metamorphic)/.test(e.grp||''));const t=pick(pool,1)[0];q={t,img:t.img,txt:`What type of rock is ${t.n}?`,opts:['Igneous','Sedimentary','Metamorphic'],ok:t.grp.split(' ')[0],why:`${t.n}: ${t.grp}.`}}
+  else{const pool=DATA.filter(e=>e.loc&&e.loc.length);const t=pick(pool,1)[0];const au=t.loc.some(l=>AU.test(l));q={t,img:t.img,txt:`Does this guide list an Australian locality for ${t.n}?`,opts:['Yes','No'],ok:au?'Yes':'No',why:au?'Listed: '+t.loc.filter(l=>AU.test(l)).join('; '):'Its listed localities are overseas: '+t.loc.slice(0,3).join('; ')}}
+  QZ.q=q;QZ.ans=null;
+}
+function renderQuiz(){
+  if(!QZ.q)newQ();const q=QZ.q,best=LS.get('rg-quizbest',0);
+  det.innerHTML=`<button class="back" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+  <h2 style="font-size:clamp(28px,7vw,40px);margin:6px 0 4px">Quiz</h2>
+  <div class="qmodes" role="group" aria-label="Quiz type">${QMODES.map(([k,t])=>`<button data-qm="${k}" aria-pressed="${QZ.mode===k}">${t}</button>`).join('')}</div>
+  <div class="qstats"><span><b>${QZ.score}/${QZ.n}</b>Score</span><span><b>${QZ.streak}</b>Streak</span><span><b>${best}</b>Best streak</span></div>
+  <section class="s qz">${q.img&&(QZ.mode==='photo'||QZ.ans)?`<img class="qimg" src="${q.img}" alt="${QZ.mode==='photo'&&!QZ.ans?'Mystery specimen':esc(q.t.n)}">`:''}
+  <h3 style="margin:10px 0">${esc(q.txt)}</h3>
+  <div class="qopts">${q.opts.map(o=>{let c='';if(QZ.ans){if(o===q.ok)c=' right';else if(o===QZ.ans)c=' wrong'}return `<button data-qa="${esc(o)}" class="qo${c}"${QZ.ans?' disabled':''}><span>${esc(o)}</span>${c===' right'?'<i aria-label="correct">✓</i>':c===' wrong'?'<i aria-label="your answer">✗</i>':''}</button>`}).join('')}</div>
+  ${QZ.ans?`<p class="qres ${QZ.ans===q.ok?'ok':'bad'}" role="status">${QZ.ans===q.ok?'Correct!':'Not quite – it\'s '+esc(q.ok)+'.'} ${esc(q.why||'')}</p>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">${(q.pair||[q.t]).map(e=>`<a class="btn" href="#${esc(e._id)}">Learn about ${esc(e.n)}</a>`).join('')}<button class="btn" id="qnext" style="font-weight:700">Next question →</button></div>`:''}
+  </section>
+  <p class="src">Questions are built from the ${DATA.length} entries in this guide, so they get harder as the guide grows.</p>`;
+  $('back').onclick=()=>{location.hash=''};
+}
+det.addEventListener('click',ev=>{if(location.hash!=='#quiz')return;const b=ev.target.closest('[data-qm],[data-qa],#qnext');if(!b)return;
+  if(b.dataset.qm){QZ.mode=b.dataset.qm;newQ()}
+  else if(b.dataset.qa&&!QZ.ans){QZ.ans=b.dataset.qa;QZ.n++;if(QZ.ans===QZ.q.ok){QZ.score++;QZ.streak++;if(QZ.streak>LS.get('rg-quizbest',0))LS.set('rg-quizbest',QZ.streak)}else QZ.streak=0}
+  else if(b.id==='qnext')newQ();
+  renderQuiz();ev.stopPropagation()});
+
+function renderGuide(){
+  const mohs=[[1,'Talc','Crumbles under a fingernail'],[2,'Gypsum','Fingernail scratches it'],[3,'Calcite','Copper coin scratches it'],[4,'Fluorite','Knife scratches it easily'],[5,'Apatite','Knife scratches it, just'],[6,'Orthoclase','Scratches glass, just; knife cannot'],[7,'Quartz','Scratches glass and steel easily'],[8,'Topaz','Scratches quartz'],[9,'Corundum','Scratches topaz'],[10,'Diamond','Scratches everything']];
+  det.innerHTML=`<button class="back" id="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+  <div class="hero" style="--sw:#d3a33c;grid-template-columns:minmax(0,1fr)"><div><span class="pill pM">Guide</span><h2>Field tests</h2><div class="aka">How to identify a specimen with a few simple tools, the way geology courses teach it. Use the results in “Identify a specimen”.</div></div></div>
+  <section class="s gd" style="margin-top:10px"><h3>Your kit</h3><ul><li>Hand lens (10×)</li><li>Steel pocket knife or nail, and a piece of glass</li><li>Copper coin (older 1c or 2c coins, or any copper object)</li><li>Unglazed white tile (the back of a bathroom tile) for streak</li><li>Small magnet</li><li>Dropper bottle of white vinegar, or 10% hydrochloric acid with care</li><li>Optional: short-wave and long-wave UV torch, notebook, GPS</li></ul></section>
+  <section class="s gd"><h3>1. Hardness (Mohs scale)</h3><p>Try to scratch a fresh, flat surface, then rub the mark: powder that wipes off was left by the softer tool, not a scratch. Test both ways: scratch the specimen with the tool, then the tool with the specimen.</p>
+   <table class="mohst">${mohs.map(([h,n,t])=>`<tr><td>${h}</td><td>${L(n)}<br><small>${t}</small></td></tr>`).join('')}</table>
+   <p style="margin-top:8px">Everyday reference points: fingernail about 2.5, copper about 3.5, glass and a steel knife about 5.5, a steel file about 6.5, a streak plate about 7.</p></section>
+  <section class="s gd"><h3>2. Streak</h3><p>Rub the specimen firmly across an unglazed tile and look at the powder colour. Streak is far more reliable than specimen colour: ${L('Hematite')} is always red-brown, ${L('Pyrite')} greenish-black, ${L('Gold')} golden. Minerals harder than about 7 just scratch the tile and leave no streak.</p></section>
+  <section class="s gd"><h3>3. Lustre</h3><p>How the surface reflects light. Metallic (like metal: ${L('Galena')}, ${L('Pyrite')}) or non-metallic: vitreous (glassy: ${L('Quartz')}), adamantine (brilliant: ${L('Diamond')}, ${L('Cerussite')}), resinous (${L('Sphalerite')}, ${L('Sulfur')}), pearly (${L('Muscovite')}, ${L('Apophyllite')}), silky (${L('Malachite')}, ${L('Tiger\'s eye')}), greasy (${L('Nephrite')}), earthy or dull (${L('Kaolinite')}).</p></section>
+  <section class="s gd"><h3>4. Cleavage and fracture</h3><p>Cleavage is breaking along flat, repeatable planes set by weak bonds in the crystal: one direction in micas, three at right angles in ${L('Halite')} and ${L('Galena')}, three oblique in ${L('Calcite')}, four in ${L('Fluorite')}. Count the directions and the angle between them. Fracture is irregular breakage: conchoidal (shell-like, ${L('Quartz')}, ${L('Obsidian')}), hackly (metals), splintery or uneven.</p></section>
+  <section class="s gd"><h3>5. Acid test</h3><p>A drop of cold dilute hydrochloric acid fizzes strongly on ${L('Calcite')}, ${L('Limestone')} and ${L('Marble')}; ${L('Dolomite')} fizzes only when powdered. Vinegar works weakly. Wear eye protection and rinse afterwards.</p></section>
+  <section class="s gd"><h3>6. Magnetism</h3><p>${L('Magnetite')} sticks strongly to a magnet. ${L('Ilmenite')} and pyrrhotite are weakly magnetic; most iron ores like ${L('Hematite')} are barely affected. Hang the magnet on a thread to detect weak attraction.</p></section>
+  <section class="s gd"><h3>7. Heft (specific gravity)</h3><p>Weigh specimens in your hand against a similar-sized piece of quartz (2.65). Noticeably heavy suggests metal ores such as ${L('Galena')} (7.5), ${L('Barite')} (4.5) or ${L('Cassiterite')} (6.9). For a number, weigh in air, then suspended in water: SG = weight in air ÷ (weight in air − weight in water).</p></section>
+  <section class="s gd"><h3>8. Other clues</h3><ul><li>Crystal shape: cubes (${L('Pyrite')}, ${L('Halite')}), hexagonal prisms (${L('Quartz')}, ${L('Beryl')}), dodecahedra (${L('Garnet')}).</li><li>UV light: ${L('Fluorite')}, ${L('Scheelite')} and many ${L('Calcite')} specimens glow.</li><li>Optical: double images through clear ${L('Calcite')}; play of colour in ${L('Opal')}; flashes in ${L('Labradorite')}.</li><li>Feel: soapy ${L('Talc')}, cold and heavy ${L('Jadeite')}, warm and light ${L('Amber')}.</li><li>Setting: what rock it came from narrows the options a lot.</li></ul></section>
+  <section class="s gd warn"><h3>Safety</h3><p>Don't taste, lick or grind unknown minerals: ${L('Cinnabar')}, ${L('Crocoite')}, ${L('Galena')} and arsenic minerals are toxic, and fibrous ${L('Serpentine')} and tiger's-eye rough can contain asbestos. Wash hands after handling, wear eye protection when hammering, and get permission before collecting. In WA, prospecting needs a Miner's Right.</p></section>`;
+  $('back').onclick=()=>{if(came)history.back();else location.hash=''};
+}
+let FAV=new Set();try{FAV=new Set(JSON.parse(localStorage.getItem('rg-fav')||'[]'))}catch(_){}
+const LAZY={},SETD={prospect:v=>{P=v},pins:v=>{PIN=v},au:v=>{AUS=v},learn:v=>{LRN=v}},BYID=new Map();
+function need(...k){return Promise.all(k.map(n=>LAZY[n]||(LAZY[n]=fetch(n+'.json').then(r=>r.json()).catch(()=>null).then(v=>{SETD[n](v);LAZY[n].done=1;return v}))))}
+function needFor(id){return id==='map'||id.startsWith('map:')?['prospect','pins','au']:id==='prospect'?['prospect','pins']:id==='learn'||id.startsWith('learn/')||id.includes('--vs--')?['learn']:id&&BYID.has(id)?['pins','learn']:[]}
+function route(){
+  const id=decodeURIComponent(location.hash.slice(1));
+  {const t=!id?'home':id.startsWith('learn')?'learn':id.startsWith('prospect')?'prospect':id.startsWith('map')?'map':id.startsWith('quiz')?'quiz':id==='safety-kit'?'safety':'';document.querySelectorAll('#tabbar a').forEach(a=>{if(a.dataset.tab===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
+  const nd=needFor(id).filter(n=>!(LAZY[n]&&LAZY[n].done));
+  if(nd.length){list.parentElement.hidden=true;$('top').hidden=true;det.hidden=false;det.innerHTML='<p class="empty">Loading…</p>';const h=location.hash;need(...nd).then(()=>{if(location.hash===h)route()});return}
+  if(id.startsWith('map:')){MF.min=id.slice(4);MF.src=MF.era='';MF.all=true;fitTo=true;selPin=-1;history.replaceState(null,'','#map')}
+  if(id==='map'||id.startsWith('map:')){VIEW='map';renderMapPage();list.parentElement.hidden=true;$('top').hidden=true;det.hidden=false;window.scrollTo(0,0);document.title='Prospecting map · Rock & Gem Guide';return}
+  if(id==='prospect'){VIEW='prospect';renderProspect();list.parentElement.hidden=true;$('top').hidden=true;det.hidden=false;window.scrollTo(0,0);document.title='Prospecting · Rock & Gem Guide';return}
+  if(id.includes('--vs--')){const [a,b]=id.split('--vs--').map(x=>DATA.find(y=>y._id===x));if(a&&b){renderCompare(a,b);list.parentElement.hidden=true;$('top').hidden=true;det.hidden=false;window.scrollTo(0,0);document.title=a.n+' vs '+b.n;return}}
+  if(id==='learn'||id.startsWith('learn/')){renderLearn(id.slice(6));list.parentElement.hidden=true;$('top').hidden=true;det.hidden=false;window.scrollTo(0,0);document.title='Learn · Rock & Gem Guide';return}
+  if(id==='safety-kit'){renderSafety();list.parentElement.hidden=true;$('top').hidden=true;det.hidden=false;window.scrollTo(0,0);document.title='Safety kit · Rock & Gem Guide';return}
+  if(id==='quiz'){renderQuiz();list.parentElement.hidden=true;$('top').hidden=true;det.hidden=false;window.scrollTo(0,0);document.title='Quiz · Rock & Gem Guide';return}
+  if(id==='field-tests'){renderGuide();list.parentElement.hidden=true;$('top').hidden=true;det.hidden=false;window.scrollTo(0,0);document.title='Field tests · Rock & Gem Guide';return}
+  const e=id&&BYID.get(id);
+  if(e){
+    renderDetail(e);list.parentElement.hidden=true;$('top').hidden=true;det.hidden=false;
+    det.classList.remove('in');void det.offsetWidth;det.classList.add('in');window.scrollTo(0,0);
+    document.title=e.n+' · Rock & Gem Guide';
+  }else{
+    det.hidden=true;list.parentElement.hidden=false;$('top').hidden=false;document.title='Rock & Gem Guide';
+    requestAnimationFrame(()=>window.scrollTo(0,scrollY0));
+  }
+}
+
+list.addEventListener('click',ev=>{const q2=ev.target.closest('[data-gs]');if(q2){gs=q2.dataset.gs;renderList();return}const g=ev.target.closest('[data-g]');if(g){rg=g.dataset.g;renderList();return}if(ev.target.closest('.row')){came=true;scrollY0=window.scrollY}});
+let qT=0;q.addEventListener('input',()=>{cancelAnimationFrame(qT);qT=requestAnimationFrame(()=>{renderList();try{sessionStorage.setItem('rg-q',q.value)}catch(_){}})});
+clr.onclick=()=>{q.value='';renderList();q.focus()};
+$('chips').addEventListener('click',ev=>{const b=ev.target.closest('button[data-f]');if(!b)return;filt=b.dataset.f;
+  for(const x of $('chips').querySelectorAll('[data-f]'))x.setAttribute('aria-pressed',x===b);renderList();try{sessionStorage.setItem('rg-f',filt)}catch(_){}});
+window.addEventListener('hashchange',()=>{closeSheet();route()});
+document.addEventListener('click',ev=>{const t=ev.target.closest('[data-t]');if(t&&!t.closest('#idp')){ev.preventDefault();openSheet(t.dataset.t);return}
+  if(ev.target.id==='sheet'||ev.target.id==='shx')closeSheet();
+  if(ev.target.closest('#sp a'))$('sheet').hidden=true;});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&!$('sheet').hidden)closeSheet()});
+$('idb').onclick=()=>{const p=$('idp'),o=p.hidden;p.hidden=!o;$('idb').setAttribute('aria-expanded',o);if(o)renderId();};
+$('idp').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;
+  if(b.id==='idr')idf={lu:'',h:'',st:'',col:''};else{const k=b.dataset.k;idf[k]=idf[k]===b.dataset.v?'':b.dataset.v}
+  renderId();renderList();});
+
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('gloss.json').then(r=>r.json()).catch(()=>({}))]).then(([d,gl])=>{G=gl;
+  DATA=d.map(e=>({...e,_id:slug(e.n),_n:norm(e.n),_a:norm(e.aka),_o:norm([e.f,e.col,e.s,CAT[e.c]].join(' ')),_au:e.loc.some(l=>AU.test(l))})).sort((a,b)=>a.n.localeCompare(b.n));
+  for(const e of DATA)BYID.set(e._id,e);
+  try{q.value=sessionStorage.getItem('rg-q')||'';const f=sessionStorage.getItem('rg-f');if(f){filt=f;for(const x of $('chips').children)x.setAttribute('aria-pressed',x.dataset.f===f)}}catch(_){}
+  buildRx();renderList();route();
+  const idle=window.requestIdleCallback||(f=>setTimeout(f,400));idle(()=>need('pins','learn','prospect','au'));
+}).catch(()=>{list.innerHTML='<p class="empty">Couldn’t load the specimen list. Pull down to refresh.</p>'});
+}
+</script>
+<div id="zoom" hidden role="dialog" aria-modal="true" aria-label="Diagram"><button id="zx" aria-label="Close">×</button><img id="zimg" alt=""><p id="zcap"></p></div>
+
+<!-- Seedling: lets Leaf, your private on-phone guide, read a summary and show its mascot here. -->
+<script>
+/* Seedling adapter for Rock & Gem Guide: shares your recent finds and your next trip with Leaf, so
+   its tutor can quiz you on your own collection. Leaf never writes into this app. */
+window.SeedlingAdapter = (function () {
+  function get(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+  function mineral(name) {
+    try { if (typeof DATA === 'undefined') return null; var n = String(name).toLowerCase();
+      for (var i = 0; i < DATA.length; i++) if (String(DATA[i].n).toLowerCase() === n) return DATA[i]; } catch (e) { }
+    return null;
+  }
+  return {
+    contract: function () {
+      return { app: 'rockgem', version: '1.0', offline: false,
+        offers: [
+          { key: 'recent_finds', kind: 'find', what: 'your last 20 logged finds, with mineral properties' },
+          { key: 'finds_total', kind: 'find', what: 'how many finds you have logged' },
+          { key: 'next_trip', kind: 'trip', what: 'where and when your planned trip is' }
+        ], actions: [] };
+    },
+    summary: function () {
+      var F = get('rg-finds', []), out = { finds_total: F.length };
+      out.recent_finds = F.slice(0, 20).map(function (f) {
+        var m = mineral(f.w) || {};
+        return { id: (f.d || '') + ':' + (f.w || ''), name: f.w || '', date: f.d || '', where: f.p || '',
+          hardness: m.h || '', lustre: m.l || '', streak: m.st || '', colour: m.col ? String(m.col).slice(0, 60) : '' };
+      });
+      var T = get('rg-trip', {});
+      if (T.where) out.next_trip = T.where + (T.leave ? ', leaving ' + T.leave : '') + (T.back ? ', back ' + T.back : '');
+      return out;
+    },
+    actions: {}
+  };
+})();
+
+</script>
+<script>
+/* Seedling: lets Leaf (your private on-phone guide) read a summary of this app and show its
+   mascot here. Everything stays on this phone. The app defines window.SeedlingAdapter with
+   contract(), summary() and actions{}; this file does the rest. Safe to leave in when Leaf
+   isn't installed: it does nothing then. */
+(function () {
+  var N = window.SeedlingNative;
+  if (!N) return;
+  try { if (!N.leafInstalled()) return; } catch (e) { return; }
+  function A() { return window.SeedlingAdapter; }
+
+  function publish() {
+    var a = A(); if (!a) return;
+    try { N.publish(JSON.stringify(a.contract()), JSON.stringify(a.summary())); } catch (e) { }
+  }
+
+  function runActions() {
+    var a = A(); if (!a || !a.actions) return;
+    var list = []; try { list = JSON.parse(N.takeActions() || '[]'); } catch (e) { }
+    list.forEach(function (x) {
+      var f = a.actions[x.action], msg;
+      try { msg = f ? f(x.details || {}) : 'not available'; } catch (e) { msg = 'failed'; }
+      if (msg) bubble({ text: 'Leaf: ' + msg, mood: 'bright' });
+    });
+    if (list.length) publish();
+  }
+
+  /* ---- the mascot: a small leaf with a speech bubble, bottom corner, tap to dismiss ---- */
+  var css = '#seedlingLeaf{position:fixed;right:12px;bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:2147483000;display:flex;' +
+    'align-items:flex-end;gap:8px;max-width:min(88vw,360px);font:14px/1.35 system-ui,sans-serif;opacity:0;transform:translateY(8px);' +
+    'transition:opacity .35s,transform .35s;pointer-events:none}#seedlingLeaf.on{opacity:1;transform:none;pointer-events:auto}' +
+    '#seedlingLeaf .b{background:#1b2a1f;color:#e8f0e8;padding:10px 12px;border-radius:14px 14px 4px 14px;box-shadow:0 4px 18px #0006}' +
+    '#seedlingLeaf .b small{display:block;opacity:.6;font-size:11px;margin-top:4px}#seedlingLeaf svg{flex:0 0 40px;height:40px;' +
+    'filter:drop-shadow(0 2px 4px #0005);animation:sl-sway 4s ease-in-out infinite}#seedlingLeaf.sleepy svg{animation-duration:7s;opacity:.85}' +
+    '#seedlingLeaf.bright svg{animation-duration:2.4s}@keyframes sl-sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg)}}' +
+    '@media (prefers-reduced-motion:reduce){#seedlingLeaf svg{animation:none}}';
+  var svg = '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 37c0-9 1-15 6-22" stroke="#5b7f4e" stroke-width="2" fill="none" stroke-linecap="round"/>' +
+    '<path d="M21 26C9 26 5 15 8 5c9 0 19 5 13 21z" fill="#7fae6a"/><path d="M21 26C13 20 11 13 9 7" stroke="#4f7a43" stroke-width="1.2" fill="none"/>' +
+    '<circle cx="13" cy="13" r="1.2" fill="#1b2a1f"/><circle cx="17" cy="12" r="1.2" fill="#1b2a1f"/></svg>';
+  var el = null, timer = null, queue = [];
+
+  function bubble(n) {
+    try { if (!N.mascotOn()) return; } catch (e) { }
+    queue.push(n);
+    if (!timer) next();
+  }
+
+  function next() {
+    var n = queue.shift();
+    if (!n) { timer = null; return; }
+    if (!el) {
+      var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+      el = document.createElement('div'); el.id = 'seedlingLeaf'; el.setAttribute('role', 'status');
+      el.onclick = function () { el.classList.remove('on'); clearTimeout(timer); timer = setTimeout(next, 400); };
+      document.body.appendChild(el);
+    }
+    var t = document.createElement('div'); t.className = 'b'; t.textContent = n.text;
+    var s = document.createElement('small'); s.textContent = 'Leaf · tap to dismiss'; t.appendChild(s);
+    el.innerHTML = ''; el.appendChild(t); el.insertAdjacentHTML('beforeend', svg);
+    el.className = 'on ' + (n.mood || 'calm');
+    timer = setTimeout(function () { el.classList.remove('on'); timer = setTimeout(next, 500); }, 12000);
+  }
+
+  function poll() {
+    var list = []; try { list = JSON.parse(N.takeNotices() || '[]'); } catch (e) { }
+    list.forEach(bubble);
+  }
+
+  function tick() { publish(); runActions(); poll(); }
+  function start() { setTimeout(tick, 2500); setInterval(tick, 60000); }
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) setTimeout(tick, 800); });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  window.Seedling = { publish: publish, bubble: bubble };
+})();
+
+</script>
+</body></html>

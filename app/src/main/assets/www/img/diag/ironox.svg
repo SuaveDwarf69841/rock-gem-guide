@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="320" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Why so much banded iron formed when it did</text>
+<line x1="60" y1="240" x2="880" y2="240" stroke="#1e2422" stroke-width="2"/>
+<g font-size="12" fill="#1e2422" text-anchor="middle">
+<line x1="60" y1="235" x2="60" y2="245" stroke="#1e2422"/><text x="60" y="262">3.5 Ga</text>
+<line x1="300" y1="235" x2="300" y2="245" stroke="#1e2422"/><text x="300" y="262">3.0</text>
+<line x1="540" y1="235" x2="540" y2="245" stroke="#1e2422"/><text x="540" y="262">2.5</text>
+<line x1="780" y1="235" x2="780" y2="245" stroke="#1e2422"/><text x="780" y="262">2.0</text>
+</g>
+<text x="470" y="284" font-size="12" text-anchor="middle" fill="#5b6966">billions of years ago (older on the left)</text>
+<path d="M60 220 H560 C590 220 600 120 640 110 H880" fill="none" stroke="#4b5fb0" stroke-width="3"/>
+<text x="70" y="212" font-size="12" fill="#4b5fb0">very little oxygen: dissolved iron (Fe²⁺) builds up in seawater</text>
+<text x="650" y="136" font-size="12" fill="#4b5fb0">oxygen rises (Great Oxidation Event)</text>
+<rect x="490" y="140" width="96" height="40" rx="4" fill="#8e3b22"/>
+<text x="538" y="165" font-size="13" font-weight="bold" fill="#fbfbf8" text-anchor="middle">Hamersley</text>
+<text x="480" y="165" font-size="12" text-anchor="end" fill="#1e2422">BIF peak, about 2.6–2.4 Ga</text>
+<text x="200" y="62" font-size="12" fill="#1e2422">Iron dissolved in the ancient ocean was oxidised, possibly with help from</text>
+<text x="200" y="78" font-size="12" fill="#1e2422">photosynthetic microbes, and settled as fine layers of iron oxide and silica.</text>
+</svg>

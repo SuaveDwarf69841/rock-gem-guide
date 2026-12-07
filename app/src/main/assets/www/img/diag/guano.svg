@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="370" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Island phosphate: from seabird guano to pinnacle fields</text>
+<g transform="translate(20,50)">
+<text x="0" y="16" font-size="14" font-weight="bold" fill="#1e2422">1. Guano piles up</text>
+<rect x="0" y="150" width="270" height="110" fill="#d9d4c3"/>
+<path d="M0 150 h270 v-20 c-60 -10 -200 -10 -270 0 z" fill="#efe7c8"/>
+<g stroke="#1e2422" stroke-width="2" fill="none"><path d="M60 70 q10 -10 20 0 q10 -10 20 0"/><path d="M160 50 q10 -10 20 0 q10 -10 20 0"/></g>
+<text x="0" y="285" font-size="12" fill="#5b6966">Seabird droppings build up</text><text x="0" y="300" font-size="12" fill="#5b6966">on a limestone island.</text>
+</g>
+<g transform="translate(320,50)">
+<text x="0" y="16" font-size="14" font-weight="bold" fill="#1e2422">2. Rain carries phosphate down</text>
+<rect x="0" y="150" width="270" height="110" fill="#d9d4c3"/>
+<path d="M0 150 h270 v40 h-270 z" fill="#c69c62"/>
+<g stroke="#2e6fae" stroke-width="2"><line x1="40" y1="60" x2="35" y2="80"/><line x1="100" y1="50" x2="95" y2="70"/><line x1="170" y1="60" x2="165" y2="80"/><line x1="230" y1="50" x2="225" y2="70"/></g>
+<g stroke="#8a6a3a" stroke-width="2"><path d="M60 160 v40 M140 160 v50 M210 160 v40"/></g>
+<text x="0" y="285" font-size="12" fill="#5b6966">Phosphoric water reacts with limestone,</text><text x="0" y="300" font-size="12" fill="#5b6966">replacing it with calcium phosphate.</text>
+</g>
+<g transform="translate(640,50)">
+<text x="0" y="16" font-size="14" font-weight="bold" fill="#1e2422">3. Mining leaves pinnacles</text>
+<path d="M0 260 V200 L20 120 L40 200 L60 150 L80 200 L100 110 L125 200 L150 140 L170 200 L195 125 L215 200 L240 160 L260 200 L270 200 V260 Z" fill="#d9d4c3" stroke="#9aa39c"/>
+<text x="0" y="285" font-size="12" fill="#5b6966">Phosphate dug from between hard</text><text x="0" y="300" font-size="12" fill="#5b6966">limestone leaves a field of pinnacles.</text>
+</g>
+</svg>

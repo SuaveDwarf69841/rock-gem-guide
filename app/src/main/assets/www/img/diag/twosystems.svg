@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="390" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Two ore-forming events, 130 million years apart</text>
+<g transform="translate(20,50)">
+<text x="0" y="16" font-size="14" font-weight="bold" fill="#1e2422">1. Cambrian (~500 Ma): sea-floor volcanoes</text>
+<rect x="0" y="40" width="420" height="60" fill="#d7e7f2"/>
+<rect x="0" y="100" width="420" height="150" fill="#c98a5a"/>
+<path d="M190 100 l10 -30 l10 30 z" fill="#3a3a3a"/>
+<path d="M200 70 c-10 -10 10 -20 0 -30" stroke="#6b6b6b" stroke-width="4" fill="none"/>
+<ellipse cx="200" cy="108" rx="60" ry="10" fill="#4a4a4a"/>
+<path d="M200 245 C195 200 205 160 200 112" stroke="#f0c040" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+<text x="230" y="64" font-size="12" fill="#1e2422">black smoker vents</text>
+<text x="270" y="112" font-size="12" fill="#fbfbf8">massive sulfide lens</text>
+<text x="215" y="200" font-size="12" fill="#fbfbf8">hot seawater circulates</text>
+<text x="0" y="275" font-size="12" fill="#5b6966">Zinc, lead, copper, silver and gold settle on the sea floor:</text>
+<text x="0" y="291" font-size="12" fill="#5b6966">Rosebery, Hellyer, Que River, Hercules, Mount Lyell.</text>
+</g>
+<g transform="translate(480,50)">
+<text x="0" y="16" font-size="14" font-weight="bold" fill="#1e2422">2. Devonian (~370 Ma): granites intrude</text>
+<rect x="0" y="40" width="420" height="210" fill="#d9d4c3"/>
+<path d="M60 250 C80 170 160 140 210 140 C260 140 340 170 360 250 Z" fill="#e8c9c9" stroke="#b07a7a"/>
+<g stroke="#3d6a8e" stroke-width="3"><path d="M150 150 L120 60"/><path d="M210 140 L215 50"/><path d="M270 150 L310 60"/></g>
+<text x="170" y="215" font-size="12" fill="#1e2422">granite</text>
+<text x="318" y="105" font-size="12" fill="#3d6a8e">tin, silver–lead</text><text x="318" y="121" font-size="12" fill="#3d6a8e">veins</text>
+<text x="0" y="275" font-size="12" fill="#5b6966">Fluids from cooling granite deposit cassiterite and silver-rich</text>
+<text x="0" y="291" font-size="12" fill="#5b6966">galena: Renison, Mount Bischoff, Zeehan, Dundas (crocoite).</text>
+</g>
+<text x="20" y="380" font-size="11" fill="#5b6966">Schematic. Ages approximate; Mount Read VHMS deposits formed within about a million years of 500 Ma.</text>
+</svg>

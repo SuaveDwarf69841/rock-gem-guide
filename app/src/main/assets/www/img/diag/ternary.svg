@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="380" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Reading a radiometric ternary image (K red, Th green, U blue)</text>
+<defs><linearGradient id="gk" x1="0" x2="1"><stop offset="0" stop-color="#e03020"/><stop offset="1" stop-color="#20b040"/></linearGradient></defs>
+<path d="M200 70 L340 320 L60 320 Z" fill="url(#gk)"/>
+<path d="M200 70 L340 320 L60 320 Z" fill="#2050e0" opacity=".25"/>
+<circle cx="200" cy="235" r="10" fill="#fbfbf8" stroke="#1e2422"/>
+<text x="200" y="60" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e2422">U (blue)</text>
+<text x="40" y="340" font-size="13" font-weight="bold" fill="#e03020">K (red)</text>
+<text x="300" y="340" font-size="13" font-weight="bold" fill="#20903a">Th (green)</text>
+<text x="215" y="240" font-size="11" fill="#1e2422">all high = white</text>
+<g font-size="13" fill="#1e2422">
+<rect x="420" y="70" width="22" height="22" fill="#fbfbf8" stroke="#1e2422"/><text x="452" y="86">White / bright: evolved granite, felsic volcanics (all three high)</text>
+<rect x="420" y="110" width="22" height="22" fill="#1e2422"/><text x="452" y="126">Dark: mafic and ultramafic rocks (basalt, komatiite), water, thick sand</text>
+<rect x="420" y="150" width="22" height="22" fill="#e03020"/><text x="452" y="166">Red: potassium-rich rocks; potassic or sericite alteration around ore</text>
+<rect x="420" y="190" width="22" height="22" fill="#20b040"/><text x="452" y="206">Green: thorium held in clays and laterite of old weathered surfaces</text>
+<rect x="420" y="230" width="22" height="22" fill="#2050e0"/><text x="452" y="246">Blue: uranium-rich rocks or soils (follow up carefully)</text>
+<rect x="420" y="270" width="22" height="22" fill="#20c0c0"/><text x="452" y="286">Cyan: Th + U with little K, typical of deeply weathered regolith</text>
+</g>
+<text x="20" y="368" font-size="11" fill="#5b6966">Gamma rays come from roughly the top 30 cm or so of soil and rock, so radiometrics map the surface, including transported cover.</text>
+</svg>

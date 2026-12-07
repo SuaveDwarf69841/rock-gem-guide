@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="330" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Australia's main coal basins by age</text>
+<line x1="230" y1="270" x2="890" y2="270" stroke="#1e2422" stroke-width="2"/>
+<g font-size="12" fill="#1e2422" text-anchor="middle">
+<line x1="230" y1="265" x2="230" y2="275" stroke="#1e2422"/><text x="230" y="290">300 Ma</text>
+<line x1="395" y1="265" x2="395" y2="275" stroke="#1e2422"/><text x="395" y="290">225</text>
+<line x1="560" y1="265" x2="560" y2="275" stroke="#1e2422"/><text x="560" y="290">150</text>
+<line x1="725" y1="265" x2="725" y2="275" stroke="#1e2422"/><text x="725" y="290">75</text>
+<line x1="890" y1="265" x2="890" y2="275" stroke="#1e2422"/><text x="890" y="290">0</text>
+</g>
+<text x="560" y="314" font-size="12" text-anchor="middle" fill="#5b6966">millions of years ago</text>
+<g font-size="13">
+<text x="20" y="70" font-weight="bold" fill="#1e2422">Permian black coal</text><text x="20" y="86" fill="#5b6966">Bowen, Sydney, Collie</text>
+<rect x="232" y="58" width="103" height="22" rx="4" fill="#1e2422"/>
+<text x="345" y="74" fill="#1e2422">about 299–252 Ma, after the ice age; coking coal</text>
+<text x="20" y="130" font-weight="bold" fill="#1e2422">Triassic coal</text><text x="20" y="146" fill="#5b6966">Ipswich, Leigh Creek</text>
+<rect x="335" y="118" width="112" height="22" rx="4" fill="#5b6966"/>
+<text x="457" y="134" fill="#1e2422">about 252–201 Ma</text>
+<text x="20" y="190" font-weight="bold" fill="#1e2422">Jurassic coal</text><text x="20" y="206" fill="#5b6966">Surat Basin (Walloon)</text>
+<rect x="505" y="178" width="44" height="22" rx="4" fill="#7a5a32"/>
+<text x="559" y="194" fill="#1e2422">main coal seam gas source in Qld</text>
+<text x="20" y="246" font-weight="bold" fill="#1e2422">Cenozoic brown coal</text><text x="20" y="262" fill="#5b6966">Latrobe Valley, Vic</text>
+<rect x="780" y="234" width="80" height="22" rx="4" fill="#b5651d"/>
+<text x="770" y="250" fill="#1e2422" text-anchor="end">thick lignite, mostly Paleogene–Neogene</text>
+</g>
+</svg>

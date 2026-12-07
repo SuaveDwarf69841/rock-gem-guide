@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="420" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Where tin and tungsten collect around a granite cupola</text>
+<rect x="20" y="50" width="880" height="330" fill="#d9d3c4"/>
+<g stroke="#b9b09c" stroke-width="1.5"><path d="M20 90 H900 M20 130 H900 M20 170 H900"/></g>
+<rect x="620" y="120" width="180" height="70" fill="#c8d6e8" stroke="#4b5fb0"/>
+<text x="710" y="143" font-size="12" text-anchor="middle" fill="#1e2422">limestone or dolomite</text>
+<path d="M20 380 V300 C150 290 230 250 280 200 C320 160 360 150 400 152 C440 154 480 170 520 210 C570 260 680 290 900 300 V380 Z" fill="#e7b9b0" stroke="#8e3b22" stroke-width="2"/>
+<text x="140" y="360" font-size="15" font-weight="bold" fill="#8e3b22">granite (highly fractionated, S-type)</text>
+<path d="M330 175 C360 160 440 160 470 180 L460 200 C430 185 370 185 340 198 Z" fill="#fbfbf8" stroke="#3d6a4e" stroke-width="2"/>
+<text x="400" y="232" font-size="12" text-anchor="middle" fill="#1e2422">greisen: quartz, mica, topaz</text>
+<text x="400" y="247" font-size="12" text-anchor="middle" fill="#1e2422">+ disseminated cassiterite</text>
+<g stroke="#9a6d12" stroke-width="3"><path d="M360 160 L345 70"/><path d="M380 156 L372 60"/><path d="M400 154 L400 58"/><path d="M420 156 L428 62"/><path d="M440 160 L455 70"/></g>
+<text x="470" y="78" font-size="12" fill="#1e2422">sheeted quartz veins:</text><text x="470" y="93" font-size="12" fill="#1e2422">wolframite, cassiterite</text>
+<path d="M560 235 C590 215 610 200 625 190" stroke="#4b5fb0" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<rect x="620" y="170" width="60" height="20" fill="#3d6a4e" opacity=".75"/>
+<text x="700" y="218" font-size="12" fill="#1e2422">skarn where fluids meet carbonate:</text><text x="700" y="233" font-size="12" fill="#1e2422">scheelite (King Island) or tin</text><text x="700" y="248" font-size="12" fill="#1e2422">replacement (Renison)</text>
+<path d="M40 50 C80 70 120 60 160 50" fill="#e9dfc8" stroke="#9a6d12"/>
+<text x="40" y="45" font-size="12" fill="#1e2422">eroded later: tin in creek gravels (alluvial)</text>
+<g fill="#1e2422"><circle cx="70" cy="58" r="2.5"/><circle cx="95" cy="60" r="2.5"/><circle cx="125" cy="56" r="2.5"/></g>
+<text x="20" y="404" font-size="12" fill="#5b6966">Schematic, not to scale. Fluids rise from the last melt to crystallise, so ore clusters in the roof and just above it.</text>
+</svg>

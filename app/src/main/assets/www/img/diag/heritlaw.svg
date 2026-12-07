@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="300" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Key milestones in Aboriginal heritage and native title law</text>
+<line x1="40" y1="150" x2="890" y2="150" stroke="#1e2422" stroke-width="2"/>
+<g font-size="12" fill="#1e2422" text-anchor="middle">
+<circle cx="60" cy="150" r="7" fill="#8e3b22"/><text x="60" y="128" font-weight="bold">1972</text><text x="60" y="180">WA Aboriginal</text><text x="60" y="195">Heritage Act</text>
+<circle cx="170" cy="150" r="7" fill="#8e3b22"/><text x="170" y="128" font-weight="bold">1974</text><text x="170" y="180">NSW National</text><text x="170" y="195">Parks and Wildlife</text><text x="170" y="210">Act (objects)</text>
+<circle cx="290" cy="150" r="7" fill="#4b5fb0"/><text x="290" y="128" font-weight="bold">1984</text><text x="290" y="180">Cth ATSI Heritage</text><text x="290" y="195">Protection Act</text>
+<circle cx="410" cy="150" r="7" fill="#9a6d12"/><text x="410" y="128" font-weight="bold">1992</text><text x="410" y="180">High Court</text><text x="410" y="195">Mabo (No 2):</text><text x="410" y="210">native title recognised</text>
+<circle cx="530" cy="150" r="7" fill="#9a6d12"/><text x="530" y="128" font-weight="bold">1993</text><text x="530" y="180">Native Title Act:</text><text x="530" y="195">future acts, right</text><text x="530" y="210">to negotiate</text>
+<circle cx="650" cy="150" r="7" fill="#1e2422"/><text x="650" y="128" font-weight="bold">2020</text><text x="650" y="180">Juukan Gorge rock</text><text x="650" y="195">shelters destroyed</text><text x="650" y="210">(lawfully, under s18)</text>
+<circle cx="770" cy="150" r="7" fill="#8e3b22"/><text x="770" y="128" font-weight="bold">2023</text><text x="770" y="180">WA 2021 Act repealed;</text><text x="770" y="195">amended 1972 Act</text><text x="770" y="210">restored (15 Nov)</text>
+<circle cx="870" cy="150" r="7" fill="#3d6a4e"/><text x="870" y="128" font-weight="bold">2025</text><text x="870" y="180">Murujuga</text><text x="870" y="195">World Heritage</text>
+</g>
+<text x="20" y="280" font-size="11" fill="#5b6966">Each state and territory has its own heritage law; this timeline is general information, not legal advice.</text>
+</svg>

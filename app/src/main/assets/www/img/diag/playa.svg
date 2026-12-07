@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" font-family="Helvetica,Arial,sans-serif">
+<rect width="920" height="380" fill="#fbfbf8"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#1e2422">Inside an inland salt lake (playa)</text>
+<rect x="0" y="70" width="920" height="60" fill="#eaf1f7"/>
+<path d="M0 150 C120 140 200 120 260 150 L660 150 C720 120 800 135 920 140 V380 H0 Z" fill="#d8b98a"/>
+<path d="M120 145 c20 -40 60 -45 90 -2 z" fill="#efe3c4" stroke="#b9a06a"/>
+<rect x="260" y="148" width="400" height="8" fill="#ffffff" stroke="#c7ccc8"/>
+<path d="M260 156 H660 V185 H260 Z" fill="#8a7a66"/>
+<path d="M180 270 C300 300 560 300 760 265 L760 300 C560 335 300 335 180 305 Z" fill="#7aa0c4"/>
+<path d="M0 220 C250 215 600 215 920 222" stroke="#4b5fb0" stroke-width="2" stroke-dasharray="8 5" fill="none"/>
+<g stroke="#1e2422" stroke-width="3"><line x1="420" y1="140" x2="420" y2="300"/><line x1="560" y1="140" x2="560" y2="295"/></g>
+<g fill="#1e2422"><rect x="412" y="130" width="16" height="12"/><rect x="552" y="130" width="16" height="12"/></g>
+<path d="M50 95 l40 0 m-10 -6 l10 6 l-10 6" stroke="#c07b2a" stroke-width="2" fill="none"/>
+<g font-size="13" fill="#1e2422">
+<text x="100" y="100">Hot, dry air: evaporation far exceeds rainfall</text>
+<text x="100" y="178" font-size="12">gypsum (kopi) dune</text><line x1="160" y1="166" x2="165" y2="135" stroke="#1e2422"/>
+<text x="390" y="118" font-weight="bold">salt crust (halite)</text>
+<text x="300" y="176" fill="#fbfbf8">gypsum and clay mud</text>
+<text x="700" y="215" fill="#4b5fb0">water table</text>
+<text x="300" y="320" fill="#fbfbf8" font-weight="bold">buried palaeochannel: sand full of brine</text>
+<text x="590" y="250">bores pump brine</text>
+<text x="590" y="266">to evaporation ponds</text>
+</g>
+<text x="20" y="370" font-size="11" fill="#5b6966">Schematic, not to scale. Many WA salt lakes sit on ancient river valleys (palaeochannels) now filled with sediment and saline groundwater.</text>
+</svg>
