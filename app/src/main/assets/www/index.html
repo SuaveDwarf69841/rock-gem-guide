@@ -917,38 +917,58 @@ Promise.all([fetch('data.json').then(r=>r.json()),fetch('gloss.json').then(r=>r.
 <!-- Seedling: lets Leaf, your private on-phone guide, read a summary and show its mascot here. -->
 <script>
 /* Seedling adapter for Rock & Gem Guide: shares your recent finds and your next trip with Leaf, so
-   its tutor can quiz you on your own collection. Leaf never writes into this app. */
+   its tutor can quiz you on your own collection. Action (asked for in Leaf first): add a find. */
 window.SeedlingAdapter = (function () {
   function get(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+  /* The guide's own specimen list, read from the app itself. */
+  var list = null, asked = false;
+  function load() { if (asked) return; asked = true;
+    fetch('data.json').then(function (r) { return r.json(); }).then(function (d) { list = d; if (window.Seedling) window.Seedling.publish(); }, function () { list = []; }); }
   function mineral(name) {
-    try { if (typeof DATA === 'undefined') return null; var n = String(name).toLowerCase();
-      for (var i = 0; i < DATA.length; i++) if (String(DATA[i].n).toLowerCase() === n) return DATA[i]; } catch (e) { }
-    return null;
+    var n = String(name).trim().toLowerCase(), alt = null;
+    for (var i = 0; list && i < list.length; i++) {
+      if (String(list[i].n).toLowerCase() === n) return list[i];
+      if (!alt && String(list[i].aka || '').toLowerCase().split(/[,;]/).some(function (a) { return a.trim() === n; })) alt = list[i];
+    }
+    return alt;
   }
+  load();
   return {
     contract: function () {
-      return { app: 'rockgem', version: '1.0', offline: false,
+      return { app: 'rockgem', version: '1.1', offline: false,
         offers: [
           { key: 'recent_finds', kind: 'find', what: 'your last 20 logged finds, with mineral properties' },
           { key: 'finds_total', kind: 'find', what: 'how many finds you have logged' },
           { key: 'next_trip', kind: 'trip', what: 'where and when your planned trip is' }
-        ], actions: [] };
+        ], actions: [
+          { name: 'add_find', what: 'add a find (name, date, where, note)' }
+        ] };
     },
     summary: function () {
-      var F = get('rg-finds', []), out = { finds_total: F.length };
+      if (!list) return null;
+      var F = get('rg-finds', []), out = { finds_total: F.length }, seen = {};
       out.recent_finds = F.slice(0, 20).map(function (f) {
-        var m = mineral(f.w) || {};
-        return { id: (f.d || '') + ':' + (f.w || ''), name: f.w || '', date: f.d || '', where: f.p || '',
+        var m = mineral(f.w) || {}, id = (f.d || '') + ':' + (f.w || '');
+        seen[id] = (seen[id] || 0) + 1; if (seen[id] > 1) id += ':' + seen[id]; // two of the same on one day
+        return { id: id, name: f.w || '', date: f.d || '', where: f.p || '',
           hardness: m.h || '', lustre: m.l || '', streak: m.st || '', colour: m.col ? String(m.col).slice(0, 60) : '' };
       });
       var T = get('rg-trip', {});
       if (T.where) out.next_trip = T.where + (T.leave ? ', leaving ' + T.leave : '') + (T.back ? ', back ' + T.back : '');
       return out;
     },
-    actions: {}
+    actions: {
+      add_find: function (d, day) {
+        var what = String(d.name || d.text || '').trim().slice(0, 80); if (!what) return 'what did you find?';
+        var on = /^\d{4}-\d\d-\d\d$/.test(d.date || '') ? d.date : day, F = get('rg-finds', []), m = mineral(what);
+        var f = { d: on, w: m ? m.n : what, p: String(d.where || '').trim().slice(0, 80), c: '', n: String(d.note || '').trim().slice(0, 200), s: '' };
+        if (F.some(function (x) { return x.d === f.d && x.w === f.w && (x.p || '') === f.p; })) return f.w + ' is already in your finds for that day';
+        F.unshift(f); localStorage.setItem('rg-finds', JSON.stringify(F));
+        return 'added ' + f.w + ' to your finds';
+      }
+    }
   };
 })();
-
 </script>
 <script>
 /* Seedling: lets Leaf (your private on-phone guide) read a summary of this app and show its
@@ -961,17 +981,30 @@ window.SeedlingAdapter = (function () {
   try { if (!N.leafInstalled()) return; } catch (e) { return; }
   function A() { return window.SeedlingAdapter; }
 
+  function done() { try { return JSON.parse(N.done() || '[]'); } catch (e) { return []; } }
+
+  /* summary() returns null while the app is still loading its records: then nothing is published yet. */
   function publish() {
     var a = A(); if (!a) return;
-    try { N.publish(JSON.stringify(a.contract()), JSON.stringify(a.summary())); } catch (e) { }
+    try {
+      var s = a.summary(); if (!s) return;
+      s._at = Date.now(); // so Leaf knows how old these figures are
+      var d = done(); if (d.length) s._done = d;
+      N.publish(JSON.stringify(a.contract()), JSON.stringify(s));
+    } catch (e) { }
   }
+
+  /* The day you approved an action, which may be before the day the app was opened. */
+  function dayOf(ms) { var d = new Date(ms || Date.now()); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
 
   function runActions() {
     var a = A(); if (!a || !a.actions) return;
+    try { if (!a.summary()) return; } catch (e) { return; } // still loading: leave them for the next look
     var list = []; try { list = JSON.parse(N.takeActions() || '[]'); } catch (e) { }
     list.forEach(function (x) {
       var f = a.actions[x.action], msg;
-      try { msg = f ? f(x.details || {}) : 'not available'; } catch (e) { msg = 'failed'; }
+      try { msg = f ? f(x.details || {}, dayOf(x.id)) : 'not available'; } catch (e) { msg = 'failed'; }
+      try { N.setDone(JSON.stringify(done().concat([{ id: x.id, said: String(msg || 'done') }]).slice(-10))); } catch (e) { }
       if (msg) bubble({ text: 'Leaf: ' + msg, mood: 'bright' });
     });
     if (list.length) publish();
@@ -1018,12 +1051,14 @@ window.SeedlingAdapter = (function () {
     list.forEach(bubble);
   }
 
-  function tick() { publish(); runActions(); poll(); }
+  /* While the app is still loading, look again soon; after that, once a minute. */
+  var tries = 0;
+  function ready() { try { return !!A().summary(); } catch (e) { return true; } }
+  function tick() { publish(); runActions(); poll(); if (!ready() && tries++ < 15) setTimeout(tick, 2000); }
   function start() { setTimeout(tick, 2500); setInterval(tick, 60000); }
   document.addEventListener('visibilitychange', function () { if (!document.hidden) setTimeout(tick, 800); });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
   window.Seedling = { publish: publish, bubble: bubble };
 })();
-
 </script>
 </body></html>
